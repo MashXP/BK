@@ -1,0 +1,32 @@
+# Reference entries mapped from the footnote sources
+
+- entry 8 <= 01_chuong1 footnote 1: Bộ Giáo dục và Đào tạo, *Giáo trình Tư tưởng Hồ Chí Minh (Dành cho bậc đại học hệ không chuyên lý luận chính trị)*, NXB Chính trị quốc gia Sự thật, Hà Nội, 2021, tr. 130.
+- entry 12 <= 01_chuong1 footnote 2: *Giáo trình Tư tưởng Hồ Chí Minh*, Sđd, tr. 130.
+- entry 16 <= 01_chuong1 footnote 4: Hồ Chí Minh, *Toàn tập*, t. 8, NXB Chính trị quốc gia Sự thật, Hà Nội, 2011, tr. 262; dẫn theo *Giáo trình Tư tưởng Hồ Chí Minh*, Sđd, tr. 133.
+- entry 14 <= 01_chuong1 footnote 5: Hồ Chí Minh, *Toàn tập*, t. 6, NXB Chính trị quốc gia Sự thật, Hà Nội, 2011, tr. 232; dẫn theo *Giáo trình Tư tưởng Hồ Chí Minh*, Sđd, tr. 133.
+- entry 13 <= 01_chuong1 footnote 6: Hồ Chí Minh, *Toàn tập*, t. 4, NXB Chính trị quốc gia Sự thật, Hà Nội, 2011, tr. 64--65; dẫn theo *Giáo trình Tư tưởng Hồ Chí Minh*, Sđd, tr. 134.
+- entry 17 <= 01_chuong1 footnote 7: Hồ Chí Minh, *Toàn tập*, t. 10, NXB Chính trị quốc gia Sự thật, Hà Nội, 2011, tr. 572; dẫn theo *Giáo trình Tư tưởng Hồ Chí Minh*, Sđd, tr. 134.
+- entry 15 <= 01_chuong1 footnote 8: Hồ Chí Minh, *Toàn tập*, t. 7, NXB Chính trị quốc gia Sự thật, Hà Nội, 2011, tr. 434; dẫn theo *Giáo trình Tư tưởng Hồ Chí Minh*, Sđd, tr. 134.
+- entry 18 <= 01_chuong1 footnote 10: Hồ Chí Minh, *Toàn tập*, t. 12, NXB Chính trị quốc gia Sự thật, Hà Nội, 2011, tr. 527; dẫn theo *Giáo trình Tư tưởng Hồ Chí Minh*, Sđd, tr. 136.
+- entry 23 <= 02_chuong2 footnote 1: Hồ Chí Minh: Toàn tập, Nxb Chính trị quốc gia Sự thật, Hà Nội, t.9, tr.258; dẫn theo: Bộ Giáo dục và Đào tạo: Giáo trình Tư tưởng Hồ Chí Minh (dành cho bậc đại học hệ không chuyên lý luận chính trị), Nxb Chính trị quốc gia Sự thật, Hà Nội, 2026, tr.136.
+- entry 10 <= 02_chuong2 footnote 2: Bộ Giáo dục và Đào tạo: Giáo trình Tư tưởng Hồ Chí Minh (dành cho bậc đại học hệ không chuyên lý luận chính trị), Nxb Chính trị quốc gia Sự thật, Hà Nội, 2026, tr.136.
+- entry 9 <= 02_chuong2 footnote 3: Bộ Giáo dục và Đào tạo: Giáo trình Tư tưởng Hồ Chí Minh, Sđd, tr.137.
+- entry 2 <= 02_chuong2 footnote 4: Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam năm 2013, Điều 15, khoản 4.
+- entry 22 <= 02_chuong2 footnote 5: Hồ Chí Minh: Toàn tập, Nxb Chính trị quốc gia Sự thật, Hà Nội, t.4, tr.21, 52; dẫn theo: Bộ Giáo dục và Đào tạo: Giáo trình Tư tưởng Hồ Chí Minh, Sđd, tr.137.
+- entry 4 <= 02_chuong2 footnote 6: Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam năm 2013, Điều 28.
+- entry 6 <= 02_chuong2 footnote 7: Luật Giáo dục số 43/2019/QH14 ngày 14/6/2019, Điều 85 (quyền của người học).
+- entry 11 <= 02_chuong2 footnote 8: Bộ Giáo dục và Đào tạo: Thông tư số 11/2020/TT-BGDĐT hướng dẫn thực hiện dân chủ trong hoạt động của cơ sở giáo dục công lập.
+- entry 29 <= 02_chuong2 footnote 9: Trường Đại học Khoa học tự nhiên -- ĐHQG-HCM: Báo cáo khảo sát sự hài lòng các bên liên quan (Report of Stakeholder Satisfaction Survey), ktdbcl.hcmus.edu.vn, truy cập ngày 16/10/2026. Đây là số liệu của một trường thành viên khác trong ĐHQG-HCM, dùng để tham chiếu.
+- entry 24 <= 02_chuong2 footnote 10: Hồ Chí Minh: Toàn tập, Nxb Chính trị quốc gia Sự thật, Hà Nội, t.15, tr.298; dẫn theo: Bộ Giáo dục và Đào tạo: Giáo trình Tư tưởng Hồ Chí Minh, Sđd, tr.140--141.
+- entry 21 <= 02_chuong2 footnote 11: Hồ Chí Minh: Toàn tập, Sđd, t.15, tr.298; dẫn theo: Bộ Giáo dục và Đào tạo: Giáo trình Tư tưởng Hồ Chí Minh, Sđd, tr.140--141.
+- entry 19 <= 02_chuong2 footnote 13: Hồ Chí Minh: Toàn tập, Sđd, t.4, tr.64--65; dẫn theo: Bộ Giáo dục và Đào tạo: Giáo trình Tư tưởng Hồ Chí Minh, Sđd, tr.134.
+- entry 5 <= 02_chuong2 footnote 14: Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam năm 2013, Điều 30, khoản 3.
+- entry 3 <= 02_chuong2 footnote 17: Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam năm 2013, Điều 25.
+- entry 1 <= 02_chuong2 footnote 18: Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam năm 2013, Điều 3.
+- entry 7 <= 02_chuong2 footnote 19: Luật Thực hiện dân chủ ở cơ sở số 10/2022/QH15 ngày 10/11/2022.
+- entry 20 <= 02_chuong2 footnote 20: Hồ Chí Minh: Toàn tập, Sđd, t.12, tr.527; dẫn theo: Bộ Giáo dục và Đào tạo: Giáo trình Tư tưởng Hồ Chí Minh, Sđd, tr.136.
+- entry 28 <= 03_chuong3 footnote 1: Mạch Quang Thắng (chủ biên) (2021), Giáo trình Tư tưởng Hồ Chí Minh (dành cho bậc đại học hệ không chuyên lý luận chính trị), Nxb. Chính trị quốc gia Sự thật, tr. 87, 91--92.
+- entry 26 <= 03_chuong3 footnote 5: Khoa Quản lý Công nghiệp, Trường Đại học Bách khoa -- ĐHQG-HCM, "Kết quả khảo sát sinh viên về giảng dạy học kỳ I năm học 2013--2014", [https://sim.hcmut.edu.vn/category/dbcl-ket-qua/](https://sim.hcmut.edu.vn/category/dbcl-ket-qua/), truy cập ngày 24/10/2026.
+- entry 30 <= 03_chuong3 footnote 7: Văn phòng Đào tạo Quốc tế, Trường Đại học Bách khoa -- ĐHQG-HCM (2023), "Kết quả khảo sát ý kiến sinh viên về cơ sở vật chất năm 2023", [https://oisp.hcmut.edu.vn/dbcl/wp-content/uploads/2024/01/Ket-qua-khao-sat-co-so-vat-chat-2023.pdf](https://oisp.hcmut.edu.vn/dbcl/wp-content/uploads/2024/01/Ket-qua-khao-sat-co-so-vat-chat-2023.pdf), truy cập ngày 24/10/2026.
+- entry 25 <= 03_chuong3 footnote 9: Khoa Cơ khí, Trường Đại học Bách khoa -- ĐHQG-HCM, "\[Thư viện\] Khảo sát ý kiến bạn đọc về Thư viện năm 2026", [https://fme.hcmut.edu.vn/thu-vien-khao-sat-y-kien-ban-doc-ve-thu-vien-nam-2026.html](https://fme.hcmut.edu.vn/thu-vien-khao-sat-y-kien-ban-doc-ve-thu-vien-nam-2026.html), truy cập ngày 24/10/2026.
+- entry 27 <= 03_chuong3 footnote 10: Khoa Quản lý Công nghiệp, Trường Đại học Bách khoa -- ĐHQG-HCM, "SV Bách khoa Quốc tế -- Đại biểu lãnh đạo trẻ nổi bật tại Liên hoan Sinh viên Thế giới 2024", [https://sim.hcmut.edu.vn/sv-bach-khoa-quoc-te-dai-bieu-lanh-dao-tre-noi-bat-tai-lien-hoan-sinh-vien-the-gioi-2024/](https://sim.hcmut.edu.vn/sv-bach-khoa-quoc-te-dai-bieu-lanh-dao-tre-noi-bat-tai-lien-hoan-sinh-vien-the-gioi-2024/), truy cập ngày 24/10/2026.
