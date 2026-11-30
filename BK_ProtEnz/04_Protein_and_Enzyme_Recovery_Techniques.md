@@ -1,8 +1,8 @@
 # 04 — Protein & Enzyme Recovery Techniques
 
 **Module:** 04  
-**Parent:** [[00_MOC_Prot_and_Enzyme|Index / MOC]] | **Previous:** [[03_Enzyme_Catalysis_and_Kinetics|03 — Enzyme Catalysis & Kinetics]]  
-**Topics:** Downstream Processing, Activity-Centered Recovery Workflow (Release → Enrich → Condition), Cell Disruption & Tissue Pretreatment, Physical & Chemical Lysis, Detergent Chemistry, Centrifugation Mechanics, Differential Centrifugation, Density-Gradient Centrifugation, Ultrafiltration, Precipitation & Fractional Precipitation (organic solvents, ammonium sulfate, isoelectric), Other Precipitants
+**Parent:** [[00_MOC_Prot_and_Enzyme|Index / MOC]] | **Previous:** [[03_Enzyme_Catalysis_and_Kinetics|03 — Enzyme Catalysis & Kinetics]] | **Next:** [[05_Protein_Purification_and_Preservation|05 — Protein Purification & Preservation]]  
+**Topics:** Downstream Processing, Activity-Centered Recovery Workflow (Release → Enrich → Condition), Cell Disruption & Tissue Pretreatment, Physical & Chemical Lysis, Detergent Chemistry, Centrifugation Mechanics, Differential Centrifugation, Density-Gradient Centrifugation, Ultrafiltration, Spin-Column Desalting, Precipitation & Fractional Precipitation (organic solvents, ammonium sulfate, isoelectric), Other Precipitants
 
 ---
 
@@ -275,6 +275,26 @@ Step 1: Load Sample       Step 2: Centrifuge         Step 3: Discard Filtrate   
 $$\text{MWCO}_{\text{optimal}} \le \frac{\text{MW}_{\text{target}}}{3}$$
 
 * **Application in Dialysis Alternative:** Centrifugal diafiltration accomplishes buffer exchange in 2–3 wash cycles without the prolonged diffusion delays of dialysis tubing.
+
+---
+
+### 4.6 Desalting with Spin Columns (2.1.4.10)
+
+```
+  1. Centrifuge        2. Sample Loading         3. Centrifuge
+   ┌─────────┐          ┌─────────┐ ▲ pipette     ┌─────────┐
+   │ gel bed │          │protein in │              │ gel bed │
+   ├═════════┤          │   salt    │              ├═════════┤
+   │         │          ├═════════┤               │  Protein↓  ← salt stays in gel
+   └─────────┘          │         │               └─────────┘
+                          └─────────┘
+   ◄──────────── 5 Minute Purification ────────────►
+```
+
+* **Separation basis — Sephadex G-25:** proteins are excluded from the gel pores and **elute first**; salts enter the pores and **elute later**.
+* **Three operations:** equilibrate by centrifugation → load the protein-in-salt sample on top of the gel bed → centrifuge again and collect the protein in the tube below.
+* **Contrast with §4.5:** ultrafiltration keeps the protein by membrane retention and passes salt into the filtrate; G-25 desalting separates protein and salt into **different fractions** by path length through the porous gel.
+* **Resin choice:** see [[lab/PROTOCOL_Sweet_Potato_Amylase_Detailed|Sephadex resin table]] — for the sweet-potato amylase project G-25 is fully excluded (native mass 209–239 kDa), so the lab runs G-75/G-100 for fractionation and G-25 only for desalting-scale work.
 
 ---
 

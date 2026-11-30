@@ -1,0 +1,484 @@
+\section{CALCULATION}
+
+\subsection{Mass formula and buffer masses}
+
+\begin{equation}
+ m\ (\text{g}) = c\ (\text{mol/L}) \times V\ (\text{L}) \times M\ (\text{g/mol})
+ \label{eq:mass}
+\end{equation}
+
+Na$_2$HPO$_4$ for 2.0 L of 50 mM phosphate: $0.050 \times 2.0 \times 141.96 = 14.196$ g.
+
+Chloride comes with the HCl titration in Section 6.2 Why the PBS needs titrating.
+
+\begin{table}[H]
+ \centering
+ \caption{PBS masses, 2.0 L, 50 mM phosphate, Na$_2$HPO$_4$ only}
+ \begin{tabular}{lccc}
+  \hline
+  \textbf{Reagent} & \textbf{$M$ (g/mol)} & \textbf{$c$ (mol/L)} & \textbf{Mass for 2.0 L} \\
+  \hline
+  Na$_2$HPO$_4$ anhydrous & 141.96 & 0.050 & 14.196 g \\
+  1 M HCl for the titration & --- & 0.01094 & 21.88 mL, process estimate \\
+  \hline
+  \end{tabular}
+\end{table}
+
+The hydrate on the bottle changes the mass, at 50 mM in 2.0 L:
+
+\begin{table}[H]
+ \centering
+ \caption{Na$_2$HPO$_4$ hydrates at 50 mM, 2.0 L}
+ \begin{tabular}{lcc}
+  \hline
+  \textbf{Form} & \textbf{$M$ (g/mol)} & \textbf{2.0 L} \\
+  \hline
+  anhydrous & 141.96 & 14.196 g \\
+  $\cdot$2H$_2$O & 177.99 & 17.799 g \\
+  $\cdot$7H$_2$O & 268.065 & 26.8065 g \\
+  $\cdot$12H$_2$O & 358.14 & 35.814 g \\
+  \hline
+  \end{tabular}
+\end{table}
+
+\subsection{Why the PBS needs titrating}
+
+\begin{equation}
+ \frac{[\mathrm{HPO_4^{2-}}]}{[\mathrm{H_2PO_4^-}]} = 10^{\,\mathrm{pH} - pK_{a2}'}
+ \label{eq:hh}
+\end{equation}
+
+$pK_{a2} = 7.199$ at 25\,$^{\circ}$C, and the reading is shifted by the activity coefficients of the two phosphate species, Davies approximation $\log \gamma_i = -0.51\,z_i^{2}\left[\sqrt{I}/(1+\sqrt{I}) - 0.3I\right]$ with $I$ in mol/L.
+
+Composition and $I$ are solved together, from $I = 0.139$ mol/L: $\sqrt{I} = 0.3729$, bracket $= 0.3729/1.3729 - 0.3(0.13906) = 0.2716 - 0.0417 = 0.2299$, $\log \gamma_{\mathrm{HPO_4^{2-}}} = -0.51 \times 4 \times 0.2299 = -0.4684$, $\log \gamma_{\mathrm{H_2PO_4^-}} = -0.1173$, so $pK_{a2}' = 7.199 - 0.4684 + 0.1173 = 6.847$ and the ratio is $10^{7.4 - 6.847} = 3.5707$.
+
+$[\mathrm{H_2PO_4^-}] = 50/4.5707 = 10.94$ mM, $[\mathrm{HPO_4^{2-}}] = 50 - 10.94 = 39.06$ mM, so 10.94 mL of 1 M HCl per litre, 21.88 mL for the 2.0 L batch, and the same amount of chloride with it.
+
+Check: $I = \tfrac{1}{2}\left[\,2(50) + 4(39.06) + 10.94 + 10.94\,\right] = 139.1$ mM, sodium from the salt, phosphate charges, chloride from the acid --- the starting value, so the composition is consistent and the batch sits at $\approx$ 139 mM.
+
+The acid volume is not recorded: the batch is titrated to the measured pH and then topped to volume, so the measured pH is the recorded value and the acid volume is a process estimate.
+
+$pK_{a2}'$ falls $\approx$ $-0.021$ per degree, so at 37\,$^{\circ}$C $pK_{a2}' = 6.847 - 0.021 \times 12 = 6.847 - 0.252 = 6.595$, and the same composition reads pH $6.595 + \log(39.06/10.94) = 7.15$.
+
+The assay runs in this batch at 37\,$^{\circ}$C, so the reaction sits at pH $\approx$ 7.15; the pH recorded in Section 5.1 Reagents and standards is the measured 25\,$^{\circ}$C value, and the 37\,$^{\circ}$C value is computed.
+
+\subsection{Ammonium sulfate, solid route}
+
+\begin{equation}
+ m_k = c_{\text{sat}}(T)\,(S_k - S_{k-1})\,V_{k-1}
+ \label{eq:satstep}
+\end{equation}
+
+$S = m/(c_{\text{sat}}(T)\,V_{\text{f}})$, equation \ref{eq:satmass}, with the label's $c_{\text{sat}} = 0.71$ g/mL at 4\,$^{\circ}$C.
+
+$S_0 = 0$ on the 30.0 mL of Extract 1, $V_{k-1}$ is the supernatant the cut starts from, and the step masses add to the cumulative $S_k\,c_{\text{sat}}(T)\,V_{0}$.
+
+Recorded: 11.6 g of solid on the 30.0 mL taken to the beaker.
+
+Solid (NH$_4$)$_2$SO$_4$ adds no volume, so every cut is read on 30.0 mL: $S = 11.6/(0.71 \times 30.0) = 54.5\,\%$.
+
+The 20, 25, 33 and 40\,\% ladder the cuts were built to asks for cumulative masses 4.26, 5.32, 7.03 and 8.52 g on 30.0 mL, so portions 4.260, 1.065, 1.704 and 1.491 g. 11.6 g was added.
+
+The recorded masses are cumulative totals read at the four centrifuge points, 3.5, 6.3, 8.0 and 11.6 g, so the portions are 3.50, 2.80, 1.70 and 3.60 g, built from spoonfuls of about 0.5 g to cloudiness, not weighed.
+
+\begin{table}[H]
+ \centering
+ \caption{Four solid-salt portions on the 30.0 mL taken to the beaker, 11.60 g in total, recorded; the volume does not change as the solid dissolves, so every saturation is computed on 30.0 mL}
+ {\scriptsize\setlength{\tabcolsep}{4pt}
+ \begin{tabular}{>{\raggedright\arraybackslash}p{2.0cm}>{\raggedright\arraybackslash}p{1.9cm}>{\raggedright\arraybackslash}p{2.3cm}>{\raggedright\arraybackslash}p{1.9cm}>{\raggedright\arraybackslash}p{2.2cm}}
+ \hline
+ \textbf{Cut} & \textbf{Target sat. (\%)} & \textbf{Mass added this cut (g)} & \textbf{Cumulative (g)} & \textbf{Sat.\ by eq.~\ref{eq:satmass}} \\
+ \hline
+ 1, pellet kept & 20 & 3.50 & 3.50 & 16.4\,\% \\
+ 2, pellet kept & 25 & 2.80 & 6.30 & 29.6\,\% \\
+ 3, pellet kept & 33 & 1.70 & 8.00 & 37.6\,\% \\
+ 4, pellet kept & 40 & 3.60 & 11.60 & 54.5\,\% \\
+ Total & --- & 11.60 & 11.60 & 54.5\,\% \\
+ \hline
+ \end{tabular}}
+\end{table}
+
+Every cut is read on 30.0 mL, the volume the extract started at: 16.4, 29.6, 37.6 and 54.5\,\%.
+
+Cut 4's 54.5\,\% sits 14.5 points above the 40\,\% target, so more salt went in than the ladder asked for.
+
+Cut 4's pellet is collected in 6 eppendorf tubes, 2.0 mL of 1$\times$ PBS in each, 12.0 mL of \textbf{Crude Enzyme 2}, so its concentration is set by that 12.0 mL.
+
+The recorded pellet read at cut 4, 0.250 at $DF = 6.67$, gives 2.7206 U/mL in the 12.0 mL and 32.65 U in total, by equation \ref{eq:step6}, worked in Section 6.7 Worked examples.
+
+\subsection{Bed volume from the column geometry}
+
+The column arrives with the bed packed and equilibrated, so the bed volume comes from the tube's geometry, not from a dry mass: inner diameter $d \approx 1.0$ cm, bed height $h \approx 20$ cm,
+
+\begin{equation}
+ V_{\text{bed}} = \pi \left(\frac{d}{2}\right)^{2} h = \pi (0.5)^{2} \times 20 = 15.708\ \text{mL}
+ \label{eq:bed}
+\end{equation}
+
+Load as a fraction of the bed: $0.4 / 15.708 = 0.0254648$, that is 2.5\,\%.
+
+The volume per fraction is recorded as 2.0 mL, so the cumulative volume at the stop is $37 \times 2.0 = 74.0$ mL on the long column and $70 \times 2.0 = 140.0$ mL on the short.
+
+Of the 2.0 mL recovered from the dialysis bag, 0.4 mL is applied and 1.6 mL is not.
+
+No dry gel is weighed, so no hydration and no slurry: the $80/12 = 6.7$ g figure for a planned 80 mL bed of P-100 is the manufacturer's reference, not a number this run weighs out.
+
+\subsection{Standard curve as run}
+
+The standards as run are 3.0 mL tubes carrying the same tube the samples run in: 0.25 mL of 1\,\% starch, 1.0 mL of glucose standard, 1.25 mL of 1$\times$ PBS and 0.5 mL DNS, boiled 15 min. Starch is in the standards as it is in the samples, so no separate substrate blank is read. The standard concentrations are 0, 0.2, 0.4, 0.6, 0.8 and 1.0 mg/mL, made from the 10 mg/mL glucose stock: 0, 0.06, 0.12, 0.18, 0.24 and 0.30 mL of stock in 1.0 mL. $x$ is the mass concentration in the standard's own 3.0 mL tube, glucose in the tube divided by 3.0 mL:
+
+\begin{table}[H]
+ \centering
+ \caption{Standard series as run, 3.0 mL tubes, 0.25 mL of 1\,\% starch in each}
+ \begin{tabular}{l>{\raggedright\arraybackslash}p{2.2cm}>{\raggedright\arraybackslash}p{2.4cm}>{\raggedright\arraybackslash}p{1.4cm}>{\raggedright\arraybackslash}p{2.0cm}>{\raggedright\arraybackslash}p{1.5cm}}
+ \hline
+ \textbf{Tube} & \textbf{Glucose stock (mL)} & \textbf{Glucose in the tube (mg)} & \textbf{Tube (mL)} & \textbf{$x$ (mg/mL)} & \textbf{$A_{540}$} \\
+ \hline
+ S0, the blank & 0.00 & 0 & 3.0 & 0.00000 & not read \\
+ S1 & 0.06 & 0.6 & 3.0 & 0.20000 & 0.115 \\
+ S2 & 0.12 & 1.2 & 3.0 & 0.40000 & 0.287 \\
+ S3 & 0.18 & 1.8 & 3.0 & 0.60000 & 0.436 \\
+ S4 & 0.24 & 2.4 & 3.0 & 0.80000 & 0.599 \\
+ S5 & 0.30 & 3.0 & 3.0 & 1.00000 & 0.818 \\
+ \hline
+ \end{tabular}
+\end{table}
+
+Tube S0 has no glucose and is the blank the machine is zeroed with at every measurement; its reading is not recorded, and it is not a fit point. The fit is on the five standards S1--S5, so the fitted range is $x_{\text{lo}} = 0.2$ to $x_{\text{hi}} = 1.0$ mg/mL, the band the readings are tested against, $A_{540} = 0.115$ at the lowest standard and $A_{540} = 0.818$ at the top. A reading below 0.115 sits at the detection limit and is reported as below the band; a reading above 0.818 is diluted further, not extrapolated.
+
+Fitting the recorded $A_{540}$ of S1--S5 on $x$ gives
+
+\begin{equation}
+ A_{540} = 0.8590\,x - 0.0644, \qquad R^{2} = 0.99508580
+ \label{eq:fit}
+\end{equation}
+
+accepted against the $R^2 \geq 0.98$ rule, and this is the line plotted in Figure 4. The chain converts readings with the basis the course gives, $C = 1.16\,A_{540} + 0.0776$ mg glucose per mL of the measuring solution, the equation the teacher's examples are computed from. It lands 0.570 on $C = 0.7388$ and 0.818 on $C = 1.027$; the inverse of the fit, $c = 1.1641444\,A_{540} + 0.0749709$, sits 0.0029 mg/mL below the basis at the same reading, about 0.4\,\%, and the basis is the one the run reports.
+
+Screening readings enter the band test after the plate background 0.099 from sheet row 1--1 is subtracted, so a plate reading of 0.214 is a corrected 0.115, the band edge.
+
+The A$_{280}$ readings on the fractions are not converted by this fit.
+
+Standards, samples and screening tubes are all 1.75 mL of tube solution in a 3.0 mL tube, so one basis serves the whole run and no tube volume is interchangeable with any other.
+
+\subsection{Activity chain}
+
+\begin{align}
+ C &= 1.16\,A_{540} + 0.0776 \quad \text{mg glucose/mL of measuring solution} \label{eq:step1} \\
+ m &= C \times 1 \quad \text{mg glucose in the 1 mL of measuring solution} \label{eq:step2} \\
+ n &= \frac{m \times 1000}{180.156} \quad \mu\text{mol glucose equivalent} \label{eq:step3} \\
+ \text{U} &= \frac{n}{5} \quad \text{U released in the 5 min incubation} \label{eq:step4} \\
+ \text{U/mL} &= \frac{n \times DF}{t \times V} = \frac{n \times DF}{5 \times 1} \label{eq:step5} \\
+ \text{Total U} &= \text{U/mL} \times V_{\text{stage}} \label{eq:step6}
+\end{align}
+
+The tube is 1.75 mL: 1 mL of diluted sample, 0.25 mL of 1\,\% starch and 0.5 mL DNS. The machine is zeroed with the blank tube, 0.25 mL of starch with 1 mL of PBS in place of the sample, at every measurement, and the blank's reading is not recorded. $C$ is the concentration in the measuring solution, so $m$ is read on the 1 mL the sample contributed; the DNS volume carries no mass.
+
+Equation \ref{eq:step5} divides by the 5 min incubation and the 1 mL of diluted sample. 1 U is the enzyme releasing 1 $\mu$mol of reducing sugar, glucose equivalent, per minute under the recorded conditions.
+
+$DF$ applies only to the dilution made before the tube: 1 on the direct levels, 5 on the long column dilution, 3 on the short column dilution, 6.67 on the pellet dilution, which is 150 $\mu$L of pellet solution topped to 1000 $\mu$L with PBS, so the factor carried inside the product is $1000/150$. The completeness check is 0.1 mL of supernatant diluted 1:20 at $DF = 20$, and its DNS reading is not recorded, so the activity left in the supernatant is not computed.
+
+Total activity is equation \ref{eq:step6} on the recorded volumes.
+
+\subsection{Worked examples}
+
+\textbf{The loading basis, as run.} 20 $\mu$L of sample with 5 $\mu$L of loading buffer is a 25 $\mu$L mixture, so the stock in the lane sits at one fifth of its label strength: the sheet's 6$\times$ stock lands the lane at 1.20$\times$, the run's 2$\times$ bottle at 0.40$\times$, and the lane is 3.00 fold weaker than the sheet basis.
+
+\begingroup\footnotesize
+\begin{align*}
+\text{Sample loaded} & = 20\ \mu\text{L} \\
+\text{Loading buffer loaded} & = 5\ \mu\text{L} \\
+\text{Loaded mixture} & = 20 + 5 = 25\ \mu\text{L} \\
+\text{Stock fraction in the lane} & = 5/25 = 0.200 \\
+\text{Working strength, sheet basis} & = 6 \times 0.200 = 1.20\times \\
+\text{Working strength as run} & = 2 \times 0.200 = 0.40\times \\
+\text{Weaker by} & = 1.20/0.40 = 3.00\ \text{fold} \\
+\end{align*}
+\endgroup
+
+\begin{center}
+\footnotesize
+\begin{tabular}{lccc}
+\toprule
+\textbf{Component} & \textbf{2$\times$ bottle} & \textbf{as run} & \textbf{sheet basis} \\
+\midrule
+Tris & 0.125 M & 0.050 M & 0.150 M \\
+SDS & 4.0\,\% & 1.60\,\% & 4.80\,\% \\
+Glycerol & 20.0\,\% & 8.00\,\% & 24.00\,\% \\
+DTT & 0.200 M & 0.080 M & 0.240 M \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\textbf{Gel fractionation ranges.} The run cast a 12.0\,\% resolving gel, so its top of range is 70.0 kDa, and the tetramer is 2.99 to 3.41 fold above it. The band widths are not computable, because the run recorded no ladder bands.
+
+\begingroup\footnotesize
+\begin{align*}
+\text{Gel cast in the run} & = 12.0\,\%\ \text{resolving, top of range}\ 70.0\ \text{kDa} \\
+\text{209.0 kDa tetramer} & = 209.0/70.0 = 2.99\ \text{fold above the range} \\
+\text{220.0 kDa tetramer} & = 220.0/70.0 = 3.14\ \text{fold above the range} \\
+\text{239.0 kDa tetramer} & = 239.0/70.0 = 3.41\ \text{fold above the range} \\
+\end{align*}
+\endgroup
+
+\begin{center}
+\footnotesize
+\begin{tabular}{lc}
+\toprule
+\textbf{Acrylamide (\%)} & \textbf{Range (Da)} \\
+\midrule
+20.0\,\% & 5,000--45,000 \\
+12.0\,\% & 14,000--70,000 \\
+10.0\,\% & 20,000--200,000 \\
+7.5\,\% & 45,000--200,000 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\textbf{One screening chain.} Thirteen tubes carry recorded DNS readings: long column fractions 1--5 at $DF = 5$, short column fractions 1, 2, 3, 4, 5, 12, 41 and 42 at $DF = 3$. Short column fraction 4 runs the whole chain, reading to activity in its tube:
+
+\begingroup\footnotesize
+\begin{align*}
+\text{short column F4, reading from the sheet, $A_{540}$} & = 0.645 \\
+\text{F4, minus the plate blank} & = 0.645 - 0.099 = 0.546 \\
+\text{F4, $C$ in mg/mL of measuring solution} & = 1.16 \times 0.546 + 0.0776 = 0.710960 \\
+\text{F4, $m$ in the 1 mL of measuring solution, mg} & = 0.710960 \times 1 = 0.710960 \\
+\text{F4, $n$ in $\mu$mol} & = 0.710960 \times 1000/180.156 = 3.946358 \\
+\text{F4, U in the 5 min incubation} & = 3.946358/5 = 0.789272 \\
+\text{F4, U/mL at DF 3} & = 0.789272 \times 3/(5 \times 1) = 2.367815 \\
+\text{F4, U in the 2.0 mL tube} & = 2.367815 \times 2.0 = 4.74 \\
+\text{F4, band test: inside the band, $A_{540}$} & = 0.115 \leq 0.546 \leq 0.818 \\
+\end{align*}
+\endgroup
+
+The same arithmetic applied to the other twelve readings gives the table below.
+
+A blank-corrected reading below the lowest standard's 0.115 sits at the detection limit, a reading above the top standard's 0.818 is diluted further, and no activity is computed from an out-of-band reading, so the U columns are left as ---.
+
+\begin{center}
+\footnotesize
+\begin{tabular}{>{\centering\arraybackslash}p{1.5cm}>{\centering\arraybackslash}p{1.5cm}>{\centering\arraybackslash}p{1.15cm}>{\centering\arraybackslash}p{0.7cm}>{\centering\arraybackslash}p{2.1cm}>{\centering\arraybackslash}p{1.9cm}>{\centering\arraybackslash}p{1.3cm}>{\centering\arraybackslash}p{1.1cm}}
+\toprule
+\textbf{Column} & \textbf{Fraction} & \textbf{A$_{540}$} & \textbf{DF} & \textbf{$C$ (mg/mL)} & \textbf{U/mL} & \textbf{U in 2.0 mL tube} & \textbf{Band} \\
+\midrule
+Long & 1 & 0.038 & 5 & 0.006840 & --- & --- & $\times$ \\
+Long & 2 & -0.024 & 5 & -0.065080 & --- & --- & $\times$ \\
+Long & 3 & -0.036 & 5 & -0.079000 & --- & --- & $\times$ \\
+Long & 4 & -0.032 & 5 & -0.074360 & --- & --- & $\times$ \\
+Long & 5 & -0.127 & 5 & -0.184560 & --- & --- & $\times$ \\
+Short & 1 & 0.061 & 3 & 0.033520 & --- & --- & $\times$ \\
+Short & 2 & 0.308 & 3 & 0.320040 & 1.065876 & 2.13 & \checkmark \\
+Short & 3 & 0.626 & 3 & 0.688920 & 2.294412 & 4.59 & \checkmark \\
+Short & 4 & 0.645 & 3 & 0.710960 & 2.367815 & 4.74 & \checkmark \\
+Short & 5 & 0.160 & 3 & 0.148360 & --- & --- & $\times$ \\
+Short & 12 & 0.160 & 3 & 0.148360 & --- & --- & $\times$ \\
+Short & 41 & 0.191 & 3 & 0.184320 & --- & --- & $\times$ \\
+Short & 42 & 0.000 & 3 & -0.037240 & --- & --- & $\times$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\textbf{One pellet chain.} The four pellet reads, sheet rows 1--1 to 1--4 at 540 nm, go through the same chain on a $DF = 6.67$ dilution made from 150 $\mu$L of pellet solution topped to 1000 $\mu$L with PBS, read with the machine zeroed by the blank tube and no blank subtracted, and each read stands for a 2.0 mL tube of the pellet solution. Cut 2 runs the chain in full:
+
+\begingroup\footnotesize
+\begin{align*}
+\text{cut 2, reading from the sheet, $A_{540}$} & = 0.570 \\
+\text{cut 2, $C$ in mg/mL of measuring solution} & = 1.16 \times 0.570 + 0.0776 = 0.738800 \\
+\text{cut 2, $m$ in the 1 mL of measuring solution, mg} & = 0.738800 \times 1 = 0.738800 \\
+\text{cut 2, $n$ in $\mu$mol} & = 0.738800 \times 1000/180.156 = 4.100890 \\
+\text{cut 2, U in the 5 min incubation} & = 4.100890/5 = 0.820178 \\
+\text{cut 2, U/mL at DF 6.67} & = 0.820178 \times 1000/150/(5 \times 1) = 5.4679 \\
+\text{cut 2, U in the 2.0 mL tube} & = 5.4679 \times 2.0 = 10.94 \\
+\text{cut 2, band test: inside the band, $A_{540}$} & = 0.115 \leq 0.570 \leq 0.818 \\
+\end{align*}
+\endgroup
+
+Cuts 1, 3 and 4 follow it: cut 1's 0.864 sits above the band's top of 0.818, so no activity is computed for it, and cut 4's pellet solution is the 12.0 mL of Crude Enzyme 2, 6 tubes at 2.0 mL.
+
+The supernatant side of the completeness check is not recorded, so the activity left in the supernatant, on the same 30.0 mL every cut is read on, is not computed, and the pellet's own volume is not measured, so every pellet activity is per mL of the PBS the pellet was dissolved in.
+
+\begin{center}
+\footnotesize
+\begin{tabular}{l>{\centering\arraybackslash}p{1.15cm}>{\centering\arraybackslash}p{1.7cm}>{\centering\arraybackslash}p{2.1cm}>{\centering\arraybackslash}p{1.9cm}>{\centering\arraybackslash}p{1.3cm}>{\centering\arraybackslash}p{1.1cm}}
+\toprule
+\textbf{Cut} & \textbf{A$_{540}$} & \textbf{$C$ (mg/mL)} & \textbf{U over 5 min} & \textbf{U/mL, DF 6.67} & \textbf{U in 2.0 mL tube} & \textbf{Band} \\
+\midrule
+1 & 0.864 & 1.079840 & --- & --- & --- & $\times$ \\
+2 & 0.570 & 0.738800 & 0.820178 & 5.4679 & 10.94 & \checkmark \\
+3 & 0.560 & 0.727200 & 0.807300 & 5.3820 & 10.76 & \checkmark \\
+4 & 0.250 & 0.367600 & 0.408091 & 2.7206 & 5.44 & \checkmark \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\textbf{One Bradford chain.} Cut 1 is the only read inside the BSA series, and it is Extract 1's protein:
+
+\begingroup\footnotesize
+\begin{align*}
+\text{cut 1, reading from the sheet, $A_{595}$} & = 1.212 \\
+\text{cut 1, $\mu$g of BSA in the tube} & = (1.212 - 0.9665)/0.00005235 = 4689.5893 \\
+\text{cut 1, protein at DF 1, mg/mL} & = 4689.5893/200 \times 1 = 23.4479 \\
+\text{band test on the BSA series, $\mu$g} & = 2000 \leq 4689.5893 \leq 10000 \\
+\text{Extract 1 protein in 30.0 mL, mg} & = 23.4479 \times 30.0 = 703.44 \\
+\end{align*}
+\endgroup
+
+Cuts 2, 3 and 4 follow the same three lines.
+
+The Bradford was run once, so no in-range re-run of the above-standard tubes exists and these concentrations are extrapolations:
+
+\begin{center}
+\footnotesize
+\begin{tabular}{lcccc}
+\toprule
+\textbf{Cut} & \textbf{A$_{595}$} & \textbf{$\mu$g BSA in the tube} & \textbf{Protein (mg/mL)} & \textbf{Band} \\
+\midrule
+1 & 1.212 & 4689.5893 & 23.4479 & \checkmark \\
+2 & 1.725 & 14489.0162 & 72.4451 & $\times$ \\
+3 & 1.704 & 14087.8701 & 70.4394 & $\times$ \\
+4 & 1.591 & 11929.3219 & 59.6466 & $\times$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Cut 4's pellet is redissolved in the 12.0 mL of Crude Enzyme 2, so its protein, activity and specific activity:
+
+\begingroup\footnotesize
+\begin{align*}
+\text{Crude Enzyme 2 protein in 12.0 mL, mg} & = 59.6466 \times 12.0 = 715.76 \\
+\text{Crude Enzyme 2 activity in 12.0 mL, U} & = 2.7206 \times 12.0 = 32.65 \\
+\text{Crude Enzyme 2 specific activity, U/mg} & = 2.7206/59.6466 = 0.0456 \\
+\end{align*}
+\endgroup
+
+The two specific activities computed in the table below, on the activity from the pellet chains and the protein from the Bradford, are cuts 2 and 3; Crude Enzyme 2's is computed in the chain above:
+
+\begin{center}
+\footnotesize
+\begin{tabular}{lcccc}
+\toprule
+\textbf{Stage} & \textbf{U/mL} & \textbf{Protein (mg/mL)} & \textbf{U/mg} \\
+\midrule
+cut 2 & 5.4679 & 72.4451 & 0.0755 \\
+cut 3 & 5.3820 & 70.4394 & 0.0764 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\subsection{Screening basis}
+
+The screening assay is the quantitative assay on the same basis, with the fraction diluted before the tube: $DF = 5$ on the long column, $DF = 3$ on the short, read on the same $C = 1.16\,A_{540} + 0.0776$ basis as the standards, with no separate curve.
+
+The machine is zeroed with the blank tube at every measurement, and the screening plate blank 0.099 from sheet row 1--1 is subtracted from the thirteen screening readings: it is the background of the plate, not an enzyme blank.
+
+The A$_{280}$ trace ranks the fractions and gives the pooling threshold.
+
+Long column fractions 1--5 are pooled, 10.0 mL at 2.0 mL per tube, and all five reads fall below the band, so the pool carries no computable activity and its second DNS assay is a recording cell.
+
+The short column was not pooled: fractions 2, 3 and 4 stay as separate 2.0 mL tubes at 2.13 U, 4.59 U and 4.74 U, and the peak sits at fraction 4.
+
+\begin{center}
+\footnotesize
+\begin{tabular}{lccccc}
+\toprule
+\textbf{Fraction} & \textbf{A$_{540}$} & \textbf{Blank-corrected} & \textbf{DF} & \textbf{$C$ (mg/mL)} & \textbf{Band} \\
+\midrule
+1 & 0.038 & -0.061 & 5 & 0.006840 & $\times$ \\
+2 & -0.024 & -0.123 & 5 & -0.065080 & $\times$ \\
+3 & -0.036 & -0.135 & 5 & -0.079000 & $\times$ \\
+4 & -0.032 & -0.131 & 5 & -0.074360 & $\times$ \\
+5 & -0.127 & -0.226 & 5 & -0.184560 & $\times$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The number of screening tubes is the number of collected fractions, and the PBS the tubes take is the sum of the three additions per tube:
+
+\begingroup\footnotesize
+\begin{align*}
+\text{Fractions collected} & = 37 + 70 = 107 \\
+\text{PBS in the DF 5 dilution, per tube} & = 1.0 - 0.2 = 0.8\ \text{mL} \\
+\text{PBS in the DF 3 dilution, per tube} & = 1.0 - 0.3 = 0.7\ \text{mL} \\
+\text{PBS for the screening dilutions} & = 37 \times 0.8 + 70 \times 0.7 = 78.6\ \text{mL} \\
+\end{align*}
+\endgroup
+
+\subsection{Protein by Bradford}
+
+Protein comes from equation \ref{eq:bradford}, with $a_B$ absorbance per $\mu$g of BSA in the tube, $b_B$ the reading at zero and $V_{\text{sample}}$ the sample volume added, in $\mu$L.
+
+The BSA series as run is 0, 2000, 4000, 6000, 8000, 10000 $\mu$g in a tube of 5.0 mL working reagent, 0.2 mL of standard and 0.8 mL of 1$\times$ PBS, 6.0 mL.
+
+Fitting the five standards on the mass basis gives $a_B = 5.235 \times 10^{-5}$ per $\mu$g, $b_B = 0.9665$ and $R^2 = 0.99280624$, accepted. $\mu$g/$\mu$L equals mg/mL, so $\mu$g in the tube divided by the sample volume in $\mu$L, times $DF$, is the concentration.
+
+The working reagent is the concentrate diluted 1:5, so 10 mL of concentrate with 40 mL of water makes 50 mL, 10 tubes at 5.0 mL per tube, the 6 standards and the 4 cuts, with no tubes left.
+
+\subsection{Yield, fold purification, specific activity}
+
+\begin{align}
+ \%\ \text{yield} &= \frac{\text{total U at this stage}}{\text{total U at the previous stage}} \times 100 \label{eq:yield} \\
+ \text{fold purification} &= \frac{\text{specific activity at this stage}}{\text{specific activity of stage 1}} \label{eq:fold}
+\end{align}
+
+with specific activity from equation \ref{eq:sa}, and a yield above 100\,\% is not physically possible for a precipitation step.
+
+Extract 1, 30.0 mL, has no recorded assay, so the baseline specific activity that fold purification divides by is missing, and every yield and every fold is a recording cell.
+
+The three specific activities that are computable, cuts 2, 3 and Crude Enzyme 2, sit in Section 6.7 Worked examples, and in Section 5.8 Purification summary, where the run is balanced stage by stage.
+
+Extract 1, the cut 1 pellet, the material recovered from the dialysis bag and the gel pool have no recorded assay, so their total activity and specific activity are not computable and the balance is not closed.
+
+\subsection{Error budget and water budget}
+
+\begin{equation}
+ \frac{\mathrm{d}C}{\mathrm{d}A} = 1.16\ \text{mg/mL per absorbance unit}
+ \label{eq:err}
+\end{equation}
+
+The low readings are where absorbance noise bites hardest: $C$ is linear in $A_{540}$ with slope 1.16 mg/mL per absorbance unit, so a fixed absorbance error shows up as 1.16 times the reading and the percent is larger on the smaller $C$.
+
+A 2 s slip over the 300 s incubation is 0.67\,\%.
+
+\begingroup\footnotesize
+\begin{align*}
+\text{Sensitivity of $C$ to $A_{540}$, mg/mL per absorbance} & = dC/dA = 1.16 \\
+\text{Noise $\pm$0.001 at $C$ = 0.500000, in percent} & = 1.16 \times 0.001/0.500000 = 0.23\,\% \\
+\text{Noise $\pm$0.001 at $C$ = 0.320040, in percent} & = 1.16 \times 0.001/0.320040 = 0.36\,\% \\
+\text{Noise $\pm$0.005 at $C$ = 0.500000, in percent} & = 1.16 \times 0.005/0.500000 = 1.16\,\% \\
+\text{Timing slip of 2 s over 300 s, in percent} & = 2/300 = 0.67\,\% \\
+\end{align*}
+\endgroup
+
+The water budget is 7.0 L: 2.00 L PBS, 0.10 L DNS, 0.05 L glucose stock, 0.20 L starch, 0.02 L 1 M HCl, 1.30 L of gel-day buffer (200 mL stacking buffer, 100 mL resolving buffer, 1 L tank buffer made from 5$\times$ stock), 0.20 L acrylamide-bis stock, 0.04 L of water for the Bradford working reagent, 3.00 L of staining and destaining solutions, and roughly 0.05 L of rinsing.
+
+DNS carries its own NaOH, so no separate 2 M NaOH is made and no NaOH water is in the budget.
+
+No separate assay buffer is made, so no assay-buffer water is in the budget: the assay runs in the PBS batch, counted once.
+
+The standards take 15.6 mL of PBS, the screening dilutions 78.6 mL, and the six quantitative tubes plus the blank tube take 12.25 mL of tube solution with no PBS at all, so the 2.0 L batch covers the dialysis, the bed rinse and the rinsing as well.
+
+The dialysis bag is soaked in distilled water for 20 min, a volume not recorded, and no resin hydration water is used: the column arrives packed.
+
+The draw on the 2.0 L PBS batch, and the reserve it leaves:
+
+\begin{center}
+\footnotesize
+\begin{tabular}{lc}
+\toprule
+\textbf{Draw} & \textbf{Volume (mL)} \\
+\midrule
+dialysis, 3 fills of 150 mL & 450.0 \\
+extraction, 2 x 30 mL & 60.0 \\
+bed rinse & 20.0 \\
+cut 4 pellet redissolved, 6 x 2.0 mL & 12.0 \\
+glucose standards, PBS in six 3.0 mL tubes carrying 0.25 mL starch & 15.6 \\
+quantitative tubes, 7 x 1.75 mL, no PBS top-up & 0.0 \\
+screening dilutions, 37 x 0.8 + 70 x 0.7 & 78.6 \\
+Bradford tubes & 8.0 \\
+A280 cuvette, 107 reads at 0.7 mL & 74.9 \\
+rinsing & 50.0 \\
+Total draw on the 2000 mL batch & 769.1 \\
+Reserve left in the batch & 1230.9 \\
+\bottomrule
+\end{tabular}
+\end{center}

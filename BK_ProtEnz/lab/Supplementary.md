@@ -255,7 +255,7 @@ The DNS assay reads **all** reducing sugar present, and there are two sources ot
 - **BE** — the extract already contains free sugar (its own glucose). Without this correction every reading is inflated by whatever the tuber started with. Adding DNS *before* the enzyme makes it a true zero-time control rather than a simulated one.
 - **BS** — the starch preparation carries reducing ends from partial hydrolysis during preparation or storage. This is why the starch is made fresh.
 
-A third correction is needed when starch concentration differs between formats. The screen runs at 1.67 % (w/v) starch and the quantitative assay at 50 % — **8.3-fold** — and rate depends on substrate concentration. This is why the screen ranks fractions but is never reported as an absolute number.
+A third correction is the substrate blank. The standards as run carry no starch, so the starch's own reducing ends sit in every sample reading, and $A_{BS}$, starch + PBS + DNS boiled with no enzyme, has to be measured and subtracted. The screen and the quantitative assay are built on the same basis: 0.2 mL of sample, 0.8 mL of 1× PBS and 0.25 mL of 1 % starch before DNS, 10.5 mL final, so the starch concentration in the reaction is $1 \times 0.25 / 1.25 = 0.20$ % (w/v) in both formats, and no substrate-concentration factor separates a screening reading from a quantitative reading. A screening reading converts through the same chain as a stage assay, carrying only its own dilution factor, so the screen ranks the fractions and the activity of the pooled product comes from the same assay run on the pool.
 
 ### S4.4 Error budget
 

@@ -1,0 +1,51 @@
+% !TEX program = xelatex
+\documentclass[12pt,a4paper]{article}
+\usepackage{hcmut}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{longtable}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{tikz}
+\usetikzlibrary{shapes,arrows,arrows.meta,positioning,calc}
+
+% fill-in blank for a recorded value; width optional
+\newcommand{\rec}[1][1.2cm]{\underline{\hspace{#1}}}
+
+% loose spacing so long \texttt{...} strings do not stretch lines past the margin
+\sloppy
+
+% recording-sheet tables: small type, tight column separation
+\newcommand{\sheet}{\footnotesize\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.25}}
+% longtable takes \sheet inside its head and the head rows become misplaced; set the same sizes outside the table and restore them after
+\newcommand{\sheetstart}{\footnotesize\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.25}}
+\newcommand{\sheetend}{\normalsize\setlength{\tabcolsep}{6pt}\renewcommand{\arraystretch}{1}}
+% small bold header cell: keeps long header words inside their column
+\newcommand{\thead}[1]{{\footnotesize\bfseries #1}}
+
+\begin{document}
+
+\input{Sections/0-Title}
+
+\tableofcontents
+\newpage
+
+\input{Sections/1-Abstract}
+\input{Sections/2-Experimental-Theory}
+\input{Sections/3-Equipment-Material}
+\input{Sections/4-Method}
+\input{Sections/5-Results-Discussion}
+\input{Sections/6-Calculation}
+\input{Sections/7-Conclusion}
+
+% reference page: English heading, listed in the table of contents
+\renewcommand{\refname}{References}
+\addcontentsline{toc}{section}{References}
+\input{Sections/8-References}
+
+\end{document}

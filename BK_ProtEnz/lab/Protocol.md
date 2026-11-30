@@ -202,15 +202,31 @@ Dissolve in ~800 mL distilled water, bring to **1000 mL**. Do not adjust pH. Use
 
 #### Laemmli buffer, 4× — 10 mL
 
-| Ingredient            |                              Amount |
-| --- | --- |
-| Tris-HCl 0.5 M pH 6.8 |                                5 mL |
-| SDS                   |                               0.4 g |
-| Glycerol              |                                2 mL |
-| Bromophenol blue      |                               ~4 mg |
-| β-Mercaptoethanol     | **0.4 mL — add fresh, in the hood** |
+Supplementary: `S11` electrophoresis recipe check · `S11.2` treatment buffer
 
-Mix until dissolved. Use one part 4× to four parts sample.
+Two recipes are on the course sheet; make both and record which bottle is in use at the bench.
+
+| Recipe A |    Amount |
+| --- | --- |
+| 4× stacking gel buffer |  **2.5 mL** |
+| SDS 10 %               |  **4.0 mL** |
+| Glycerol               |  **2.0 mL** |
+| Dithiothreitol (DTT)   |  **0.31 g** |
+| Bromophenol blue (BPB) |  **2 mg** |
+| ddH₂O                  | to 10 mL |
+
+Store at −70 °C. Dilute **50 µL + 50 µL sample** to give the working 2× concentration.
+
+| Recipe B |    Amount |
+| --- | --- |
+| Glycerol               |  **4.0 mL** |
+| Tris-HCl 1 M pH 6.8    |  **2.4 mL** |
+| SDS                     |  **0.8 g** |
+| BPB                      |  **4 mg** |
+| β-Mercaptoethanol        |  **0.5 mL — add fresh, in the hood** |
+| ddH₂O                    |  **3.1 mL** |
+
+Recipe B is printed as **2×** and is at the working strength; **the 50 µL + 50 µL dilution makes it 1× at the tube**. Use 1 part buffer to 1 part sample.
 
 #### Saturated (NH₄)₂SO₄ — 50 mL
 

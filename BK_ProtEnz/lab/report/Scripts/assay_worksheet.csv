@@ -1,0 +1,8 @@
+stage,level,df,A_s
+blank tube,zero,,
+extract1,neat,1,
+extract1,1:5,5,
+extract1,1:10,10,
+extract1,1:20,20,
+crude2,1:20,20,
+gel_pool,1:5,5,

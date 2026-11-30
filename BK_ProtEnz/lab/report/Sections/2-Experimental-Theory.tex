@@ -1,0 +1,101 @@
+\section{EXPERIMENTAL THEORY}
+
+\subsection{$\beta$-Amylase from sweet potato}
+
+$\beta$-Amylase (1,4-$\alpha$-D-glucan maltohydrolase, EC 3.2.1.2) hydrolyses $\alpha$-1,4 glucosidic bonds from the \emph{non-reducing} ends of starch and amylopectin, releasing maltose two residues at a time. It cannot cross the $\alpha$-1,6 branch point, so it leaves limit dextrins. This is the $\alpha$/$\beta$ distinction that governs which products appear in the assay: $\beta$-amylase yields maltose, $\alpha$-amylase yields glucose and short oligosaccharides.
+
+Sweet potato tuber is a documented source of the enzyme \cite{usda}, and a crystalline preparation was reported as early as 1948 \cite{balls}. The structure is well defined: the enzyme is a tetramer of identical subunits of 498 residues, molecular weight 55{,}880, with 222 symmetry, solved from the crystal structure PDB 1FA2 \cite{che}. The arithmetic is consistent with the gel-filtration measurement of the native protein, 209 kDa (cultivar Tainung No. 57) and 239 kDa (cultivar Chailai) \cite{cha}: $4 \times 55.88 = 223.5$ kDa. Plant $\beta$-amylases are Ca$^{2+}$-dependent, and Chang et al. \cite{cha} report an optimum at 50\,$^{\circ}$C, together with ammonium sulfate fractionation followed by gel-filtration chromatography and yields of 73--76\,\%.
+
+\subsection{The DNS activity assay}
+
+Reducing sugars reduce 3,5-dinitrosalicylate in hot alkaline solution to 3-amino-5-nitrosalicylic acid, which is red-brown and absorbs maximally at 540 nm. The measured analyte is the reducing sugar released into the reaction, read against a glucose standard, so the uptake is reported in glucose-equivalent $\mu$mol. The dye responds to reducing power, and maltose has one reducing end, the hemiacetal of its second glucose: each maltose released by $\beta$-amylase is read as one glucose equivalent, and the $\mu$mol figure is a count of reducing ends, not the mass of maltose. The colour a sugar develops per reducing end is not the same for every sugar, so the glucose basis is the calibration the run reads against, the reading is a glucose equivalent, and Miller's procedure \cite{mil} states this for the maltose the $\beta$-amylase releases. The activity unit is defined by the rate of release: \textbf{1 U} is 1 $\mu$mol of reducing sugar, as glucose equivalent, released per minute under the recorded conditions of the assay. The commercial procedure built on Berfeld's work \cite{ber} defines its unit differently, 1.0 mg of maltose released in 3 min at pH 4.8 and 20\,$^{\circ}$C, and that definition is not the unit this run reports.
+
+The reading is a total, not a net, because DNS reacts with \emph{every} reducing sugar present. The standards carry the same 0.25 mL of 1\,\% starch the samples carry, so the reducing ends the starch brings from partial hydrolysis during manufacture and storage sit in the curve as they sit in the sample, and no separate substrate blank is read. The machine is zeroed with the blank tube, starch and buffer in place of the sample, at every measurement, and the blank's reading is not recorded. DNS is prepared in hot alkaline solution: NaOH and Rochelle salt (potassium sodium tartrate) are made part of the reagent itself, so the alkaline conditions and the tartrate that stabilises the colour come with the dye, and no separate NaOH is added to the tube. The starch is prepared fresh and the extract is kept cold.
+
+The concentration is read on the basis the course gives, $C = 1.16\,A_{540} + 0.0776$ mg glucose per mL of measuring solution, and the activity follows a fixed six-step chain, given in Section 6.6 Activity chain. Standards, quantitative samples and screening samples all run in the same tube, 1 mL of sample, 0.25 mL of 1\,\% starch and 0.5 mL DNS, 1.75 mL of tube solution in a 3.0 mL tube, so one basis serves the whole run and no tube volume is read on a volume that belongs to a different tube.
+
+\subsection{Ammonium sulfate fractionation}
+
+Proteins precipitate when the ionic strength is high enough to strip their hydration shell; the salt concentration at which a given protein comes out is its solubility curve, and it is the basis of salting-out fractionation. The salt is added as solid, so saturation is a mass-to-volume ratio read against the solubility at the working temperature:
+
+\begin{equation}
+ S = \frac{m}{c_{\text{sat}}(T)\,V_{f}}
+ \label{eq:satmass}
+\end{equation}
+
+with $m$ the total mass of (NH$_4$)$_2$SO$_4$ added, $V_{f}$ the volume the solution is read at, and $c_{\text{sat}}(T)$ the solubility at the working temperature, about 0.71 g/mL at 4\,$^{\circ}$C. The 20, 25, 33 and 40\,\% ladder the cuts were built to, on the 30.0 mL of Extract 1, asks for cumulative masses 4.26, 5.32, 7.03 and 8.52 g. Solid (NH$_4$)$_2$SO$_4$ does not increase the volume when it dissolves, so $V_{f}$ is the volume the extract started at, 30.0 mL, not a volume read after the salt has gone in: the 11.6 g the run recorded on the 30.0 mL is $11.6/(0.71 \times 30.0) = 54.5\,\%$, and every cut is computed on the same 30.0 mL. A claim that the volume grows when the salt dissolves puts the saturation on a larger volume and every percent comes out low. The three numbers that fix the saturation are the mass, the volume the cut is read at, and the temperature, and the solubility used is the value taken from the reagent label and the solubility table at that temperature. A precipitation at 65\,\% and one at 75\,\% precipitate different protein sets, and the same mass gives a higher saturation in the cold than at 25\,$^{\circ}$C, because the solubility is lower. Fractionation by cuts uses the same formula twice: a cut that starts from a supernatant already at saturation $S_{k-1}$ takes the mass of the step, not the mass of the level, by equation \ref{eq:satstep}, so the mass of the first cut is not the mass of the last. The pellets of the early cuts are kept, the pellet of the last cut is redissolved as the product, so the activity that leaves the supernatant cut by cut is the precipitation working, and the saturation each cut was built to is a recorded number.
+
+\subsection{Dialysis}
+
+A 6--12 kDa molecular-weight-cutoff membrane retains the enzyme and passes ions and small solutes by diffusion. Ammonium sulfate must be removed before chromatography, because high ionic strength changes protein solubility inside the column and the gradient disturbs the elution profile. The external buffer is changed twice, then the container is filled and left overnight, and the driving force is the volume ratio between external buffer and sample, so the volume poured in at each fill is what the run records; the endpoint is checked by matching the conductivity inside the bag to the external PBS.
+
+\subsection{Gel filtration}
+
+Gel filtration (size-exclusion chromatography, SEC) separates by size \cite{rod,ucl}: molecules too large for the bead pores are excluded and elute at the void volume $V_{0}$; molecules that enter the pores are delayed. The distribution coefficient, written $K_{d}$ by the manufacturer and $K_{\text{av}}$ in the purification literature, is
+
+\begin{equation}
+ K_{d} = \frac{V_{\text{e}} - V_{0}}{V_{\text{t}} - V_{0}}
+ \label{eq:kav}
+\end{equation}
+
+where $V_{\text{e}}$ is the elution volume of a protein, $V_{0}$ the void volume, and $V_{\text{t}}$ the total available volume measured with a small molecule such as vitamin B$_{12}$ \cite{bio}. It is the standard linear basis for reading a molecular weight off a calibration \cite{rod}: molecular weight is plotted against $V_{\text{e}}$ (or against $K_{d}$) on the calibration standards, and the mass of the sample is read off the line. The gel's exclusion limit is the mass above which a molecule cannot enter the pores at all, so the choice of grade decides where the sample comes out.
+
+The gel used in this run is Bio-Gel P \cite{bio}, porous polyacrylamide beads copolymerized from acrylamide and $N,N'$-methylenebisacrylamide, shipped dry, hydrophilic and essentially nonionic, and unable to support microbial growth. The medium family is dextran (Sephadex), polyacrylamide (Bio-Gel P) and agarose (Bio-Gel A) \cite{ucl}; a narrow fractionation range gives higher resolution, a wide range separates a wider set of sizes when the mass of the target is not known, and smaller beads give higher resolution at a lower flow rate \cite{rod}. The grade on the bottle is recorded.
+
+\begin{table}[H]
+ \centering
+ \caption{Bio-Gel P grades: bead size, bed volume per gram of dry gel and fractionation range}
+ \begin{tabular}{>{\raggedright\arraybackslash}p{30mm}>{\raggedright\arraybackslash}p{34mm}>{\raggedright\arraybackslash}p{34mm}>{\raggedright\arraybackslash}p{44mm}}
+ \hline
+ \thead{Gel} & \thead{Hydrated beads ($\mu$m)} & \thead{Bed volume (mL/g dry)} & \thead{Fractionation range (Da)} \\
+ \hline
+ P-30, medium & 90--180 & 9 & 2,500--40,000 \\
+ P-30, fine & 45--90 & 9 & 2,500--40,000 \\
+ P-60, medium & 90--180 & 11 & 3,000--60,000 \\
+ P-60, fine & 45--90 & 11 & 3,000--60,000 \\
+ P-100, medium & 90--180 & 12 & 5,000--100,000 \\
+ P-100, fine & 45--90 & 12 & 5,000--100,000 \\
+ \hline
+ \end{tabular}
+\end{table}
+
+The exclusion limits of the Bio-Gel P family run from 100 to 100,000 Da \cite{bio}, so a native tetramer of 220 kDa, measured at 209--239 kDa by gel filtration, is above the limit of every P grade and is fully excluded: it elutes in the void, together with the high-mass aggregates the purification is trying to remove. A medium whose fractionation range reaches above 220 kDa is needed to admit the tetramer into the bed: the published ranges reaching that mass are P-150, P-200, P-300, and the agarose gels, and the assay of Chang et al. \cite{cha} ran the sweet potato enzyme on a range that admits it. Two consequences: the grade recorded from the bottle must be checked against 220 kDa, and any $K_{d}$, folded mass, or purity read from the calibration line is valid only if the tetramer was inside the fractionation range, not excluded from it.
+
+The manufacturer's procedure for building a bed from dry beads \cite{bio} is reference for this run, not a step in it: dry beads are added gradually to buffer, hydrate fully in 12 h at 20\,$^{\circ}$C or 4 h starting at 100\,$^{\circ}$C for P-30 through P-100, and the slurry is made with twice as much buffer as the expected packed bed volume. The column used here arrives with the bed already packed, so no column-making work is carried out, and hydration time, dry mass, and slurry volume are not in the run's record. The bed volume is computed from the tube's geometry, inner diameter and bed height, by equation \ref{eq:bed}.
+
+Load volume is kept small relative to the bed, because a large load smears the bands and the peaks stop separating \cite{rod}. The dialysed sample is applied at the top of the bed by gravity, and the flow is set at 1--2 mL/min.
+
+\subsection{SDS-PAGE and protein quantification}
+
+The discontinuous system of Laemmli \cite{lae} stacks the sample in a 4\,\% gel at pH 6.8, concentrating it into a sharp band by moving chloride and glycine ions, then separates it in a 12\,\% resolving gel at pH 8.8. Sodium dodecyl sulfate binds about 1.4 g per g of protein and gives every chain the same charge density; $\beta$-mercaptoethanol reduces the disulfide bonds. The sweet potato $\beta$-amylase subunit is 55.88 kDa, so a fully reduced sample runs as a single band near that mass. A band near 112 kDa is an incompletely reduced dimer, and a band near 224 kDa is the native tetramer.
+
+Protein in the precipitation cuts is measured by the Bradford dye-binding method \cite{bra}: Coomassie Brilliant Blue G-250 binds the protein and the dye complex is read at 595 nm against a bovine serum albumin standard curve, so the concentration is read from the fit, not from a coefficient:
+
+\begin{equation}
+ \text{Protein (mg/mL)} = \frac{A_{595} - b_{\text{B}}}{a_{\text{B}}\,V_{\text{sample}}\,(\mu\text{L})} \times \text{dilution factor}
+ \label{eq:bradford}
+\end{equation}
+
+with $a_{\text{B}}$ and $b_{\text{B}}$ the slope and intercept fitted from the BSA standards, $a_{\text{B}}$ in absorbance per $\mu$g of protein in the tube, and $V_{\text{sample}}$ the volume of sample added to the tube. Bradford is run once in this procedure, after the salt precipitation, on the four cuts, in a tube of 5.0 mL working reagent, 0.2 mL of sample and 0.8 mL of 1$\times$ PBS, 6.0 mL final, so the standard series is on the mass basis, $\mu$g of protein in the tube. The G-250 dye of the Bradford reagent is not the R-250 dye of the gel staining solution: the two are different dyes, and the stain in the gel is not a protein assay. Detergent, reducing agent, and the salt left in a precipitated sample interfere with the dye response, so the Bradford reading needs the sample diluted into the range the standard curve spans, and the dilution factor recorded.
+
+The Bradford dye number is the protein base in this procedure. No A$_{260}$ reading is taken anywhere in the run, so the absorbance-ratio protein formula, and the A$_{280}$/A$_{260}$ purity window that goes with it, are not used: the run has no A$_{260}$ record to put in them. Specific activity follows:
+
+\begin{equation}
+ \text{specific activity} = \frac{\text{U/mL}}{\text{protein (mg/mL)}} = \text{U/mg}
+ \label{eq:sa}
+\end{equation}
+
+\subsection{Purification summary, protein recovery, and yield}
+
+Protein recovery, activity yield, and fold purification are three separate numbers, and the purification table reports all three:
+
+\begin{align}
+ \text{protein recovery (\%)} &= \frac{\text{protein in the step}}{\text{protein in Extract 1}} \times 100 \label{eq:protrec} \\
+ \text{activity yield (\%)} &= \frac{\text{total activity in the step}}{\text{total activity in Extract 1}} \times 100 \\
+ \text{fold purification} &= \frac{\text{specific activity of the step}}{\text{specific activity of Extract 1}}
+\end{align}
+
+A 4.3\,\% recovery with 50\,\% activity in the product, and 8.3-fold purification, is a specific case: most of the protein is lost, a good part of the activity is kept, and the specific activity rises. In this run none of the three is computable: the volumes of Extract 1, Crude Enzyme 2 and the gel pool are recorded, 30.0, 12.0 and 10.0 mL, and the activity at Extract 1, on the material recovered from the dialysis bag and on the pool is a recording cell, while cut 1's pellet converts above the top standard so no activity is computed for it, so Section 5.8 Purification summary is a table of recording cells on recorded volumes. The purification table and the activity record must be read together, because a low activity yield with a good protein recovery means the enzyme has been inactivated, and a good activity yield with a poor protein recovery means the product is not enriched.
+
+The reference standard for the work is the protocol of Chang and co-workers on sweet potato $\beta$-amylase \cite{cha}: acetone powder, extraction, ammonium sulfate precipitation, dialysis, and column chromatography, with activity in U/g fresh weight, reported as 6.3 U/g and 30.4 U/g after purification. This report's activity is in U/mL on measured volumes, from the 1 mL of diluted sample in the tube over the 5 min incubation, so no activity is expressed per gram of fresh weight and the 100 g raw tuber mass is not part of the activity chain. The volume ratio between external buffer and sample is what keeps the salt gradient from running back into the sample; in this run the ratio is not fixed by a measured volume: the bottle is filled to the top, so the ratio follows from the volume recorded at each change.
+

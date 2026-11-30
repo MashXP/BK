@@ -1,0 +1,398 @@
+\section{METHOD}
+
+\subsection{Process flow, and the session plan}
+
+\begin{figure}[H]
+ \centering
+ \begin{tikzpicture}[node distance=10mm,
+ box/.style={draw, rounded corners, text width=24mm, align=center, font=\small}]
+ \node[box] (p1) {Session P1: reagents and stocks};
+ \node[box, right=of p1] (ext) {Week 1: extraction, Extract 1};
+ \node[box, right=of ext] (as) {Week 1: solid (NH$_4$)$_2$SO$_4$, Crude Enzyme 2};
+ \node[box, right=of as] (assay) {Week 2: glucose curve, DNS on the stages and the cuts, Bradford};
+ \node[box, below=10mm of assay] (dial) {Week 3: dialysis, bottle full, clarification};
+ \node[box, left=of dial] (gel) {Week 4: Bio-Gel P, fractions to the third peak, screening, pooling};
+ \node[box, left=of gel] (page) {Week 5: gel stocks, SDS-PAGE, purification table};
+ \draw[-{Stealth}] (p1) -- (ext);
+ \draw[-{Stealth}] (ext) -- (as);
+ \draw[-{Stealth}] (as) -- (assay);
+ \draw[-{Stealth}] (assay) -- (dial);
+ \draw[-{Stealth}] (dial) -- (gel);
+ \draw[-{Stealth}] (gel) -- (page);
+ \end{tikzpicture}
+ \caption{Process flow of the run. The fractions collected through the third peak are the purification product, and that set goes to SDS-PAGE.}
+\end{figure}
+
+The work runs in six blocks: a preparation session P1 the day before Week 1, then Weeks 1 to 5 at 5 h per week, with Week 5 the SDS-PAGE day.
+
+Every step below is numbered.
+
+All operations on the enzyme are at 0--4\,$^{\circ}$C, the cold chain is recorded, and the centrifuge is set at 4000 $\times$ g throughout: the course sheet specifies 10{,}000 $\times$ g, and the rotor available caps at 4000 $\times$ g, so the spins are repeated at the lower force.
+
+The centrifuge is a regular, non-refrigerated rotor, so every spin is 5 min with the tube pre-chilled in the ice bath: a longer spin on a rotor at room temperature warms the sample.
+
+The gel filtration column is supplied as a pre-packed bed, so no resin preparation is carried out in this run: no dry gel is weighed, no hydration, no slurry, no pouring.
+
+Elution runs until the A$_{280}$ trace shows the peaks, and collection stops after the third peak, so the fractions collected up to the stop are the main product of the purification, and the fraction count at the stop is a recorded number.
+
+The DNS assay is run twice: once in Week 2 on Extract 1 and Crude Enzyme 2, once in Week 4 on the fractions and the pooled product.
+
+The electrophoresis stocks are made on the SDS-PAGE day, since SDS in solution loses its effect on storage and APS is used in the same session it is dissolved in.
+
+\subsection{Session P1 --- reagents, the day before Week 1}
+
+\begin{enumerate}[label=\textbf{\arabic*.}, leftmargin=*]
+ \item \textbf{1$\times$ PBS, 2.0 L.}
+ \begin{itemize}[leftmargin=1.4em,nosep]
+  \item Only Na$_2$HPO$_4$ is available.
+
+  Weigh 14.196 g Na$_2$HPO$_4$ anhydrous, by equation \ref{eq:mass}: $0.050 \times 2.0 \times 141.96 = 14.196$ g.
+  \item Dissolve it in about 1.6 L of distilled water.
+  \item Titrate to pH 7.4 $\pm$ 0.1 with 1 M HCl.
+
+  The salt alone reads about pH 9.8, so the titration is what makes the value.
+  \item Top up with distilled water to 2.0 L.
+
+  The acid volume is a process estimate, not a recorded number: 10.94 mL of 1 M HCl per litre, about 22 mL for the batch, from equation \ref{eq:hh}.
+  \item Measure and record the pH.
+
+  The batch is made and measured at 25\,$^{\circ}$C, and the assay runs at 37\,$^{\circ}$C; the pH at 37\,$^{\circ}$C is not recorded.
+
+  The ionic strength is $\approx$ 139 mM.
+  \item Use this batch as the assay medium: the starch, the standards and the reaction are built in it, so the assay pH is this batch's measured pH and no separate assay buffer is made.
+  \item Store at 4\,$^{\circ}$C.
+ \end{itemize}
+ \item \textbf{Bradford reagent, 100 mL, in the Bio-Rad concentrate form, and the BSA standard, 10 mg/mL.}
+ \begin{itemize}[leftmargin=1.4em,nosep]
+  \item Dissolve 0.1 g Coomassie Brilliant Blue G-250 in 25 mL ethanol.
+  \item Add 50 mL 85\,\%(v/v) phosphoric acid.
+  \item Make to 100 mL with water, and filter before use.
+  \item At use, dilute the concentrate 1:5 with distilled water: 10 mL concentrate + 40 mL water = 50 mL working reagent, 5.0 mL per tube, enough for 10 tubes, the 6 standards and the 4 cuts.
+  \item Make the BSA standard at 10 mg/mL in 1$\times$ PBS.
+
+  The standards are 0, 0.2, 0.4, 0.6, 0.8 and 1.0 mL per tube, 2000--10000 $\mu$g of protein in the tube.
+  \item The dye is G-250, not the R-250 of the gel staining solution, and the two are not interchangeable.
+ \end{itemize}
+ \item \textbf{Glucose standard stock, 1\,\% (w/v), 10 mg/mL, 100 mL.} Dissolve 1.00 g anhydrous D-glucose in 1$\times$ PBS and make to 100 mL.
+
+ Prepare fresh.
+ \item \textbf{DNS reagent, 100 mL.} Prepare 1/10 of the Lab 1 recipe \cite{mil}: dissolve 1 g of 3,5-dinitrosalicylic acid in 40 mL of distilled water, dissolve 1.6 g NaOH in 15 mL of distilled water, mix the two, keep the mixture below 50 °C, then add 30 g potassium sodium tartrate little by little, stir until it dissolves, cover the beaker, make up to 100 mL, and store in an amber bottle in the dark.
+
+ Record the masses as weighed.
+\end{enumerate}
+
+\begin{table}[H]
+ \centering
+ \caption{Final product of session P1}
+ \begin{tabular}{>{\raggedright\arraybackslash}p{7.4cm}>{\raggedright\arraybackslash}p{7.4cm}}
+ \hline
+ \textbf{Product} & \textbf{Condition met} \\
+ \hline
+ PBS (assay medium included), glucose standard stock, DNS & pH measured, stored \\
+ Bradford reagent (G-250 concentrate) and BSA standard, 10 mg/mL & made to volume, filtered, 50 mL working reagent at 1:5 \\
+ \hline
+ \end{tabular}
+\end{table}
+
+\subsection{Week 1 --- extraction and ammonium sulfate precipitation}
+
+\begin{enumerate}[label=\textbf{\arabic*.}, leftmargin=1.6em]
+ \item \textbf{Weigh 100 g of raw sweet potato.} Record the mass.
+ \item \textbf{Extract \cite{cha}.}
+ \begin{itemize}[leftmargin=1.4em,nosep]
+  \item Grind the tuber with 30 mL cold 1$\times$ PBS.
+  \item Rinse with a further 30 mL cold 1$\times$ PBS.
+  \item Filter through 3--4 layers of cheesecloth.
+  \item The filtrate is \textbf{Extract 1}, 60 mL, split 30 mL kept cold and 30 mL taken to the beaker.
+
+  Keep it at 0--4\,$^{\circ}$C.
+ \end{itemize}
+ \item \textbf{Add the salt \cite{cha}.}
+ \begin{itemize}[leftmargin=1.4em,nosep]
+  \item Put the 30 mL of Extract 1 in a beaker standing in the ice bath.
+  \item Add solid (NH$_4$)$_2$SO$_4$, 11.6 g in total, in four portions, with slow stirring.
+  \item Stir each portion to full dissolution before the next.
+  \item Build each portion from spoonfuls of about 0.5 g, added until the mixture turns cloudy, so no portion mass is weighed.
+  \item Solid (NH$_4$)$_2$SO$_4$ adds no volume, so the mixture stays at 30.0 mL and every cut is read on 30.0 mL.
+ \end{itemize}
+ \item \textbf{Run the four cuts.}
+ \begin{itemize}[leftmargin=1.4em,nosep]
+  \item After each portion, stir 20--30 min on ice.
+  \item Spin 5 min at 4000 $\times$ g in a Falcon 15 mL tube pre-chilled in the ice bath.
+
+  One spin per cut, four spins in total.
+  \item Keep every pellet, label it, store it.
+  \item Return the supernatant to the beaker, and add the next portion to it.
+ \end{itemize}
+ \item \textbf{Recover the cut 4 pellet.} Collect it in 6 eppendorf tubes, 2.0 mL of cold 1$\times$ PBS in each, 12.0 mL in total.
+
+ Label it \textbf{Crude Enzyme 2}.
+ \item \textbf{Check the precipitation.}
+ \begin{itemize}[leftmargin=1.4em,nosep]
+  \item Take 0.1 mL of the supernatant.
+  \item Dissolve the pellet in 1.0 mL of cold 1$\times$ PBS.
+  \item Dilute both by taking 150 µL of the sample into 850 µL of 1$\times$ PBS, giving DF 6.67, and read A$_{540}$.
+  \item The pellet is read on every cut: 0.864, 0.570, 0.560 and 0.250 on cuts 1, 2, 3 and 4.
+  \item The supernatant reads at DF 6.67 are recording cells.
+ \end{itemize}
+ \item \textbf{Store.} Freeze spare extract at $-$20\,$^{\circ}$C.
+\end{enumerate}
+\begin{table}[H]
+ \centering
+ \caption{Final product of Week 1}
+ \begin{tabular}{>{\raggedright\arraybackslash}p{7.4cm}>{\raggedright\arraybackslash}p{7.4cm}}
+ \hline
+ \textbf{Product} & \textbf{Condition met} \\
+ \hline
+ Extract 1, 60 mL, 30 mL stored cold and 30 mL taken to the beaker & 0--4\,$^\circ$C, filtered through cheesecloth \\
+ Cut 1--3 pellets, kept, labelled and stored, each supernatant returned to the beaker for the next portion & four spins at 4000 $\times$ g, 5 min, Falcon 15 mL, tube pre-chilled \\
+ Crude Enzyme 2, 12.0 mL, the cut 4 pellet in 6 eppendorf with 2.0 mL PBS per tube & white-to-cream floccules seen \\
+ Saturation, 11.6 g of solid salt on 30.0 mL & computed by equation \ref{eq:satmass} on the label's 0.71 g/mL at 4\,$^\circ$C \\
+ Precipitation-completeness check, pellet redissolved in 1.0 mL, 150 µL sample + 850 µL PBS at DF 6.67, 1.75 mL tube, A$_{540}$ read on all four cuts & pellets recorded 0.864, 0.570, 0.560, 0.250; the supernatant side, 0.1 mL diluted 1:20 at DF 20, is not recorded \\
+ \hline
+ \end{tabular}
+\end{table}
+
+\subsection{Week 2 --- glucose standard curve, the first DNS assay, and protein}
+
+\begin{enumerate}[label=\textbf{\arabic*.}, leftmargin=1.6em]
+ \item \textbf{Build the glucose standard curve.}
+ \begin{itemize}[leftmargin=1.4em,nosep]
+  \item Six 3.0 mL tubes: 0, 0.2, 0.4, 0.6, 0.8 and 1.0 mg/mL, from 0, 0.06, 0.12, 0.18, 0.24 and 0.30 mL of the 1\,\% (w/v) glucose stock, 10 mg/mL.
+  \item Per tube: 1.0 mL of standard + 1.25 mL of 1$\times$ PBS + 0.25 mL of 1\,\% starch + 0.5 mL DNS, 1.75 mL of tube solution, boiled 15 min.
+  \item The standards carry the same 0.25 mL of starch the samples carry, so no separate substrate blank is run.
+  \item Tube 0 has no glucose and is the blank the machine is zeroed with; its reading is not recorded, so it is not plotted and not fitted.
+ \end{itemize}
+ \item \textbf{Run the quantitative DNS assay \cite{mil}.} Per tube: 1 mL of diluted sample + 0.25 mL of 1\,\% starch + 0.5 mL DNS, 1.75 mL of tube solution in a 3.0 mL tube.
+
+ Incubate 5 min at 37\,$^{\circ}$C, add the DNS, boil 15 min, cool, and read A$_{540}$; no PBS is added after DNS.
+
+ Run it on Extract 1 and on Crude Enzyme 2, 6 planned levels with 1.75 mL per tube, plus the blank tube: 0.25 mL of starch with 1 mL of 1$\times$ PBS in place of the sample, 12.25 mL of tube solution for the 7 tubes.
+ \item \textbf{Zero the machine with the blank tube at every measurement.} The blank tube is starch and buffer in place of the sample, DNS added; its reading is not recorded, no enzyme blank is run, and no blank is subtracted from a sample reading.
+ \item \textbf{Assay protein by Bradford \cite{bra}.} Per tube: 5.0 mL of working reagent + 0.2 mL of standard or sample + 0.8 mL of 1$\times$ PBS, 6.0 mL final.
+
+ The BSA series is 0, 2000, 4000, 6000, 8000 and 10000 $\mu$g in the tube.
+
+ Run the four precipitation cuts at 200 $\mu$L per tube, once.
+
+ Swirl, and read A$_{595}$ within 10 min.
+ \item \textbf{Compute.}
+ \begin{itemize}[leftmargin=1.4em,nosep]
+  \item Convert each reading through equations \ref{eq:step1} to \ref{eq:step5}.
+  \item Divide the activity by the 5 min incubation and the 1 mL of diluted sample.
+  \item Take protein from the Bradford fit, equation \ref{eq:bradford}.
+  \item Compute specific activity by equation \ref{eq:sa}, naming the protein base for each stage.
+ \end{itemize}
+\end{enumerate}
+
+\begin{table}[H]
+ \centering
+ \caption{Final product of Week 2}
+ \begin{tabular}{>{\raggedright\arraybackslash}p{7.4cm}>{\raggedright\arraybackslash}p{7.4cm}}
+ \hline
+ \textbf{Product} & \textbf{Condition met} \\
+ \hline
+ Standard curve, six 3.0 mL tubes with 0.25 mL of 1\,\% starch in each & $R^{2} \geq 0.98$, fitted range 0.2--1.0 mg/mL, band $A_{540}$ 0.115--0.818 \\
+ Activity on the stages and the precipitation cuts, 1.75 mL tube, machine zeroed with the blank tube & reading inside the standards' band 0.115--0.818 on $A_{540}$ \\
+ Protein by Bradford, BSA series on the mass basis, 6.0 mL tube & reading inside 2000--10000 $\mu$g in the tube, read within 10 min \\
+ \hline
+ \end{tabular}
+\end{table}
+
+\subsection{Week 3 --- dialysis and clarification}
+
+\begin{enumerate}[label=\textbf{\arabic*.}, leftmargin=1.6em]
+ \item \textbf{Test the dialysis bag.} Cut a 5 mL piece, seal it, and check that it does not leak.
+
+ Record the result.
+ \item \textbf{Dialyse \cite{cha}.}
+ \begin{itemize}[leftmargin=1.4em,nosep]
+  \item Soak the bag 20 min in distilled water.
+  \item Put the 12.0 mL of \textbf{Crude Enzyme 2} in the bag.
+  \item Fill the bottle to the top with cold 1$\times$ PBS, 150 mL per fill.
+  \item Change the external buffer after 2 h, and run 6 h in total: three fills, 450 mL of PBS.
+ \end{itemize}
+ \item \textbf{Harvest.} Recover the sample from the bag: 2.0 mL against the 12.0 mL loaded, so 10.0 mL is unaccounted for.
+ \item \textbf{Clarify.} Spin 4000 $\times$ g for 5 min, twice, with the tube pre-chilled in the ice bath.
+
+ Filter through a 0.45 $\mu$m low-protein-binding filter only if the supernatant stays cloudy.
+ \item \textbf{Check the column as supplied.} The column is a burette-like tube supplied with the bed packed and equilibrated, so no equilibration is done.
+
+ Record the inner diameter, about 1.0 cm, and the bed height, about 20 cm.
+
+ The bed volume is 15.7 mL.
+ \item \textbf{Rinse the bed with 1$\times$ PBS.} Record the rinse volume, the effluent pH and the effluent A$_{280}$.
+
+ The bed is never allowed to dry.
+
+ These are recording cells.
+ \item \textbf{Apply 0.4 mL of the clarified sample to the bed.} 1.6 mL of the 2.0 mL recovered is not applied.
+\end{enumerate}
+
+\begin{table}[H]
+ \centering
+ \caption{Final product of Week 3}
+ \begin{tabular}{>{\raggedright\arraybackslash}p{7.4cm}>{\raggedright\arraybackslash}p{7.4cm}}
+ \hline
+ \textbf{Product} & \textbf{Condition met} \\
+ \hline
+ Dialysed sample, 2.0 mL recovered from the bag, clarified & 10.0 mL unaccounted for against the 12.0 mL loaded, 0.4 mL applied to the bed \\
+ Bed rinse & effluent pH and A$_{280}$ recorded, bed never dry \\
+ \hline
+ \end{tabular}
+\end{table}
+
+\subsection{Week 4 --- gel filtration, screening, pooling, and the second DNS assay}
+
+\begin{enumerate}[label=\textbf{\arabic*.}, leftmargin=1.6em]
+ \item \textbf{Load.} Apply 0.4 mL of the clarified sample by gravity to the 15.7 mL bed \cite{bio,rod}.
+ \item \textbf{Elute.} Run the long column pump-aided at a measured flow of 1 mL/min; it is the main product.
+
+ Run the short column alongside it.
+ \item \textbf{Collect.}
+ \begin{itemize}[leftmargin=1.4em,nosep]
+  \item Start at fraction 1, 2.0 mL per tube.
+  \item Stop after the third peak: 37 fractions on the long column, 70 on the short.
+  \item The cumulative volume at the stop is 74.0 mL on the long column and 140.0 mL on the short.
+  \item Take the fractions collected up to the stop as the main product.
+  \item Split each fraction into two aliquots, freeze at $-$20\,$^{\circ}$C, thaw on ice.
+ \end{itemize}
+ \item \textbf{Read A$_{280}$ on every fraction} against the same 1$\times$ PBS the bed arrived in, at 5 fold dilution on the long column and 3 fold dilution on the short.
+ \item \textbf{Screen.}
+ \begin{itemize}[leftmargin=1.4em,nosep]
+  \item Dilute the fractions 5 fold on the long column and 3 fold on the short before the tube is built: 0.2 mL of fraction with 0.8 mL of 1$\times$ PBS at DF 5, 0.3 mL of fraction with 0.7 mL of 1$\times$ PBS at DF 3, giving 1.0 mL of diluted fraction per tube.
+  \item Per tube: 1 mL of the diluted fraction + 0.25 mL of 1\,\% starch + 0.5 mL DNS, 1.75 mL of tube solution in a 3.0 mL tube, 5 min at 37\,$^{\circ}$C, boil 15 min, cool; no PBS is added after DNS.
+  \item Read A$_{540}$ tube by tube.
+
+  The basis is the same as the quantitative assay, so the Week 2 standards apply directly, with $DF = 5$ on the long column and $DF = 3$ on the short, and the machine zeroed with the blank tube at every measurement.
+ \end{itemize}
+ \item \textbf{Pool.} Pool every fraction at or above 50\,\% of the maximum A$_{280}$, and record the pooled volume.
+
+ Long column: fractions 1 to 5 pooled, 10.0 mL at 2.0 mL per tube.
+
+ Short column: not pooled, fractions 2, 3 and 4 kept as separate 2.0 mL tubes, with the $A_{540}$ peak at fraction 4 and tubes 12 and 41 at the plate background.
+ \item \textbf{Run the second DNS assay \cite{mil} on the pool} on the same 1.75 mL tube basis, 1 mL of pool in place of the diluted sample, machine zeroed with the blank tube.
+
+ Run Bradford on the pool: 5.0 mL of working reagent + 0.2 mL of pool + 0.8 mL of 1$\times$ PBS.
+
+ The pool reading, the pool volume in the tube, the dilution and the pool protein are recording cells.
+
+ No A$_{260}$ reading exists in the run.
+\end{enumerate}
+
+\begin{table}[H]
+ \centering
+ \caption{Final product of Week 4}
+ \begin{tabular}{>{\raggedright\arraybackslash}p{7.4cm}>{\raggedright\arraybackslash}p{7.4cm}}
+ \hline
+ \textbf{Product} & \textbf{Condition met} \\
+ \hline
+ Fractions to the third peak, the main product & 2.0 mL per tube recorded, every fraction read, stop recorded as 37 and 70 fractions, cumulative 74.0 mL and 140.0 mL \\
+ Pooled gel product & long column fractions 1 to 5 pooled, 10.0 mL at 2.0 mL per tube; short column not pooled, fractions 2, 3 and 4 kept as separate 2.0 mL tubes \\
+ Activity and protein on the pool & 1.75 mL tube basis with the band test 0.115--0.818, protein by Bradford on the pool with the dilution recorded; both are recording cells in this run \\
+\hline \hline
+ \end{tabular}
+\end{table}
+
+\subsection{Week 5 --- SDS-PAGE day: gel stocks, the run, and the purification table}
+
+\begin{enumerate}[label=\textbf{\arabic*.}, leftmargin=1.6em]
+ \item \textbf{SDS, 10\,\%, 10 mL.} Dissolve 1 g SDS in 10 mL.
+
+ Make it on the SDS-PAGE day, and use it the same day.
+ \item \textbf{4$\times$ resolving gel buffer, 200 mL, 1.5 M Tris-HCl pH 8.8.}
+ \begin{itemize}[leftmargin=1.4em,nosep]
+  \item Dissolve 36.4 g Tris base and 0.8 g SDS in 150 mL water.
+  \item Adjust to pH 8.8 with 1 M HCl, and make to 200 mL.
+  \item SDS is in the stock, so the gel is built on the stock's pH.
+ \end{itemize}
+ \item \textbf{4$\times$ stacking gel buffer, 100 mL, 0.5 M Tris-HCl pH 6.8.}
+ \begin{itemize}[leftmargin=1.4em,nosep]
+  \item Dissolve 6 g Tris base and 0.4 g SDS in 60 mL water.
+  \item Adjust to pH 6.8 with 1 M HCl, and make to 100 mL.
+ \end{itemize}
+ \item \textbf{Tank buffer 5$\times$, 1 L \cite{lae}.}
+ \begin{itemize}[leftmargin=1.4em,nosep]
+  \item Dissolve 15.1 g Tris base, 72 g glycine and 5 g SDS in water, and make to 1 L, pH 8.3.
+  \item Dilute 1:5 to 1$\times$ before use, with no further adjustment.
+ \end{itemize}
+ \item \textbf{2$\times$ treatment buffer, recipe 1, 10 mL.} Mix 2.5 mL 4$\times$ stacking buffer, 4 mL 10\,\% SDS, 2 mL glycerol, 0.31 g DTT and 0.002 g bromophenol blue, and make to 10 mL.
+ \item \textbf{2$\times$ treatment buffer, recipe 2, 10 mL.}
+ \begin{itemize}[leftmargin=1.4em,nosep]
+  \item Mix 4 mL glycerol, 2.4 mL 1 M Tris-HCl pH 6.8, 0.8 g SDS, 4 mg bromophenol blue, 0.5 mL $\beta$-mercaptoethanol and 3.1 mL water.
+  \item The quantities as written sum to 4$\times$ strength, so a working 2$\times$ dilution gives 0.12 M Tris, 4\,\% SDS and 20\,\% glycerol, the same as recipe 1.
+  \item Record which recipe is in the bottle, and the concentration at the point of use.
+ \end{itemize}
+ \item \textbf{APS 10\,\%, 10 mL.} Dissolve 1 g ammonium persulfate in 10 mL.
+
+ Prepare fresh, and use in the same session.
+ \item \textbf{Acrylamide-bis stock, 30\,\% T, 2.7\,\% C, 200 mL.}
+ \begin{itemize}[leftmargin=1.4em,nosep]
+  \item Dissolve 60 g acrylamide and 1.6 g bisacrylamide in water, and make to 200 mL.
+  \item Make it on the SDS-PAGE day.
+ \end{itemize}
+ \item \textbf{Cast the resolving gel, 12\,\%.} For an 8 mL gel: 3.20 mL acrylamide-bis stock 30\,\% T 2.7\,\% C, 2.00 mL 4$\times$ resolving buffer, 2.72 mL water, 80 $\mu$L 10\,\% APS, 8 $\mu$L TEMED.
+
+ Record the volumes used.
+ \item \textbf{Cast the stacking gel, 4\,\%.} For a 3 mL gel: 0.40 mL acrylamide-bis stock, 0.75 mL 4$\times$ stacking buffer, 1.82 mL water, 30 $\mu$L 10\,\% APS, 3 $\mu$L TEMED.
+ \item \textbf{Prepare the samples.}
+ \begin{itemize}[leftmargin=1.4em,nosep]
+  \item The sheet's basis is 20 $\mu$L of sample with 5 $\mu$L of 6$\times$ loading buffer in a 25 $\mu$L mixture, heated 5 min in a water bath, then cooled.
+  \item The run used the 2$\times$ treatment bottle at the sheet's volume ratio, so the stock in the mixture sits at 5/25 = 0.2 of its label strength.
+  \item The sheet's 6$\times$ stock at that fraction is a working 1.20$\times$; the run's 2$\times$ stock gives 0.40$\times$, so the lane is 3.00 fold weaker: SDS 1.60\,\% against 4.80\,\%, glycerol 8.00\,\% against 24.00\,\%, DTT 0.080 M against 0.240 M.
+  \item Heat 95\,$^{\circ}$C 5 min, and centrifuge briefly.
+  \item Compute the mass to load from the measured protein concentration, and record the volume and the protein mass per lane.
+ \end{itemize}
+ \item \textbf{Load the lanes.} The sheet loads 20--30 $\mu$L of sample and 5--10 $\mu$L of protein ladder per lane.
+
+ The volumes loaded are recording cells.
+ \item \textbf{Run the gel.}
+ \begin{itemize}[leftmargin=1.4em,nosep]
+  \item Pre-run 100 V for 15 min.
+  \item Stack at 70 V, then run 120 V after the dye front.
+  \item Record the voltages.
+
+  The current is not recorded.
+ \end{itemize}
+ \item \textbf{Make the staining and destaining solutions, 1 L each, on the SDS-PAGE day.}
+ \begin{itemize}[leftmargin=1.4em,nosep]
+  \item Staining: 0.25 g Coomassie brilliant blue R, 400 mL methanol, 70 mL acetic acid, water to 1 L, giving 0.025\,\% dye.
+  \item Destain I: 400 mL methanol and 70 mL acetic acid, water to 1 L.
+  \item Destain II: 50 mL methanol and 70 mL acetic acid, water to 1 L.
+ \end{itemize}
+ \item \textbf{Stain and destain \cite{ber}.} Stain 30 min with the 0.025\,\% solution made that day, and record the time.
+
+ Destain 30 min with Destain I, then 30 min with Destain II, 60 min in total.
+ \item \textbf{Read the gel.}
+ \begin{itemize}[leftmargin=1.4em,nosep]
+  \item Photograph the gel, and paste the image into \texttt{Figures/gel.png}.
+  \item Record the number of ladder bands visible, and the bands in each lane.
+  \item 0 ladder bands and 0 sample bands are recorded, ladder included.
+
+  No image is in \texttt{Figures/gel.png}, so the gel is reported by the recorded band counts.
+ \end{itemize}
+ \item \textbf{Compute the purification table.} Specific activity by equation \ref{eq:sa}, total activity, yield and fold purification by equations \ref{eq:yield} and \ref{eq:fold}, with the protein base named for each stage.
+\end{enumerate}
+
+\begin{table}[H]
+ \centering
+ \caption{Final product of Week 5}
+ \begin{tabular}{>{\raggedright\arraybackslash}p{7.4cm}>{\raggedright\arraybackslash}p{7.4cm}}
+ \hline
+ \textbf{Product} & \textbf{Condition met} \\
+ \hline
+ Gel stocks made on the SDS-PAGE day & pH measured at the stated values, used the same day \\
+ Stained gel & every ladder band visible, discrete band in the active lanes \\
+ Purification summary & yields below 100\,\%, fold purification computed, protein bases named \\
+ \hline
+ \end{tabular}
+\end{table}
+
+
+
+
+
+
+
+
+
