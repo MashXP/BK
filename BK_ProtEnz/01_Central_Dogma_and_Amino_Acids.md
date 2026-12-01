@@ -50,13 +50,13 @@ $$\text{H}_2\text{N}-\text{C}_\alpha(\text{H})(\text{R})-\text{COOH} \quad \xrig
 
 ### 2.3 Classification by Side Chain ($\text{R}$-group) Properties
 
-| Group | Count | Residues | Key Characteristics |
-| :--- | :---: | :--- | :--- |
-| **Nonpolar, Aliphatic** | 7 | Gly (G), Ala (A), Pro (P), Val (V), Leu (L), Ile (I), Met (M) | Hydrophobic core drivers; Proline has rigid cyclic pyrrolidine ring; Met has thioether. |
-| **Aromatic** | 3 | Phe (F), Tyr (Y), Trp (W) | Hydrophobic; conjugated $\pi$ rings absorb UV light ($\lambda_{\max} \approx 280\text{ nm}$, predominantly $\text{Trp} > \text{Tyr}$). |
-| **Polar, Uncharged** | 5 | Ser (S), Thr (T), Cys (C), Asn (N), Gln (Q) | Hydrophilic, form H-bonds; Cys forms covalent disulfide bonds ($-\text{S}-\text{S}-$). |
-| **Positively Charged (Basic)** | 3 | Lys (K), Arg (R), His (H) | Net positive charge at physiological pH (~7.4); His ($\text{p}K_a \approx 6.0$) acts as general acid/base catalyst. |
-| **Negatively Charged (Acidic)** | 2 | Asp (D), Glu (E) | Second carboxyl group ($-\text{COO}^-$); net negative charge at physiological pH. |
+| Group                           | Count | Residues                                                      | Key Characteristics                                                                                                                    |
+| :------------------------------ | :---: | :------------------------------------------------------------ | :------------------------------------------------------------------------------------------------------------------------------------- |
+| **Nonpolar, Aliphatic**         |   7   | Gly (G), Ala (A), Pro (P), Val (V), Leu (L), Ile (I), Met (M) | Hydrophobic core drivers; Proline has rigid cyclic pyrrolidine ring; Met has thioether.                                                |
+| **Aromatic**                    |   3   | Phe (F), Tyr (Y), Trp (W)                                     | Hydrophobic; conjugated $\pi$ rings absorb UV light ($\lambda_{\max} \approx 280\text{ nm}$, predominantly $\text{Trp} > \text{Tyr}$). |
+| **Polar, Uncharged**            |   5   | Ser (S), Thr (T), Cys (C), Asn (N), Gln (Q)                   | Hydrophilic, form H-bonds; Cys forms covalent disulfide bonds ($-\text{S}-\text{S}-$).                                                 |
+| **Positively Charged (Basic)**  |   3   | Lys (K), Arg (R), His (H)                                     | Net positive charge at physiological pH (~7.4); His ($\text{p}K_a \approx 6.0$) acts as general acid/base catalyst.                    |
+| **Negatively Charged (Acidic)** |   2   | Asp (D), Glu (E)                                              | Second carboxyl group ($-\text{COO}^-$); net negative charge at physiological pH.                                                      |
 
 ### 2.4 Ionization State & Isoelectric Point ($\text{pI}$)
 Amino acids are amphoteric diprotic/triprotic electrolytes:

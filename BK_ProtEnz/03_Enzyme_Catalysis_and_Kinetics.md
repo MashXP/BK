@@ -350,3 +350,9 @@ Uncompetitive:        ES + I ⇌ ESI          I binds only the ES form
 
 Mixed:                E + I ⇌ EI   and   ES + I ⇌ ESI   (affinities differ)
 ```
+
+| Regime                     | Condition            | Simplified Velocity Equation                              | Reaction Order | Physical State of Enzyme                                                   |
+| :------------------------- | :------------------- | :-------------------------------------------------------- | :------------- | :------------------------------------------------------------------------- |
+| **Low $[\text{S}]$**       | $[\text{S}] \ll K_m$ | $v_0 \approx \left(\frac{V_{\max}}{K_m}\right)[\text{S}]$ | **1st Order**  | Free enzyme ($[\text{E}] \approx [\text{E}]_T$); linear rate increase      |
+| **Half-Saturation**        | $[\text{S}] = K_m$   | $v_0 = \frac{V_{\max}}{2}$                                | Mixed          | Half of active sites occupied ($[\text{ES}] = \frac{1}{2}[\text{E}]_T$)    |
+| **Saturated $[\text{S}]$** | $[\text{S}] \gg K_m$ | $v_0 \approx V_{\max}$                                    | **0th Order**  | Enzyme fully saturated ($[\text{ES}] \approx [\text{E}]_T$); plateau phase |
