@@ -1,0 +1,242 @@
+[
+  {
+    "question": "Recombinant proteins are produced by:",
+    "options": ["Cloning a gene into an expression vector and expressing it in a host cell", "Purifying proteins from blood", "Chemical synthesis only", "Blotting"],
+    "answer": "Cloning a gene into an expression vector and expressing it in a host cell",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Which two technical features make bacterial expression difficult?",
+    "options": ["Disulfide bonds and glycosylation", "Fast growth", "Low cost", "Simple media"],
+    "answer": "Disulfide bonds and glycosylation",
+    "shuffleOptions": true
+  },
+  {
+    "question": "The three factor groups for choosing an expression system are:",
+    "options": ["Technical, safety and economic", "Genetic, physical, chemical", "Cost, speed, color", "Promoter, tag, marker"],
+    "answer": "Technical, safety and economic",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Bacterial production accounts for about what share of recombinant protein commercial value?",
+    "options": ["25-30%", "70-80%", "5-10%", "50%"],
+    "answer": "25-30%",
+    "shuffleOptions": true
+  },
+  {
+    "question": "A disadvantage of E. coli expression is:",
+    "options": ["Glycosylation is impossible and proteins form inclusion bodies", "Slow growth", "Hard to cultivate", "No fermentation data"],
+    "answer": "Glycosylation is impossible and proteins form inclusion bodies",
+    "shuffleOptions": true
+  },
+  {
+    "question": "The five components of an E. coli expression vector plus ori are:",
+    "options": ["Promoter, ribosome binding site, translation initiation site, marker and ori", "Promoter, terminator, intron, exon, ori", "ori, ampR, lacZ, T7, RBS", "Tag, MCS, ori, marker, terminator"],
+    "answer": "Promoter, ribosome binding site, translation initiation site, marker and ori",
+    "shuffleOptions": true
+  },
+  {
+    "question": "The strongest promoter in the chapter's table is:",
+    "options": ["T7", "LacUV5", "Trp", "Arabinose"],
+    "answer": "T7",
+    "shuffleOptions": true
+  },
+  {
+    "question": "P_L promoter is induced by:",
+    "options": ["Heat", "IPTG", "Arabinose", "Methanol"],
+    "answer": "Heat",
+    "shuffleOptions": true
+  },
+  {
+    "question": "A strong promoter is not always good because it can cause:",
+    "options": ["Translation machinery saturation and inclusion bodies", "Promoter deletion", "Plasmid loss always", "No mRNA"],
+    "answer": "Translation machinery saturation and inclusion bodies",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Promoter leakage is problematic when:",
+    "options": ["The recombinant protein is toxic to E. coli", "The promoter is weak", "Cells grow slowly", "IPTG is absent"],
+    "answer": "The recombinant protein is toxic to E. coli",
+    "shuffleOptions": true
+  },
+  {
+    "question": "A T7 promoter vector requires a host that supplies:",
+    "options": ["T7 RNA polymerase", "lacI only", "Reverse transcriptase", "Ligase"],
+    "answer": "T7 RNA polymerase",
+    "shuffleOptions": true
+  },
+  {
+    "question": "In the DE3 design, T7 RNA polymerase is encoded on the chromosome under:",
+    "options": ["A lac promoter with lacI repression", "The T7 promoter", "Trp promoter", "Constitutive P_GAP"],
+    "answer": "A lac promoter with lacI repression",
+    "shuffleOptions": true
+  },
+  {
+    "question": "BL21(DE3) is used because it:",
+    "options": ["Carries the DE3 T7 polymerase cassette", "Is a cloning strain", "Lacks proteases only", "Grows at 42°C"],
+    "answer": "Carries the DE3 T7 polymerase cassette",
+    "shuffleOptions": true
+  },
+  {
+    "question": "The dominant start codon in E. coli (82.6%) is:",
+    "options": ["ATG", "GTG", "TTG", "CTG"],
+    "answer": "ATG",
+    "shuffleOptions": true
+  },
+  {
+    "question": "The most common stop codon in E. coli is:",
+    "options": ["TAA (ochre)", "TGA (opal)", "TAG (amber)", "ATT"],
+    "answer": "TAA (ochre)",
+    "shuffleOptions": true
+  },
+  {
+    "question": "The design rule for termination in E. coli constructs is to:",
+    "options": ["Combine all three stop codons TAA, TGA and TAG", "Use only TAG", "Use no stop codon", "Use ATG twice"],
+    "answer": "Combine all three stop codons TAA, TGA and TAG",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Codon optimization changes:",
+    "options": ["The DNA sequence without changing the amino-acid sequence", "The protein sequence", "The promoter only", "The tag only"],
+    "answer": "The DNA sequence without changing the amino-acid sequence",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Codon optimization is needed because the host:",
+    "options": ["May lack enough tRNAs for the foreign codons", "Lacks ribosomes", "Cannot transcribe", "Has no DNA polymerase"],
+    "answer": "May lack enough tRNAs for the foreign codons",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Inclusion bodies can be beneficial when:",
+    "options": ["The protein is small and the body aids recovery and purification", "The protein is toxic", "Glycosylation is needed", "Secretion is required"],
+    "answer": "The protein is small and the body aids recovery and purification",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Three ways to minimize inclusion bodies are:",
+    "options": ["Lower temperature 15-30°C, low inducer 0.01-0.1 mM IPTG, minimal medium", "Higher temperature, more IPTG, rich medium", "Heat shock, ampicillin, glucose", "Slow centrifugation"],
+    "answer": "Lower temperature 15-30°C, low inducer 0.01-0.1 mM IPTG, minimal medium",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Inclusion bodies are solubilized using:",
+    "options": ["Reagents plus physical factors like sonication or microwave", "Heat only", "Proteinase K only", "Ethanol"],
+    "answer": "Reagents plus physical factors like sonication or microwave",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Insulin lispro is sold under the brand:",
+    "options": ["Humalog 100", "Huminsulin", "Genotropin", "Neupogen"],
+    "answer": "Humalog 100",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Filgrastim (r-metHuG-CSF) is sold as:",
+    "options": ["Neupogen", "Proleukin", "Roferon-A", "Rapilysin"],
+    "answer": "Neupogen",
+    "shuffleOptions": true
+  },
+  {
+    "question": "The recombinant insulin pipeline ends with:",
+    "options": ["Extraction and purification from the fermentation tank product", "Transformation", "Ligation", "Plating"],
+    "answer": "Extraction and purification from the fermentation tank product",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Interferons are:",
+    "options": ["Cytokines, signaling proteins made as first-line defense against viral infections", "Hormones of the pituitary", "Fibrinolytics", "Antibodies"],
+    "answer": "Cytokines, signaling proteins made as first-line defense against viral infections",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Pichia pastoris is used because it is:",
+    "options": ["A eukaryotic cell with folding and modification machinery", "A bacterium", "A virus", "A plant"],
+    "answer": "A eukaryotic cell with folding and modification machinery",
+    "shuffleOptions": true
+  },
+  {
+    "question": "The classic high-efficiency inducible yeast promoter is:",
+    "options": ["P_AOX1, induced by methanol", "P_GAP", "P_YPT1", "T7"],
+    "answer": "P_AOX1, induced by methanol",
+    "shuffleOptions": true
+  },
+  {
+    "question": "P_GAP differs from P_AOX1 because it is:",
+    "options": ["Constitutive, always on without inducer", "Heat-induced", "Low efficiency", "Glyphosate-inducible"],
+    "answer": "Constitutive, always on without inducer",
+    "shuffleOptions": true
+  },
+  {
+    "question": "The visual yeast marker that gives pink ade1 colonies is:",
+    "options": ["ADE1", "HIS4", "URA3", "ARG4"],
+    "answer": "ADE1",
+    "shuffleOptions": true
+  },
+  {
+    "question": "URA3 and URA5 markers use selection with:",
+    "options": ["5-Fluoro-orotic acid", "Kanamycin", "Methanol", "Glucose"],
+    "answer": "5-Fluoro-orotic acid",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Recombinant human serum albumin (HSA) is produced from:",
+    "options": ["Pichia pastoris and other yeasts", "E. coli only", "Insect cells", "Plant chloroplasts"],
+    "answer": "Pichia pastoris and other yeasts",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Molecular farming in plants can produce:",
+    "options": ["Enzymes, vaccine antigens, antibodies, diagnostic and industrial proteins", "Only insulin", "Only antibodies", "Only enzymes"],
+    "answer": "Enzymes, vaccine antigens, antibodies, diagnostic and industrial proteins",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Signal peptides in plant expression direct proteins to:",
+    "options": ["The correct compartment such as ER, chloroplast, vacuole or extracellular space", "The nucleus only", "The ribosome", "The cell wall"],
+    "answer": "The correct compartment such as ER, chloroplast, vacuole or extracellular space",
+    "shuffleOptions": true
+  },
+  {
+    "question": "The main limitation of plant glycosylation is:",
+    "options": ["It is not identical to human glycosylation", "Plants cannot glycosylate", "It requires methanol", "It is impossible"],
+    "answer": "It is not identical to human glycosylation",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Animal cells are preferred when the protein needs:",
+    "options": ["Very human-like processing and glycosylation", "Cheap scale-up", "No PTMs", "Fast growth"],
+    "answer": "Very human-like processing and glycosylation",
+    "shuffleOptions": true
+  },
+  {
+    "question": "A disadvantage of animal-cell expression is:",
+    "options": ["Expensive, slow-growing, technically demanding, hard to scale up", "No glycosylation", "Inclusion bodies", "No secretion"],
+    "answer": "Expensive, slow-growing, technically demanding, hard to scale up",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Stable expression is preferred for industrial production because:",
+    "options": ["The gene is integrated and inherited long-term by the cell line", "It is faster", "It needs no medium", "It avoids integration"],
+    "answer": "The gene is integrated and inherited long-term by the cell line",
+    "shuffleOptions": true
+  },
+  {
+    "question": "CHO cells account for roughly what share of world recombinant therapeutic protein and mAb production?",
+    "options": ["70-80%", "25-30%", "10-20%", "95%"],
+    "answer": "70-80%",
+    "shuffleOptions": true
+  },
+  {
+    "question": "CHO cells productivity is about:",
+    "options": ["3-10 g protein per liter", "0.1 g/L", "50 g/L", "1 mg/L"],
+    "answer": "3-10 g protein per liter",
+    "shuffleOptions": true
+  },
+  {
+    "question": "The correct order of expression systems by increasing complexity as listed is:",
+    "options": ["Gram-negative bacteria, Gram-positive bacteria, yeast, fungi, animal cells, plant cells", "Yeast, bacteria, fungi, plants, animals", "Plants, animals, fungi, yeast, bacteria", "Animal cells, plant cells, yeast, bacteria"],
+    "answer": "Gram-negative bacteria, Gram-positive bacteria, yeast, fungi, animal cells, plant cells",
+    "shuffleOptions": false
+  }
+]

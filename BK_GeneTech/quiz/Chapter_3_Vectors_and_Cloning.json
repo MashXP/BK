@@ -1,0 +1,242 @@
+[
+  {
+    "question": "A clone is best defined as:",
+    "options": ["Biological material genetically identical to the original source", "Any mutated DNA fragment", "A protein purified from cells", "A viral particle"],
+    "answer": "Biological material genetically identical to the original source",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Which four elements must a cloning vector contain?",
+    "options": ["Origin of replication, selectable marker, multiple cloning site, small size", "Promoter, terminator, intron, exon", "ori, lacZ, T7 promoter, His-tag", "Telomere, centromere, ARS, marker"],
+    "answer": "Origin of replication, selectable marker, multiple cloning site, small size",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Restriction endonucleases are often called:",
+    "options": ["Molecular scissors", "Molecular glue", "Molecular cameras", "Molecular zippers"],
+    "answer": "Molecular scissors",
+    "shuffleOptions": true
+  },
+  {
+    "question": "DNA ligase is often called:",
+    "options": ["Molecular glue", "Molecular scissors", "Molecular scalpel", "Molecular ruler"],
+    "answer": "Molecular glue",
+    "shuffleOptions": true
+  },
+  {
+    "question": "In blue-white screening on pUC19, blue colonies indicate:",
+    "options": ["Non-recombinant vector with intact lacZ alpha", "Recombinant plasmid with insert", "No plasmid uptake", "Failed ligation only"],
+    "answer": "Non-recombinant vector with intact lacZ alpha",
+    "shuffleOptions": true
+  },
+  {
+    "question": "EcoRI cleavage of GAATTC produces:",
+    "options": ["Sticky ends with 5'-AATT overhangs", "Blunt ends", "3'-overhangs of TTAA", "Nicked circular DNA"],
+    "answer": "Sticky ends with 5'-AATT overhangs",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Which energy cofactor does T4 DNA ligase use?",
+    "options": ["ATP", "NAD+", "GTP", "UTP"],
+    "answer": "ATP",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Chemical transformation of competent E. coli uses which thermal pulse?",
+    "options": ["42°C heat shock", "95°C heat shock", "37°C overnight", "-80°C freeze only"],
+    "answer": "42°C heat shock",
+    "shuffleOptions": true
+  },
+  {
+    "question": "The three essential cis-acting elements of a YAC are:",
+    "options": ["Telomeres, centromere, and autonomously replicating sequence", "ori, ampR, lacZ", "cos sites, arms, MCS", "Promoter, terminator, poly-A"],
+    "answer": "Telomeres, centromere, and autonomously replicating sequence",
+    "shuffleOptions": true
+  },
+  {
+    "question": "TA cloning relies on which complementary overhangs?",
+    "options": ["3'-A overhang of the Taq product and 3'-T overhang of the T-vector", "5'-AATT EcoRI overhangs", "Blunt ends", "3'-C and 3'-G overhangs"],
+    "answer": "3'-A overhang of the Taq product and 3'-T overhang of the T-vector",
+    "shuffleOptions": true
+  },
+  {
+    "question": "The origin of replication (ori) in a vector determines:",
+    "options": ["Autonomous replication and plasmid copy number", "Antibiotic resistance", "Insert orientation", "Transformant color"],
+    "answer": "Autonomous replication and plasmid copy number",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Selectable marker genes on plasmids are typically:",
+    "options": ["Antibiotic resistance genes such as AmpR", "Fluorescent proteins only", "Restriction enzymes", "Ligase genes"],
+    "answer": "Antibiotic resistance genes such as AmpR",
+    "shuffleOptions": true
+  },
+  {
+    "question": "The multiple cloning site (MCS) is:",
+    "options": ["A clustered stretch of unique restriction sites for insert placement", "The origin of replication", "An antibiotic gene", "A promoter region"],
+    "answer": "A clustered stretch of unique restriction sites for insert placement",
+    "shuffleOptions": true
+  },
+  {
+    "question": "pBR322 screened recombinants by:",
+    "options": ["Insertional inactivation with replica plating", "Blue-white color", "PCR of colonies", "Fluorescence"],
+    "answer": "Insertional inactivation with replica plating",
+    "shuffleOptions": true
+  },
+  {
+    "question": "The first-generation plasmid vector pSC101 had:",
+    "options": ["Very low copy number and a single EcoRI site", "Ultra-high copy number", "An MCS", "Blue-white screening"],
+    "answer": "Very low copy number and a single EcoRI site",
+    "shuffleOptions": true
+  },
+  {
+    "question": "The pET expression system drives transcription with:",
+    "options": ["The bacteriophage T7 promoter", "The lac promoter of E. coli", "A yeast ARS", "A T3 terminator"],
+    "answer": "The bacteriophage T7 promoter",
+    "shuffleOptions": true
+  },
+  {
+    "question": "In lambda phage vectors, the cos sites are:",
+    "options": ["Cohesive ends used for packaging", "Origins of transcription", "Antibiotic markers", "Promoters"],
+    "answer": "Cohesive ends used for packaging",
+    "shuffleOptions": true
+  },
+  {
+    "question": "The maximum insert size of a lambda replacement vector is about:",
+    "options": ["23 kb", "100 kb", "2 kb", "500 kb"],
+    "answer": "23 kb",
+    "shuffleOptions": true
+  },
+  {
+    "question": "YACs can clone inserts of:",
+    "options": ["100 kb up to about 1 Mb", "Up to 10 kb", "Up to 40 kb", "Up to 5 kb"],
+    "answer": "100 kb up to about 1 Mb",
+    "shuffleOptions": true
+  },
+  {
+    "question": "In the restriction-modification system, the host protects its own DNA by:",
+    "options": ["Methylation of recognition sites by a cognate methylase", "Cutting its own sites", "Binding all enzymes", "Removing Mg2+"],
+    "answer": "Methylation of recognition sites by a cognate methylase",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Most Type II restriction enzymes recognize:",
+    "options": ["Palindromic sequences with twofold rotational symmetry", "Random single strands", "RNA duplexes", "Protein-coding exons only"],
+    "answer": "Palindromic sequences with twofold rotational symmetry",
+    "shuffleOptions": true
+  },
+  {
+    "question": "A 6-bp cutter such as EcoRV statistically cuts DNA about every:",
+    "options": ["4,096 bp", "256 bp", "65,536 bp", "1,000 bp"],
+    "answer": "4,096 bp",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Type II restriction enzymes cleave:",
+    "options": ["Within or adjacent to the recognition site, requiring only Mg2+", "More than 1,000 bp away, needing ATP and SAM", "20-30 bp downstream, needing ATP", "At random positions"],
+    "answer": "Within or adjacent to the recognition site, requiring only Mg2+",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Type I restriction enzymes are rarely used in cloning because:",
+    "options": ["They cut at random distant sites, giving unpredictable fragments", "They need no cofactors", "They cut only RNA", "They are heat-stable"],
+    "answer": "They cut at random distant sites, giving unpredictable fragments",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Compared with blunt ends, sticky ends ligate more efficiently because:",
+    "options": ["Complementary overhangs base-pair and hold ends together", "They are longer", "They need ATP only", "They are methylated"],
+    "answer": "Complementary overhangs base-pair and hold ends together",
+    "shuffleOptions": true
+  },
+  {
+    "question": "One unit of restriction endonuclease is defined as the amount that digests:",
+    "options": ["1 µg of reference DNA in 1 hour at optimal temperature", "1 ng in 10 min", "50% of 100 ng in 30 min at 23°C", "1 µg in 10 min at 72°C"],
+    "answer": "1 µg of reference DNA in 1 hour at optimal temperature",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Restriction enzymes can be inactivated by:",
+    "options": ["Heat incubation at 65-80°C or EDTA chelation of Mg2+", "Adding more salt", "Freezing at -20°C", "UV irradiation"],
+    "answer": "Heat incubation at 65-80°C or EDTA chelation of Mg2+",
+    "shuffleOptions": true
+  },
+  {
+    "question": "When choosing a restriction enzyme for cloning, its recognition site must be:",
+    "options": ["Unique in the vector MCS and absent from the insert", "Present twice in the vector", "Inside the antibiotic gene", "Non-palindromic"],
+    "answer": "Unique in the vector MCS and absent from the insert",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Alkaline phosphatase (CIP/SAP) is used on the linearized vector to:",
+    "options": ["Suppress empty-vector self-ligation by removing 5'-phosphates", "Add sticky ends", "Digest the insert", "Methylate sites"],
+    "answer": "Suppress empty-vector self-ligation by removing 5'-phosphates",
+    "shuffleOptions": true
+  },
+  {
+    "question": "A standard ligation incubation with T4 DNA ligase is:",
+    "options": ["16°C overnight or 22°C for 1-2 hours", "37°C for 5 min", "72°C for 30 min", "-20°C overnight"],
+    "answer": "16°C overnight or 22°C for 1-2 hours",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Electroporation transforms cells by:",
+    "options": ["A brief high-voltage pulse creating temporary membrane pores", "CaCl2 and 42°C shock", "Lysozyme treatment", "PEG precipitation"],
+    "answer": "A brief high-voltage pulse creating temporary membrane pores",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Ice-cold CaCl2 treatment of competent cells works because Ca2+:",
+    "options": ["Shields the negative charges of DNA and membrane phospholipids", "Denatures proteins", "Digests the wall", "Raises pH"],
+    "answer": "Shields the negative charges of DNA and membrane phospholipids",
+    "shuffleOptions": true
+  },
+  {
+    "question": "White colonies in blue-white screening arise because:",
+    "options": ["The insert disrupts lacZ alpha, so alpha-complementation fails", "X-Gal is absent", "The vector lacks ampR", "Cells lyse"],
+    "answer": "The insert disrupts lacZ alpha, so alpha-complementation fails",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Small plasmid size (2-10 kb) favors cloning because it:",
+    "options": ["Resists shear and raises transformation efficiency", "Increases insert capacity", "Eliminates the need for markers", "Prevents recombination"],
+    "answer": "Resists shear and raises transformation efficiency",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Isolated lambda left and right arms cannot be packaged alone because:",
+    "options": ["Together at about 30 kb they are below the ~38 kb packaging limit", "They lack cos sites", "They are methylated", "They lack an ori"],
+    "answer": "Together at about 30 kb they are below the ~38 kb packaging limit",
+    "shuffleOptions": true
+  },
+  {
+    "question": "T4 DNA ligase is the standard workhorse because:",
+    "options": ["It ligates both sticky and blunt ends", "It uses NAD+", "It works only on RNA", "It needs no buffer"],
+    "answer": "It ligates both sticky and blunt ends",
+    "shuffleOptions": true
+  },
+  {
+    "question": "A limitation of TA cloning is:",
+    "options": ["Non-directional insertion of the amplicon", "Requirement of restriction enzymes", "Use of proofreading polymerases", "Expensive gels"],
+    "answer": "Non-directional insertion of the amplicon",
+    "shuffleOptions": true
+  },
+  {
+    "question": "PCR products made with a proofreading polymerase clone into T-vectors only after:",
+    "options": ["Post-PCR A-tailing, since blunt ends lack the 3'-A overhang", "Klenow fill-in", "Phenol extraction", "Ethanol precipitation"],
+    "answer": "Post-PCR A-tailing, since blunt ends lack the 3'-A overhang",
+    "shuffleOptions": true
+  },
+  {
+    "question": "The enzyme BamHI takes its name from:",
+    "options": ["Bacillus amyloliquefaciens, strain H, first isolated", "Bacillus megaterium, strain II", "Bacteriophage lambda", "Brevibacterium strain I"],
+    "answer": "Bacillus amyloliquefaciens, strain H, first isolated",
+    "shuffleOptions": true
+  },
+  {
+    "question": "In the pYAC3 architecture, cleavage with Sna BI splits the vector into:",
+    "options": ["Left arm TEL-TRP1-CEN4-ARS and right arm URA3-TEL", "Two identical halves", "A vector and an insert", "Telomere and centromere only"],
+    "answer": "Left arm TEL-TRP1-CEN4-ARS and right arm URA3-TEL",
+    "shuffleOptions": true
+  }
+]

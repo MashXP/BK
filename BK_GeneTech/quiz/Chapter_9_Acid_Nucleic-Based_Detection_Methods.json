@@ -1,0 +1,242 @@
+[
+  {
+    "question": "Who developed agar gels as a culture medium in 1883?",
+    "options": ["Angelina Fannie and Walter Hesse", "Julius Petri", "Hans Christian Gram", "Paul Ehrlich"],
+    "answer": "Angelina Fannie and Walter Hesse",
+    "shuffleOptions": true
+  },
+  {
+    "question": "The Petri dish was invented in 1883 by:",
+    "options": ["Julius Petri", "Robert Koch", "Louis Pasteur", "Gram"],
+    "answer": "Julius Petri",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Hans Christian Gram's 1884 method distinguished:",
+    "options": ["Two major classes of bacteria", "Viruses from bacteria", "Live from dead cells", "RNA from DNA"],
+    "answer": "Two major classes of bacteria",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Paul Ehrlich proposed in 1891 that:",
+    "options": ["Antibodies are responsible for immunity", "DNA is hereditary", "PCR amplifies DNA", "Agar solidifies media"],
+    "answer": "Antibodies are responsible for immunity",
+    "shuffleOptions": true
+  },
+  {
+    "question": "ELISA was developed in 1971 by:",
+    "options": ["Perlmann and Engvall", "Mullis and Southern", "Gram and Petri", "Watson and Crick"],
+    "answer": "Perlmann and Engvall",
+    "shuffleOptions": true
+  },
+  {
+    "question": "The traditional agar plate method reads:",
+    "options": ["Colony growth on selective media", "Fluorescence", "Light emission", "Hybridization bands"],
+    "answer": "Colony growth on selective media",
+    "shuffleOptions": true
+  },
+  {
+    "question": "In Gram staining, the mordant added after crystal violet is:",
+    "options": ["Lugol (iodine)", "Safranin", "Ethanol", "Fuchsin"],
+    "answer": "Lugol (iodine)",
+    "shuffleOptions": true
+  },
+  {
+    "question": "The counterstains used in Gram staining are:",
+    "options": ["Safranin or fuchsin", "Methylene blue only", "Crystal violet", "Lugol"],
+    "answer": "Safranin or fuchsin",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Gram-positive bacteria appear:",
+    "options": ["Purple", "Pink", "Red", "Green"],
+    "answer": "Purple",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Gram-negative bacteria appear:",
+    "options": ["Pink/red", "Purple", "Blue", "Yellow"],
+    "answer": "Pink/red",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Gram-positive cells keep the crystal violet because:",
+    "options": ["Their thick peptidoglycan retains the crystal violet-lugol complex through decolorization", "They have an outer membrane", "They lack peptidoglycan", "They are larger"],
+    "answer": "Their thick peptidoglycan retains the crystal violet-lugol complex through decolorization",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Which structure is present in Gram-negative but absent in Gram-positive walls?",
+    "options": ["Outer membrane", "Thick peptidoglycan", "Plasma membrane", "Cytoplasm"],
+    "answer": "Outer membrane",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Nucleic-acid-based detection methods identify targets by:",
+    "options": ["Their characteristic DNA or RNA sequence", "Colony morphology", "Cell-wall staining", "Antibody binding only"],
+    "answer": "Their characteristic DNA or RNA sequence",
+    "shuffleOptions": true
+  },
+  {
+    "question": "The three groups of nucleic-acid detection methods are:",
+    "options": ["Hybridization-based, amplification-based, sequencing-based", "Color, light, mass", "Agar, stain, probe", "Phage, plasmid, virus"],
+    "answer": "Hybridization-based, amplification-based, sequencing-based",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Southern blot, Northern blot, FISH and DNA probe assays belong to which group?",
+    "options": ["Hybridization-based", "Amplification-based", "Sequencing-based", "Phage-based"],
+    "answer": "Hybridization-based",
+    "shuffleOptions": true
+  },
+  {
+    "question": "PCR, RT-PCR, qPCR, multiplex PCR and LAMP belong to which group?",
+    "options": ["Amplification-based", "Hybridization-based", "Sequencing-based", "Traditional"],
+    "answer": "Amplification-based",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Sanger sequencing and NGS belong to which group?",
+    "options": ["Sequencing-based", "Amplification-based", "Hybridization-based", "Phage-based"],
+    "answer": "Sequencing-based",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Which of these is NOT one of the six listed advantages of nucleic-acid detection?",
+    "options": ["Requires living cultures", "High sensitivity", "Can identify mutations", "Rapid detection"],
+    "answer": "Requires living cultures",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Which is one of the three listed limitations?",
+    "options": ["Cannot distinguish living cells vs dead cells", "Too slow", "Needs antibodies", "Cannot detect mutations"],
+    "answer": "Cannot distinguish living cells vs dead cells",
+    "shuffleOptions": true
+  },
+  {
+    "question": "The limitation 'inhibitors can interfere' applies mainly to:",
+    "options": ["Amplification methods like PCR", "Sequencing", "Gram staining", "Agar plates"],
+    "answer": "Amplification methods like PCR",
+    "shuffleOptions": true
+  },
+  {
+    "question": "RNA instability is a problem for:",
+    "options": ["RNA-based assays such as RT-PCR and Northern blot", "DNA blots only", "Sequencing of plasmids", "Agar plates"],
+    "answer": "RNA-based assays such as RT-PCR and Northern blot",
+    "shuffleOptions": true
+  },
+  {
+    "question": "The correct order of the phage lytic cycle is:",
+    "options": ["Attachment, entry plus host DNA degradation, synthesis, assembly, release", "Entry, attachment, assembly, synthesis, release", "Synthesis, attachment, release, entry, assembly", "Release, entry, synthesis, assembly, attachment"],
+    "answer": "Attachment, entry plus host DNA degradation, synthesis, assembly, release",
+    "shuffleOptions": false
+  },
+  {
+    "question": "The three parts of phage assembly are:",
+    "options": ["Head, tails and tail fibers", "Capsid, envelope, spikes", "Nucleoid, ribosome, wall", "Gag, Pol, Env"],
+    "answer": "Head, tails and tail fibers",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Which phage part recognizes and binds the host?",
+    "options": ["Tail fibers", "Head", "Tail sheath only", "Genome"],
+    "answer": "Tail fibers",
+    "shuffleOptions": true
+  },
+  {
+    "question": "The phage fluorescence method is built by:",
+    "options": ["Inserting GFP and deleting the lytic enzyme gene", "Inserting luxI", "Deleting GFP", "Adding lacZ"],
+    "answer": "Inserting GFP and deleting the lytic enzyme gene",
+    "shuffleOptions": true
+  },
+  {
+    "question": "In the fluorescence method, deleting the lytic enzyme gene means:",
+    "options": ["The cell is not destroyed and stays green full of phages", "The cell lyses faster", "No GFP is made", "Phages cannot attach"],
+    "answer": "The cell is not destroyed and stays green full of phages",
+    "shuffleOptions": true
+  },
+  {
+    "question": "The phage fluorescence signal is read by:",
+    "options": ["Fluorescence microscope; rapid but high cost", "Naked eye in tube", "X-ray film", "ISFET chip"],
+    "answer": "Fluorescence microscope; rapid but high cost",
+    "shuffleOptions": true
+  },
+  {
+    "question": "The bioluminescence phage method is based on:",
+    "options": ["Quorum sensing", "Glycolysis", "Beta-galactosidase", "Gram staining"],
+    "answer": "Quorum sensing",
+    "shuffleOptions": true
+  },
+  {
+    "question": "In quorum sensing, low cell density gives:",
+    "options": ["Individual behaviors", "Group behaviors", "Light", "Lysis"],
+    "answer": "Individual behaviors",
+    "shuffleOptions": true
+  },
+  {
+    "question": "The recombinant phage in the bioluminescence assay carries:",
+    "options": ["luxI", "GFP", "lacZ", "ccp"],
+    "answer": "luxI",
+    "shuffleOptions": true
+  },
+  {
+    "question": "In E. coli O157:H7, luxI codes for AIHL synthase, which uses SAM and ACP to make:",
+    "options": ["OHHL", "Light", "GFP", "Indigo"],
+    "answer": "OHHL",
+    "shuffleOptions": true
+  },
+  {
+    "question": "The OHHLlux bioreporter cell arranges its genes as:",
+    "options": ["luxR, then PL promoter, then luxCDABE producing light", "GFP then lysis", "luxI then luxR", "PL then luxR then luxI"],
+    "answer": "luxR, then PL promoter, then luxCDABE producing light",
+    "shuffleOptions": true
+  },
+  {
+    "question": "The input of the bioluminescence assay is:",
+    "options": ["Recombinant phage carrying luxI plus a bioreporter cell", "Antibody plus antigen", "Agar plate", "Crystal violet"],
+    "answer": "Recombinant phage carrying luxI plus a bioreporter cell",
+    "shuffleOptions": true
+  },
+  {
+    "question": "The phage colorimetric method uses genes coding for:",
+    "options": ["Beta-galactosidase and cytochrome c peroxidase", "GFP and LUC", "Gag and Pol", "LuxCDABE"],
+    "answer": "Beta-galactosidase and cytochrome c peroxidase",
+    "shuffleOptions": true
+  },
+  {
+    "question": "The colorimetric readout is:",
+    "options": ["A colour change in the tube (red/pink to orange/brown)", "Green glow", "X-ray band", "Colony count"],
+    "answer": "A colour change in the tube (red/pink to orange/brown)",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Why can nucleic-acid methods detect unculturable organisms?",
+    "options": ["They read the sequence directly, no growth required", "They incubate longer", "They use selective media", "They stain the wall"],
+    "answer": "They read the sequence directly, no growth required",
+    "shuffleOptions": true
+  },
+  {
+    "question": "A nucleic-acid signal cannot separate a live infection from:",
+    "options": ["The DNA of a dead organism", "A mutation", "A probe", "A plasmid"],
+    "answer": "The DNA of a dead organism",
+    "shuffleOptions": true
+  },
+  {
+    "question": "The correct chronology is:",
+    "options": ["Agar 1883, Petri dish 1883, Gram 1884, Ehrlich 1891, DNA 1953, ELISA 1971, PCR 1983", "Gram 1883, agar 1884, Petri 1891, DNA 1953, ELISA 1971, PCR 1983", "PCR 1983, ELISA 1971, DNA 1953, Ehrlich 1891, Gram 1884, Petri 1883, agar 1883", "ELISA 1883, agar 1884, Gram 1891, DNA 1953, PCR 1971"],
+    "answer": "Agar 1883, Petri dish 1883, Gram 1884, Ehrlich 1891, DNA 1953, ELISA 1971, PCR 1983",
+    "shuffleOptions": false
+  },
+  {
+    "question": "The five steps of the Gram staining sequence are:",
+    "options": ["Fix smear, crystal violet, lugol, decolorize, safranin or fuchsin", "Crystal violet, fix, lugol, fuchsin, decolorize", "Lugol, fix, crystal violet, decolorize, safranin", "Fix, decolorize, crystal violet, lugol, safranin"],
+    "answer": "Fix smear, crystal violet, lugol, decolorize, safranin or fuchsin",
+    "shuffleOptions": false
+  },
+  {
+    "question": "Which advantage follows from detection being sequence-based?",
+    "options": ["Can distinguish closely related organisms and identify mutations", "Cheap agar", "No equipment", "Live/dead discrimination"],
+    "answer": "Can distinguish closely related organisms and identify mutations",
+    "shuffleOptions": true
+  }
+]

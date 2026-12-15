@@ -1,0 +1,242 @@
+[
+  {
+    "question": "Crown gall disease is caused by:",
+    "options": ["Agrobacterium tumefaciens", "Escherichia coli", "Bacillus subtilis", "Rhizobium"],
+    "answer": "Agrobacterium tumefaciens",
+    "shuffleOptions": true
+  },
+  {
+    "question": "The tumour-inducing (Ti) plasmid is about:",
+    "options": ["200 kb", "20 kb", "2 Mb", "5 kb"],
+    "answer": "200 kb",
+    "shuffleOptions": true
+  },
+  {
+    "question": "The T-DNA segment of the Ti plasmid is:",
+    "options": ["15-30 kb", "170 kb", "200 kb", "2 kb"],
+    "answer": "15-30 kb",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Once integrated in the plant genome, the T-DNA causes:",
+    "options": ["Rapid cell division and opine synthesis", "Chlorophyll loss only", "Seed dormancy", "Flowering only"],
+    "answer": "Rapid cell division and opine synthesis",
+    "shuffleOptions": true
+  },
+  {
+    "question": "In the Zaenen et al. (1974) experiment, carbenicillin is used to:",
+    "options": ["Kill Agrobacterium in the medium", "Select transformed plant cells", "Induce vir genes", "Stain the callus"],
+    "answer": "Kill Agrobacterium in the medium",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Callus growing without added phytohormones after the bacterium is killed proves that:",
+    "options": ["The transformed state is a heritable genetic change in the plant cells", "Hormones were still present", "The bacterium survived", "Galls are viral"],
+    "answer": "The transformed state is a heritable genetic change in the plant cells",
+    "shuffleOptions": true
+  },
+  {
+    "question": "In the binary vector strategy, Plasmid A (helper, ~170 kb) keeps:",
+    "options": ["Virulence and host specificity regions", "The T-DNA", "The unique restriction site", "The target gene"],
+    "answer": "Virulence and host specificity regions",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Plasmid B (~20 kb) in the binary system carries:",
+    "options": ["The T-DNA and a unique restriction site", "The vir region", "The host specificity region", "No T-DNA"],
+    "answer": "The T-DNA and a unique restriction site",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Why must the Ti plasmid in the engineering strain have its T-DNA deleted?",
+    "options": ["So native oncogenes cannot cause the gall and T-DNA becomes cargo for the target gene", "To reduce plasmid size", "To stop replication", "To remove vir genes"],
+    "answer": "So native oncogenes cannot cause the gall and T-DNA becomes cargo for the target gene",
+    "shuffleOptions": true
+  },
+  {
+    "question": "The virulence system of Agrobacterium is induced by:",
+    "options": ["Phenolic signals from wounded plant cells", "Antibiotics", "Light", "High salinity"],
+    "answer": "Phenolic signals from wounded plant cells",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Which two proteins sense the phenolic signals and switch on virulence?",
+    "options": ["VirA and VirG", "VirD2 and VirF", "VirB and VirC", "Gag and Pol"],
+    "answer": "VirA and VirG",
+    "shuffleOptions": true
+  },
+  {
+    "question": "VirD2 and VirF act on the T-DNA to generate:",
+    "options": ["The T-DNA transfer complex", "The vir channel", "Opines", "The gall"],
+    "answer": "The T-DNA transfer complex",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Which Vir protein forms the membrane channel transferring T-DNA into the plant cell?",
+    "options": ["VirB", "VirA", "VirG", "VirD2"],
+    "answer": "VirB",
+    "shuffleOptions": true
+  },
+  {
+    "question": "The T-DNA is bounded by:",
+    "options": ["Left and right border sequences (LB and RB)", "cos sites", "LTRs", "ori sites"],
+    "answer": "Left and right border sequences (LB and RB)",
+    "shuffleOptions": true
+  },
+  {
+    "question": "A major limitation of Agrobacterium-mediated transfer is that it is normally used for:",
+    "options": ["Dicots", "Monocots", "All plants equally", "Algae only"],
+    "answer": "Dicots",
+    "shuffleOptions": true
+  },
+  {
+    "question": "The gene gun uses microparticles of:",
+    "options": ["Gold or tungsten coated with DNA", "Silica only", "Calcium phosphate", "Cellulose"],
+    "answer": "Gold or tungsten coated with DNA",
+    "shuffleOptions": true
+  },
+  {
+    "question": "The gene gun is especially suitable for:",
+    "options": ["Monocots such as rice, maize and wheat", "Dicots only", "Animal eggs", "Yeast"],
+    "answer": "Monocots such as rice, maize and wheat",
+    "shuffleOptions": true
+  },
+  {
+    "question": "A disadvantage of biolistic transformation is:",
+    "options": ["Random insertion and tissue damage", "Host restriction", "Need for vir genes", "Low throughput only"],
+    "answer": "Random insertion and tissue damage",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Plant electroporation is typically applied to:",
+    "options": ["Protoplasts and chloroplast transformation", "Intact woody tissue", "Seeds", "Callus only"],
+    "answer": "Protoplasts and chloroplast transformation",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Microinjection in plants delivers DNA:",
+    "options": ["Directly into the nucleus with a fine needle, often on protoplasts", "Into the cell wall", "Into the vacuole only", "Through the gene gun"],
+    "answer": "Directly into the nucleus with a fine needle, often on protoplasts",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Selection-based plant screening works because:",
+    "options": ["The marker co-inserted with the gene lets only transformed cells survive antibiotic or herbicide", "All cells glow", "Callus dies otherwise", "Hormones kill non-transformed cells"],
+    "answer": "The marker co-inserted with the gene lets only transformed cells survive antibiotic or herbicide",
+    "shuffleOptions": true
+  },
+  {
+    "question": "The nptII marker confers resistance to:",
+    "options": ["Kanamycin, neomycin and G418", "Hygromycin", "Glyphosate", "Bleomycin"],
+    "answer": "Kanamycin, neomycin and G418",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Which marker is preferred for chloroplast transformation?",
+    "options": ["aad", "nptII", "bar", "csr1-1"],
+    "answer": "aad",
+    "shuffleOptions": true
+  },
+  {
+    "question": "The bar and pat markers confer resistance to:",
+    "options": ["Phosphinothricin (Basta, glufosinate)", "Glyphosate", "Kanamycin", "Methotrexate"],
+    "answer": "Phosphinothricin (Basta, glufosinate)",
+    "shuffleOptions": true
+  },
+  {
+    "question": "The epsP marker selects for:",
+    "options": ["Glyphosate", "Glufosinate", "Chlorsulfuron", "Hygromycin"],
+    "answer": "Glyphosate",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Which reporter gives a blue colour?",
+    "options": ["GUS (beta-glucuronidase)", "GFP", "LUC", "aad"],
+    "answer": "GUS (beta-glucuronidase)",
+    "shuffleOptions": true
+  },
+  {
+    "question": "GFP as a reporter is read as:",
+    "options": ["Glow under UV", "Blue colour", "Light emission", "Colour change in tube"],
+    "answer": "Glow under UV",
+    "shuffleOptions": true
+  },
+  {
+    "question": "After selection, shoots form when callus is moved to medium with:",
+    "options": ["A different growth hormone balance", "More antibiotic", "Light only", "No nutrients"],
+    "answer": "A different growth hormone balance",
+    "shuffleOptions": true
+  },
+  {
+    "question": "The most efficient animal gene-transfer method is:",
+    "options": ["Viral-mediated transfer", "Microinjection", "Electroporation", "Gene gun"],
+    "answer": "Viral-mediated transfer",
+    "shuffleOptions": true
+  },
+  {
+    "question": "In the retroviral system, the vector (psi+) carries:",
+    "options": ["LTR - gene of interest - LTR", "gag pol env", "Only env", "Ti plasmid regions"],
+    "answer": "LTR - gene of interest - LTR",
+    "shuffleOptions": true
+  },
+  {
+    "question": "The packaging construct (psi-) carries:",
+    "options": ["gag, pol and env", "The gene of interest", "LTRs only", "T-DNA"],
+    "answer": "gag, pol and env",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Packaging cells are engineered so that they:",
+    "options": ["Supply Gag/Pol/Env in trans without producing infectious virus themselves", "Produce unlimited virus", "Lack all viral genes", "Integrate T-DNA"],
+    "answer": "Supply Gag/Pol/Env in trans without producing infectious virus themselves",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Pol provides which enzymes?",
+    "options": ["Reverse transcriptase, integrase and protease", "Structural proteins", "Envelope proteins", "Ligase only"],
+    "answer": "Reverse transcriptase, integrase and protease",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Recombinant retroviral particles are collected from:",
+    "options": ["The culture medium after budding from packaging cells", "The nucleus", "Agar plates", "Insect wings"],
+    "answer": "The culture medium after budding from packaging cells",
+    "shuffleOptions": true
+  },
+  {
+    "question": "In animals, microinjection delivers DNA into the:",
+    "options": ["Male pronucleus of a fertilized egg", "Cytoplasm of a somatic cell", "Nucleus of a red blood cell", "Mitochondrion"],
+    "answer": "Male pronucleus of a fertilized egg",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Injecting the zygote rather than a somatic cell makes the animal transgenic because:",
+    "options": ["Every cell derived from the zygote can carry the transgene", "Zygotes divide faster", "Somatic cells cannot divide", "Pronuclei are larger"],
+    "answer": "Every cell derived from the zygote can carry the transgene",
+    "shuffleOptions": true
+  },
+  {
+    "question": "The verification ladder for transgenes is:",
+    "options": ["DNA (PCR, Southern), RNA (qRT-PCR, Northern), protein (Western, ELISA)", "Protein, DNA, RNA", "RNA, protein, DNA", "Southern, ELISA, PCR only"],
+    "answer": "DNA (PCR, Southern), RNA (qRT-PCR, Northern), protein (Western, ELISA)",
+    "shuffleOptions": true
+  },
+  {
+    "question": "GMO, GMC, GMM and GMA stand for:",
+    "options": ["Genetically modified organisms, cells, microorganisms and animals", "Genes, membranes, genomes, animals", "Gall, meristem, callus, axil", "None of the above"],
+    "answer": "Genetically modified organisms, cells, microorganisms and animals",
+    "shuffleOptions": false
+  },
+  {
+    "question": "The correct order of the five infection steps is:",
+    "options": ["Colonization at wound, VirA/VirG induction, VirD2/VirF complex, VirB transfer, integration", "Integration, transfer, induction, complex, colonization", "Transfer, integration, colonization, induction, complex", "Induction, colonization, integration, transfer, complex"],
+    "answer": "Colonization at wound, VirA/VirG induction, VirD2/VirF complex, VirB transfer, integration",
+    "shuffleOptions": false
+  },
+  {
+    "question": "Wounding matters at the molecular level because:",
+    "options": ["Wound phenolics induce the vir system, so no wound means no T-DNA transfer", "Wounds expose DNA", "Wounds kill bacteria", "Wounds raise temperature"],
+    "answer": "Wound phenolics induce the vir system, so no wound means no T-DNA transfer",
+    "shuffleOptions": true
+  }
+]

@@ -1,0 +1,242 @@
+[
+  {
+    "question": "Who invented the Polymerase Chain Reaction?",
+    "options": ["Kary B. Mullis", "James Watson", "Herbert Boyer", "Kary Banks Mullis-Klenow"],
+    "answer": "Kary B. Mullis",
+    "shuffleOptions": true
+  },
+  {
+    "question": "What is the correct order of the three PCR thermal cycling stages?",
+    "options": ["Denaturation, annealing, extension", "Annealing, denaturation, extension", "Extension, annealing, denaturation", "Denaturation, extension, annealing"],
+    "answer": "Denaturation, annealing, extension",
+    "shuffleOptions": false
+  },
+  {
+    "question": "Taq polymerase is isolated from which organism?",
+    "options": ["Thermus aquaticus", "Pyrococcus furiosus", "Escherichia coli", "Bacillus subtilis"],
+    "answer": "Thermus aquaticus",
+    "shuffleOptions": true
+  },
+  {
+    "question": "At what temperature range does the denaturation step of PCR occur?",
+    "options": ["92-96°C", "45-55°C", "72°C", "37°C"],
+    "answer": "92-96°C",
+    "shuffleOptions": true
+  },
+  {
+    "question": "During agarose gel electrophoresis, DNA migrates toward which electrode?",
+    "options": ["The positive anode", "The negative cathode", "Neither, it stays in the well", "The grounded middle electrode"],
+    "answer": "The positive anode",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Why does DNA loading dye contain glycerol or Ficoll?",
+    "options": ["To make the sample denser so it sinks into the wells", "To stain the DNA", "To digest proteins", "To raise the melting temperature"],
+    "answer": "To make the sample denser so it sinks into the wells",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Ethidium bromide visualizes DNA bands because it:",
+    "options": ["Intercalates between base pairs and fluoresces under UV", "Covalently binds the sugar backbone", "Quenches UV light", "Digests RNA"],
+    "answer": "Intercalates between base pairs and fluoresces under UV",
+    "shuffleOptions": true
+  },
+  {
+    "question": "PCR primers are typically designed to be how long?",
+    "options": ["20-30 nucleotides", "5-8 nucleotides", "100-200 nucleotides", "Exactly 10 nucleotides"],
+    "answer": "20-30 nucleotides",
+    "shuffleOptions": true
+  },
+  {
+    "question": "In RT-PCR, which enzyme converts RNA into cDNA?",
+    "options": ["Reverse transcriptase", "Taq polymerase", "DNA ligase", "RNA polymerase II"],
+    "answer": "Reverse transcriptase",
+    "shuffleOptions": true
+  },
+  {
+    "question": "SYBR Green I fluoresces when it binds to:",
+    "options": ["Any double-stranded DNA", "Single-stranded primers only", "RNA only", "Free dNTPs"],
+    "answer": "Any double-stranded DNA",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Why did early PCR with E. coli DNA Polymerase I (Klenow) require fresh enzyme every cycle?",
+    "options": ["It is heat-labile and inactivated at 95°C denaturation", "It lacks 5' to 3' activity", "It needs ATP", "It binds primers irreversibly"],
+    "answer": "It is heat-labile and inactivated at 95°C denaturation",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Taq polymerase adds a non-template 3'-A overhang, which enables:",
+    "options": ["TA cloning into T-vectors", "Blunt-end ligation", "Blue-white screening", "Sanger sequencing"],
+    "answer": "TA cloning into T-vectors",
+    "shuffleOptions": true
+  },
+  {
+    "question": "High-fidelity polymerases such as Pfu differ from Taq mainly by:",
+    "options": ["Intrinsic 3' to 5' exonuclease proofreading activity", "Being heat-labile", "Adding 3'-A overhangs", "Requiring cold temperatures"],
+    "answer": "Intrinsic 3' to 5' exonuclease proofreading activity",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Hot-start Taq polymerases stay inactive at low temperature because:",
+    "options": ["A reversible inhibitor (antibody or chemical moiety) blocks the catalytic center", "They are denatured", "Mg2+ is absent", "Primers cannot bind"],
+    "answer": "A reversible inhibitor (antibody or chemical moiety) blocks the catalytic center",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Mg2+ in the PCR buffer is important because:",
+    "options": ["It is an obligatory cofactor for DNA polymerase", "It denatures DNA", "It fluoresces", "It digests primers"],
+    "answer": "It is an obligatory cofactor for DNA polymerase",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Excess Mg2+ in a PCR reaction tends to cause:",
+    "options": ["Non-specific bands", "No product at all", "Higher fidelity", "Fluorescence quenching"],
+    "answer": "Non-specific bands",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Forward and reverse primers in a pair should have:",
+    "options": ["Matched melting temperatures within about 2-5°C", "Identical sequences", "Complementary 3' ends always", "GC content above 80%"],
+    "answer": "Matched melting temperatures within about 2-5°C",
+    "shuffleOptions": true
+  },
+  {
+    "question": "The Wallace rule estimates primer Tm as:",
+    "options": ["2°C × (A+T) + 4°C × (G+C)", "4°C × (A+T) + 2°C × (G+C)", "2°C × (G+C) + 4°C × (A+T) only", "10 × GC%"],
+    "answer": "2°C × (A+T) + 4°C × (G+C)",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Multiplex PCR is defined as:",
+    "options": ["Simultaneous amplification of multiple targets with several primer pairs in one tube", "Two sequential rounds of amplification", "Amplification from an RNA template", "Real-time fluorescence monitoring"],
+    "answer": "Simultaneous amplification of multiple targets with several primer pairs in one tube",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Nested PCR maximizes specificity by:",
+    "options": ["Using a second inner primer pair in a second round", "Using more Mg2+", "Running at higher temperature", "Adding a probe"],
+    "answer": "Using a second inner primer pair in a second round",
+    "shuffleOptions": true
+  },
+  {
+    "question": "In real-time qPCR, the cycle threshold (Ct) is:",
+    "options": ["Inversely proportional to the log of the starting template copy number", "Directly proportional to template amount", "Always fixed at cycle 30", "The plateau cycle"],
+    "answer": "Inversely proportional to the log of the starting template copy number",
+    "shuffleOptions": true
+  },
+  {
+    "question": "A standard-curve slope of -3.32 corresponds to:",
+    "options": ["100% amplification efficiency", "50% efficiency", "0% efficiency", "200% efficiency"],
+    "answer": "100% amplification efficiency",
+    "shuffleOptions": true
+  },
+  {
+    "question": "In a TaqMan probe, fluorescence is emitted when:",
+    "options": ["Taq's 5' to 3' exonuclease hydrolyzes the probe and releases the reporter from the quencher", "The probe intercalates into DNA", "The reporter binds Mg2+", "The quencher is heated"],
+    "answer": "Taq's 5' to 3' exonuclease hydrolyzes the probe and releases the reporter from the quencher",
+    "shuffleOptions": true
+  },
+  {
+    "question": "A key limitation of SYBR Green chemistry is:",
+    "options": ["It also fluoresces from primer-dimers and off-target products, so melt-curve analysis is needed", "It cannot detect dsDNA", "It requires a probe per target", "It works only at 4°C"],
+    "answer": "It also fluoresces from primer-dimers and off-target products, so melt-curve analysis is needed",
+    "shuffleOptions": true
+  },
+  {
+    "question": "In an agarose gel, which fragments migrate farthest toward the anode?",
+    "options": ["Smallest fragments", "Largest fragments", "Supercoiled plasmids only", "Fragments with GC-rich sequence"],
+    "answer": "Smallest fragments",
+    "shuffleOptions": true
+  },
+  {
+    "question": "In a uniform agarose gel, electrophoretic mobility of linear dsDNA is proportional to:",
+    "options": ["1 / log10(base pairs)", "log10(base pairs)", "base pairs squared", "the inverse of charge"],
+    "answer": "1 / log10(base pairs)",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Which agarose concentration best resolves small PCR amplicons of 100-1000 bp?",
+    "options": ["1.5-2.0%", "0.7-1.0%", "0.3%", "5%"],
+    "answer": "1.5-2.0%",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Compared with TAE, TBE buffer is preferred when:",
+    "options": ["Sharper resolution of small fragments under 1 kb is needed", "Preparing gels for large fragments", "Running very long electrophoreses", "Lower buffering capacity is wanted"],
+    "answer": "Sharper resolution of small fragments under 1 kb is needed",
+    "shuffleOptions": true
+  },
+  {
+    "question": "The DNA ladder loaded in a reference lane is used to:",
+    "options": ["Determine amplicon size by comparison with known fragments", "Stain the gel", "Neutralize the buffer", "Prevent diffusion of samples"],
+    "answer": "Determine amplicon size by comparison with known fragments",
+    "shuffleOptions": true
+  },
+  {
+    "question": "In vivo, which enzyme unwinds the parental double helix at the replication fork?",
+    "options": ["DNA helicase", "DNA primase", "DNA ligase", "Topoisin only"],
+    "answer": "DNA helicase",
+    "shuffleOptions": true
+  },
+  {
+    "question": "The theoretical PCR yield after n cycles from N0 template copies is:",
+    "options": ["N0 × 2^n", "N0 × n", "2 × N0^n", "N0^n"],
+    "answer": "N0 × 2^n",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Annealing is performed at about Tm - 5°C so that:",
+    "options": ["Primers hybridize specifically without mismatched binding", "DNA denatures", "Taq is activated", "dNTPs are consumed"],
+    "answer": "Primers hybridize specifically without mismatched binding",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Hot-start PCR mainly prevents which problem during room-temperature setup?",
+    "options": ["Non-specific priming and primer-dimer formation", "Template denaturation", "dNTP degradation", "Primer synthesis"],
+    "answer": "Non-specific priming and primer-dimer formation",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Taq polymerase has a higher error rate than Pfu because it:",
+    "options": ["Lacks 3' to 5' proofreading exonuclease activity", "Works at 37°C", "Uses Mn2+", "Adds extra A-tails"],
+    "answer": "Lacks 3' to 5' proofreading exonuclease activity",
+    "shuffleOptions": true
+  },
+  {
+    "question": "A sample with 10^7 starting copies will show a Ct of about 15 while 10^1 copies show Ct about 35. This illustrates that:",
+    "options": ["Higher starting copy number gives an earlier threshold crossing and lower Ct", "Ct is independent of template", "Ct increases with copy number", "Efficiency drops at high copy number"],
+    "answer": "Higher starting copy number gives an earlier threshold crossing and lower Ct",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Melt curve analysis in SYBR Green qPCR is used to:",
+    "options": ["Verify a single specific product peak", "Measure amplification efficiency", "Quench background", "Digest primer-dimers"],
+    "answer": "Verify a single specific product peak",
+    "shuffleOptions": true
+  },
+  {
+    "question": "A primer with more than three G/C bases at its 3' end is avoided because:",
+    "options": ["Strong 3' GC clamps promote non-specific priming", "They lower Tm too much", "They inhibit Taq", "They cause denaturation"],
+    "answer": "Strong 3' GC clamps promote non-specific priming",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Modern thermocyclers replace the mineral-oil overlay of first-generation machines by:",
+    "options": ["A heated lid at about 105°C preventing evaporation", "Larger tubes", "Sealing with parafilm", "Vacuum"],
+    "answer": "A heated lid at about 105°C preventing evaporation",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Amplification efficiency E is calculated from the standard-curve slope as:",
+    "options": ["E = 10^(-1/slope) - 1", "E = slope / 10", "E = 2^slope", "E = 1 - slope"],
+    "answer": "E = 10^(-1/slope) - 1",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Using an intact bacterial colony directly as PCR template describes:",
+    "options": ["Colony PCR", "Nested PCR", "qPCR", "RT-PCR"],
+    "answer": "Colony PCR",
+    "shuffleOptions": true
+  }
+]

@@ -1,0 +1,242 @@
+[
+  {
+    "question": "What is the monomer unit of nucleic acids?",
+    "options": ["Nucleotide", "Amino acid", "Monosaccharide", "Fatty acid"],
+    "answer": "Nucleotide",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Which bond links successive nucleotides in a nucleic acid chain?",
+    "options": ["Phosphodiester bond", "Peptide bond", "Glycosidic bond", "Hydrogen bond"],
+    "answer": "Phosphodiester bond",
+    "shuffleOptions": true
+  },
+  {
+    "question": "In which direction does a nucleic acid chain elongate?",
+    "options": ["5' to 3'", "3' to 5'", "5' to 5'", "3' to 3'"],
+    "answer": "5' to 3'",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Which anionic detergent disrupts the phospholipid bilayer during cell lysis?",
+    "options": ["SDS", "Tris-HCl", "EDTA", "Glycerol"],
+    "answer": "SDS",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Why is EDTA added to lysis buffers?",
+    "options": ["It chelates Mg2+ and Ca2+, depriving nucleases of cofactors", "It denatures proteins", "It precipitates DNA", "It lowers the pH"],
+    "answer": "It chelates Mg2+ and Ca2+, depriving nucleases of cofactors",
+    "shuffleOptions": true
+  },
+  {
+    "question": "After phenol-chloroform extraction and centrifugation, where do nucleic acids reside?",
+    "options": ["Upper aqueous phase", "Middle interphase", "Bottom organic phase", "In the pellet"],
+    "answer": "Upper aqueous phase",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Which solution is used to wash the nucleic acid pellet after precipitation?",
+    "options": ["70% ethanol", "100% isopropanol", "Distilled water", "Phenol-chloroform"],
+    "answer": "70% ethanol",
+    "shuffleOptions": true
+  },
+  {
+    "question": "At which wavelength do nucleic acids show peak absorbance?",
+    "options": ["260 nm", "280 nm", "230 nm", "320 nm"],
+    "answer": "260 nm",
+    "shuffleOptions": true
+  },
+  {
+    "question": "An A260/A280 ratio below 1.6 most likely indicates contamination by:",
+    "options": ["Protein", "Chaotropic salts", "Carbohydrates", "Phenol only"],
+    "answer": "Protein",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Using a 1 cm pathlength, what concentration does an A260 of 1.0 correspond to for dsDNA?",
+    "options": ["50 µg/mL", "40 µg/mL", "33 µg/mL", "20 µg/mL"],
+    "answer": "50 µg/mL",
+    "shuffleOptions": true
+  },
+  {
+    "question": "What is the function of Tris buffer in the phenol-chloroform extraction protocol?",
+    "options": ["Stabilizes pH, typically around 8.0 for DNA partitioning", "Chelates divalent cations", "Denatures proteins", "Precipitates nucleic acids"],
+    "answer": "Stabilizes pH, typically around 8.0 for DNA partitioning",
+    "shuffleOptions": true
+  },
+  {
+    "question": "The middle interphase layer in a phenol-chloroform extract contains:",
+    "options": ["Coagulated denatured proteins and cellular debris", "Dissolved nucleic acids", "Phenol and lipids", "Pure DNA pellet"],
+    "answer": "Coagulated denatured proteins and cellular debris",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Proteinase K is characterized as:",
+    "options": ["A serine protease active in SDS, EDTA and 50-65°C", "A heat-labile endonuclease", "An anionic detergent", "A chaotropic salt"],
+    "answer": "A serine protease active in SDS, EDTA and 50-65°C",
+    "shuffleOptions": true
+  },
+  {
+    "question": "A key advantage of the Proteinase K method over phenol-chloroform extraction is:",
+    "options": ["No toxic organic solvents and very high purity", "Higher DNA yield than phenol-chloroform", "Lower reagent cost", "Faster than spin columns"],
+    "answer": "No toxic organic solvents and very high purity",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Which salts drive nucleic acid adsorption onto silica in spin-column kits?",
+    "options": ["Chaotropic salts such as guanidinium isothiocyanate", "Sodium acetate", "Potassium acetate", "Ammonium sulfate"],
+    "answer": "Chaotropic salts such as guanidinium isothiocyanate",
+    "shuffleOptions": true
+  },
+  {
+    "question": "The cation bridge that binds DNA to silica has which architecture?",
+    "options": ["Silica-O- ... Na+ ... -O-P-DNA", "Silica-Na+ ... DNA-protein", "Phosphate ... K+ ... silica", "DNA ... Mg2+ ... protein"],
+    "answer": "Silica-O- ... Na+ ... -O-P-DNA",
+    "shuffleOptions": true
+  },
+  {
+    "question": "DNA is eluted from a silica column under which conditions?",
+    "options": ["Low-salt buffer or water at alkaline pH", "High chaotropic salt at acidic pH", "70-80% ethanol", "Cold 100% isopropanol"],
+    "answer": "Low-salt buffer or water at alkaline pH",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Binding (adsorption) of DNA to silica is promoted by:",
+    "options": ["High chaotropic salt concentration and pH at or below 7", "Low salt and pH 8.5", "High temperature and EDTA", "Detergent and 4°C"],
+    "answer": "High chaotropic salt concentration and pH at or below 7",
+    "shuffleOptions": true
+  },
+  {
+    "question": "A major advantage of magnetic bead extraction over spin columns is:",
+    "options": ["High automation and scalability without centrifugation", "Higher DNA yield per sample", "Cheaper consumables", "Longer shelf life of eluted DNA"],
+    "answer": "High automation and scalability without centrifugation",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Which extraction method gives the highest DNA yield (about 900-1000 ng)?",
+    "options": ["Liquid-phase phenol-chloroform", "Silica spin column", "Magnetic beads", "Salting-out only"],
+    "answer": "Liquid-phase phenol-chloroform",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Typical extraction time for a silica spin column is:",
+    "options": ["About 30-45 minutes", "2-4 hours", "Overnight", "About 10 minutes"],
+    "answer": "About 30-45 minutes",
+    "shuffleOptions": true
+  },
+  {
+    "question": "A low A260/A230 ratio indicates contamination by:",
+    "options": ["Chaotropic salts, guanidine, EDTA, polysaccharides or phenol", "Protein", "Lipids", "RNA"],
+    "answer": "Chaotropic salts, guanidine, EDTA, polysaccharides or phenol",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Why is the theoretical A260/A280 ratio of pure RNA (~2.0) higher than that of pure DNA (~1.8)?",
+    "options": ["Uracil has higher intrinsic absorbance at 260 nm than thymine", "RNA contains more phosphate groups", "RNA is single-stranded so it absorbs at 280 nm", "RNA binds more protein"],
+    "answer": "Uracil has higher intrinsic absorbance at 260 nm than thymine",
+    "shuffleOptions": true
+  },
+  {
+    "question": "For single-stranded RNA, the concentration factor per 1.0 A260 is:",
+    "options": ["40 µg/mL", "50 µg/mL", "33 µg/mL", "25 µg/mL"],
+    "answer": "40 µg/mL",
+    "shuffleOptions": true
+  },
+  {
+    "question": "For single-stranded DNA or oligonucleotides, the concentration factor per 1.0 A260 is:",
+    "options": ["33 µg/mL", "50 µg/mL", "40 µg/mL", "20 µg/mL"],
+    "answer": "33 µg/mL",
+    "shuffleOptions": true
+  },
+  {
+    "question": "The Beer-Lambert law used in spectrophotometric quantification is:",
+    "options": ["A = ε · c · l", "A = ε + c + l", "A = c / (ε · l)", "A = ε · l / c"],
+    "answer": "A = ε · c · l",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Absorbance at 280 nm is mainly due to:",
+    "options": ["Aromatic amino acids tryptophan, tyrosine and phenylalanine", "Purine bases", "Phosphate backbone", "Chaotropic salts"],
+    "answer": "Aromatic amino acids tryptophan, tyrosine and phenylalanine",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Absorbance at 230 nm indicates contamination by:",
+    "options": ["Organic compounds, chaotropic salts, EDTA, carbohydrates and phenol", "Proteins", "Lipids only", "Nucleotides"],
+    "answer": "Organic compounds, chaotropic salts, EDTA, carbohydrates and phenol",
+    "shuffleOptions": true
+  },
+  {
+    "question": "In alkaline lysis plasmid prep, Solution II contains:",
+    "options": ["NaOH and SDS", "Glucose, Tris, EDTA and RNase A", "Potassium acetate", "70% ethanol"],
+    "answer": "NaOH and SDS",
+    "shuffleOptions": true
+  },
+  {
+    "question": "In alkaline lysis plasmid prep, the role of Solution III (potassium acetate) is:",
+    "options": ["Neutralization: plasmid renatures while genomic DNA precipitates with K-SDS", "Cell lysis", "RNA digestion", "Silica binding"],
+    "answer": "Neutralization: plasmid renatures while genomic DNA precipitates with K-SDS",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Why does covalently closed circular plasmid DNA renature rapidly after neutralization while genomic DNA does not?",
+    "options": ["Its two strands stay topologically intertwined and snap back together", "It is single-stranded", "It has more hydrogen bonds", "It is methylated"],
+    "answer": "Its two strands stay topologically intertwined and snap back together",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Why is 70% ethanol used to wash the pellet instead of 100% ethanol?",
+    "options": ["It removes co-precipitated salts without dissolving the nucleic acid", "It dissolves salts and the DNA together", "It precipitates more DNA", "It neutralizes the pellet"],
+    "answer": "It removes co-precipitated salts without dissolving the nucleic acid",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Why do monovalent cations (Na+, NH4+) promote alcohol precipitation of DNA?",
+    "options": ["They neutralize the negative charges of the phosphate backbone", "They lower the temperature", "They digest proteins", "They raise the pH"],
+    "answer": "They neutralize the negative charges of the phosphate backbone",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Why is TE buffer (Tris-EDTA) used to resuspend long-term stored DNA?",
+    "options": ["Tris buffers pH and EDTA chelates Mg2+ to inhibit nucleases", "TE increases DNA yield", "TE denatures residual protein", "TE precipitates salts"],
+    "answer": "Tris buffers pH and EDTA chelates Mg2+ to inhibit nucleases",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Which methodology requires the smallest sample input volume (100-200 µL)?",
+    "options": ["Silica spin column", "Phenol-chloroform", "Proteinase K liquid-phase", "Magnetic beads at 1 mL input"],
+    "answer": "Silica spin column",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Proteinase K frees genomic DNA during lysis mainly by:",
+    "options": ["Digesting histones and chromatin proteins and inactivating nucleases", "Dissolving the cell wall", "Chelating Mg2+", "Lowering pH"],
+    "answer": "Digesting histones and chromatin proteins and inactivating nucleases",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Ethanol and isopropanol precipitate DNA because they:",
+    "options": ["Decrease the dielectric constant of the solvent", "Increase the dielectric constant", "Hydrolyze phosphodiester bonds", "Denature the phosphate backbone"],
+    "answer": "Decrease the dielectric constant of the solvent",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Long-term storage of extracted RNA is best at:",
+    "options": ["-80°C", "4°C", "-20°C only", "Room temperature"],
+    "answer": "-80°C",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Which cell type is enclosed only by a phospholipid bilayer plasma membrane?",
+    "options": ["Animal cells", "Plant cells", "Gram-positive bacteria", "Gram-negative bacteria"],
+    "answer": "Animal cells",
+    "shuffleOptions": true
+  },
+  {
+    "question": "The correct order of the general extraction workflow is:",
+    "options": ["Sample preparation, cell lysis, separation, purification and precipitation", "Lysis, sample preparation, precipitation, separation", "Separation, lysis, sample preparation, purification", "Purification, separation, lysis, sample preparation"],
+    "answer": "Sample preparation, cell lysis, separation, purification and precipitation",
+    "shuffleOptions": false
+  }
+]

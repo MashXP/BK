@@ -1,0 +1,242 @@
+[
+  {
+    "question": "Blotting methods detect target biomolecules by transferring them from a gel onto:",
+    "options": ["A solid membrane such as nitrocellulose, nylon or PVDF", "A new agarose gel", "A glass slide", "An ion-exchange column"],
+    "answer": "A solid membrane such as nitrocellulose, nylon or PVDF",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Nucleic acid hybridization is the annealing of complementary strands via:",
+    "options": ["Watson-Crick hydrogen bonding", "Phosphodiester bonds", "Disulfide bridges", "Hydrophobic stacking only"],
+    "answer": "Watson-Crick hydrogen bonding",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Southern blotting detects:",
+    "options": ["DNA fragments", "RNA transcripts", "Proteins", "Lipids"],
+    "answer": "DNA fragments",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Northern blotting detects:",
+    "options": ["RNA, mainly mRNA", "Genomic DNA", "Proteins", "Plasmids only"],
+    "answer": "RNA, mainly mRNA",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Western blotting detects:",
+    "options": ["Proteins", "DNA", "RNA", "Carbohydrates"],
+    "answer": "Proteins",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Who developed the Southern blot?",
+    "options": ["Edwin Mellor Southern", "Frederick Sanger", "James Alwine", "Grunstein and Hogness"],
+    "answer": "Edwin Mellor Southern",
+    "shuffleOptions": true
+  },
+  {
+    "question": "In the capillary transfer setup, the stack of absorbent paper towels sits above the membrane to:",
+    "options": ["Drive upward capillary flow that carries DNA out of the gel onto the membrane", "Press the gel flat", "Stain the DNA", "Cool the reservoir"],
+    "answer": "Drive upward capillary flow that carries DNA out of the gel onto the membrane",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Nitrocellulose membranes are fixed by:",
+    "options": ["Vacuum baking at 80°C for 1-2 hours", "UV crosslinking at 254 nm", "Formaldehyde treatment", "Electroblotting"],
+    "answer": "Vacuum baking at 80°C for 1-2 hours",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Nylon membranes are fixed by:",
+    "options": ["Shortwave UV irradiation at 254 nm", "Baking at 120°C", "Ethanol dehydration", "Heat shock"],
+    "answer": "Shortwave UV irradiation at 254 nm",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Radioactively labeled Southern blots are visualized by:",
+    "options": ["Autoradiography on X-ray film", "Coomassie staining", "UV shadowing", "Colorimetric sugar assay"],
+    "answer": "Autoradiography on X-ray film",
+    "shuffleOptions": true
+  },
+  {
+    "question": "In Southern blotting, restriction digestion is mandatory because:",
+    "options": ["High-molecular-weight genomic DNA cannot enter or resolve in an agarose gel undigested", "RNA must be fragmented", "Ligase needs fragments", "Ethanol precipitation requires it"],
+    "answer": "High-molecular-weight genomic DNA cannot enter or resolve in an agarose gel undigested",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Northern blotting omits restriction digestion because:",
+    "options": ["RNA transcripts are naturally discrete, finite-length molecules", "RNA is methylated", "RNA cannot be cut", "Gel pores are too large"],
+    "answer": "RNA transcripts are naturally discrete, finite-length molecules",
+    "shuffleOptions": true
+  },
+  {
+    "question": "RNA in Northern blotting is denatured during electrophoresis using:",
+    "options": ["Formaldehyde or glyoxal", "NaOH", "Heat alone at 95°C", "Proteinase K"],
+    "answer": "Formaldehyde or glyoxal",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Why can NaOH not be used to denature RNA in Northern blotting?",
+    "options": ["The 2'-OH attacks the phosphodiester backbone and hydrolyzes RNA", "NaOH denatures the membrane", "NaOH quenches the probe", "RNA is acid-labile"],
+    "answer": "The 2'-OH attacks the phosphodiester backbone and hydrolyzes RNA",
+    "shuffleOptions": true
+  },
+  {
+    "question": "DNA is resistant to alkaline denaturation because it:",
+    "options": ["Lacks the 2'-OH group on its deoxyribose", "Has a modified backbone", "Is methylated", "Is single-stranded"],
+    "answer": "Lacks the 2'-OH group on its deoxyribose",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Positively charged nylon is preferred for Northern blotting because:",
+    "options": ["It binds RNA electrostatically, is durable, and survives stripping and re-probing", "It is cheaper than nitrocellulose", "It fluoresces", "It requires no UV"],
+    "answer": "It binds RNA electrostatically, is durable, and survives stripping and re-probing",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Northern blotting is used to analyze:",
+    "options": ["Gene expression levels, transcript size and alternative splicing", "Restriction maps", "Protein modifications", "Chromosome karyotypes"],
+    "answer": "Gene expression levels, transcript size and alternative splicing",
+    "shuffleOptions": true
+  },
+  {
+    "question": "A key application of Southern blotting is:",
+    "options": ["RFLP detection and transgene copy-number verification", "mRNA quantification", "Protein Western detection", "Colony counting"],
+    "answer": "RFLP detection and transgene copy-number verification",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Compared with PCR, Southern/Northern blotting requires:",
+    "options": ["Microgram quantities of input nucleic acid", "Picogram input", "No probe", "Only one day"],
+    "answer": "Microgram quantities of input nucleic acid",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Blotting excels over PCR for detecting:",
+    "options": ["Large structural variations and novel splice isoforms", "Single nucleotides quickly", "Viral load quantitatively", "Colony screening"],
+    "answer": "Large structural variations and novel splice isoforms",
+    "shuffleOptions": true
+  },
+  {
+    "question": "In situ hybridization (ISH) differs from blotting because the probe hybridizes:",
+    "options": ["Directly within fixed tissues, cells or colonies without prior purification", "Only after gel transfer", "Only in solution", "Only on nylon strips"],
+    "answer": "Directly within fixed tissues, cells or colonies without prior purification",
+    "shuffleOptions": true
+  },
+  {
+    "question": "In colony hybridization, the membrane is placed on the master plate to:",
+    "options": ["Create a spatial replica of colonies while viable cells stay on the plate", "Kill the colonies", "Digest the DNA", "Induce the lac operon"],
+    "answer": "Create a spatial replica of colonies while viable cells stay on the plate",
+    "shuffleOptions": true
+  },
+  {
+    "question": "The lysis/denaturation solution in colony hybridization contains:",
+    "options": ["0.5 M NaOH and 1.5 M NaCl", "0.5 M HCl", "SDS only", "Ethanol"],
+    "answer": "0.5 M NaOH and 1.5 M NaCl",
+    "shuffleOptions": true
+  },
+  {
+    "question": "After hybridization, the developed membrane is aligned with the master plate using:",
+    "options": ["Reference needle marks poked through the membrane", "UV shadows", "Colony size", "Radioactive dots"],
+    "answer": "Reference needle marks poked through the membrane",
+    "shuffleOptions": true
+  },
+  {
+    "question": "In the T4ccp phage biosensor, the reporter gene is:",
+    "options": ["Cytochrome c peroxidase (ccp) from yeast", "GFP", "LacZ", "GusA"],
+    "answer": "Cytochrome c peroxidase (ccp) from yeast",
+    "shuffleOptions": true
+  },
+  {
+    "question": "The T4ccp biosensor gives a color signal only when:",
+    "options": ["Viable host-specific E. coli are present and phage replicates, releasing CCP", "Phage DNA is heated", "Antibodies are added", "UV is applied"],
+    "answer": "Viable host-specific E. coli are present and phage replicates, releasing CCP",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Phage T4 is engineered with the ccp gene by:",
+    "options": ["In vivo homologous recombination between flanking arms g69 and socmrh2", "Direct restriction cloning", "Electroporation of naked DNA", "TA cloning"],
+    "answer": "In vivo homologous recombination between flanking arms g69 and socmrh2",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Rare T4ccp recombinants are picked from the plaque plate by:",
+    "options": ["Plaque hybridization with a ccp-specific probe", "Colony color", "Antibiotic replica plating", "PCR of the lawn"],
+    "answer": "Plaque hybridization with a ccp-specific probe",
+    "shuffleOptions": true
+  },
+  {
+    "question": "In the biosensor assay, immunodetection uses:",
+    "options": ["Anti-DIG antibodies conjugated to alkaline phosphatase or HRP", "Protein A only", "Anti-GFP nanobodies", "Streptavidin-gold only"],
+    "answer": "Anti-DIG antibodies conjugated to alkaline phosphatase or HRP",
+    "shuffleOptions": true
+  },
+  {
+    "question": "FISH (fluorescence in situ hybridization) is used for:",
+    "options": ["Chromosome mapping, karyotyping and translocation detection", "Plasmid prep", "Protein blotting", "RNA extraction"],
+    "answer": "Chromosome mapping, karyotyping and translocation detection",
+    "shuffleOptions": true
+  },
+  {
+    "question": "High stringency washes (low salt, high temperature, formamide) favor:",
+    "options": ["Only perfectly matched duplexes", "All partially matched hybrids", "No hybridization", "Primer-dimers"],
+    "answer": "Only perfectly matched duplexes",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Low stringency conditions allow:",
+    "options": ["Hybridization of partially matched or gene-family members", "Only 100% matches", "DNA denaturation", "Probe synthesis"],
+    "answer": "Hybridization of partially matched or gene-family members",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Pre-hybridization blocking with Denhardt's solution, salmon sperm DNA or SDS serves to:",
+    "options": ["Block non-specific probe binding sites", "Digest proteins", "Denature the membrane", "Label the probe"],
+    "answer": "Block non-specific probe binding sites",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Stringency washes after hybridization remove:",
+    "options": ["Non-specifically bound or mismatched probes", "The target", "The membrane", "The blocking agents only"],
+    "answer": "Non-specifically bound or mismatched probes",
+    "shuffleOptions": true
+  },
+  {
+    "question": "In RNA-DNA heteroduplexes, which pairing replaces T-A?",
+    "options": ["U in RNA pairs with A in DNA", "U pairs with G", "T pairs with U", "C pairs with U"],
+    "answer": "U in RNA pairs with A in DNA",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Non-radioactive blot probes are labeled with:",
+    "options": ["Haptens such as digoxigenin or biotin", "32P", "35S", "Fluorescent dyes only"],
+    "answer": "Haptens such as digoxigenin or biotin",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Insert self-ligation products give no colonies on Amp + X-gal plates because they:",
+    "options": ["Lack ori and ampR, so they cannot replicate or confer resistance", "Are too small", "Are blue", "Kill the cells"],
+    "answer": "Lack ori and ampR, so they cannot replicate or confer resistance",
+    "shuffleOptions": true
+  },
+  {
+    "question": "A ligation mixture of vector plus insert plated on Amp + X-gal gives:",
+    "options": ["Mixed blue and white colonies, with white being recombinant candidates", "All blue", "All white", "No colonies"],
+    "answer": "Mixed blue and white colonies, with white being recombinant candidates",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Western blot transfer is driven by:",
+    "options": ["Electroblotting with an electric field", "Capillary action only", "Vacuum only", "Centrifugation"],
+    "answer": "Electroblotting with an electric field",
+    "shuffleOptions": true
+  },
+  {
+    "question": "The correct chronological order of blottings is:",
+    "options": ["Southern (1975), then Northern (1977)", "Northern (1975), then Southern (1977)", "Both 1977", "Both 1975"],
+    "answer": "Southern (1975), then Northern (1977)",
+    "shuffleOptions": false
+  }
+]

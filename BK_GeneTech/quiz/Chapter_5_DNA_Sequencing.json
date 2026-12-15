@@ -1,0 +1,242 @@
+[
+  {
+    "question": "DNA sequencing determines:",
+    "options": ["The exact linear order of A, T, C and G bases", "Protein structure", "Chromosome number", "Gene copy number only"],
+    "answer": "The exact linear order of A, T, C and G bases",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Who published the dideoxy chain-termination sequencing method in 1977?",
+    "options": ["Frederick Sanger", "Allan Maxam", "Walter Gilbert", "Kary Mullis"],
+    "answer": "Frederick Sanger",
+    "shuffleOptions": true
+  },
+  {
+    "question": "The Maxam-Gilbert method is based on:",
+    "options": ["Base-specific chemical cleavage of a terminally labeled DNA", "Enzymatic chain termination", "Fluorescent dye terminators", "Nanopore current"],
+    "answer": "Base-specific chemical cleavage of a terminally labeled DNA",
+    "shuffleOptions": true
+  },
+  {
+    "question": "In Sanger sequencing, chain termination occurs because ddNTPs lack:",
+    "options": ["The 3'-OH group", "The 5'-phosphate", "A nitrogenous base", "The deoxy sugar"],
+    "answer": "The 3'-OH group",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Which nucleotide is the normal substrate of DNA polymerase?",
+    "options": ["dNTP", "ddNTP", "rNTP", "NMP"],
+    "answer": "dNTP",
+    "shuffleOptions": true
+  },
+  {
+    "question": "In automated Sanger sequencing, the four ddNTPs are distinguished by:",
+    "options": ["Distinct fluorescent dyes", "Distinct radioisotopes", "Different sizes", "Different charges"],
+    "answer": "Distinct fluorescent dyes",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Automated Sanger sequencing separates fragments by:",
+    "options": ["Capillary electrophoresis", "Slab PAGE", "Two-dimensional gels", "HPLC"],
+    "answer": "Capillary electrophoresis",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Ion Torrent sequencing detects:",
+    "options": ["H+ protons released during polymerization via an ISFET chip", "Fluorescence", "Ionic current through pores", "Mass changes"],
+    "answer": "H+ protons released during polymerization via an ISFET chip",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Oxford Nanopore sequencing reads DNA by:",
+    "options": ["Measuring current disruptions as DNA passes through a protein nanopore", "Fluorescent terminators", "pH detection", "Bridge amplification"],
+    "answer": "Measuring current disruptions as DNA passes through a protein nanopore",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Illumina sequencing uses:",
+    "options": ["Reversible fluorescent dye-terminators with bridge amplification", "Nanopores", "ISFET chips", "ZMWs"],
+    "answer": "Reversible fluorescent dye-terminators with bridge amplification",
+    "shuffleOptions": true
+  },
+  {
+    "question": "In Maxam-Gilbert sequencing, the 5' end is labeled using:",
+    "options": ["T4 polynucleotide kinase with [gamma-32P]ATP after dephosphorylation", "Klenow fragment", "Terminal transferase", "Ligase with AMP"],
+    "answer": "T4 polynucleotide kinase with [gamma-32P]ATP after dephosphorylation",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Which chemical modifies guanine in the Maxam-Gilbert G reaction?",
+    "options": ["Dimethyl sulfate", "Hydrazine", "Formic acid", "Piperidine"],
+    "answer": "Dimethyl sulfate",
+    "shuffleOptions": true
+  },
+  {
+    "question": "In the C+T reaction, hydrazine is run in high NaCl so that:",
+    "options": ["Only cytosine rings are opened, making it a C-specific reaction", "Thymine reacts faster", "Both react equally", "Purines react"],
+    "answer": "Only cytosine rings are opened, making it a C-specific reaction",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Piperidine at 90°C cleaves the backbone at:",
+    "options": ["Modified, base-less (apurinic/apyrimidinic) sites", "Every phosphodiester bond", "Only 5' ends", "Methylated guanines only"],
+    "answer": "Modified, base-less (apurinic/apyrimidinic) sites",
+    "shuffleOptions": true
+  },
+  {
+    "question": "A band appearing in the A+G lane but absent from the G lane indicates:",
+    "options": ["Adenine", "Guanine", "Cytosine", "Thymine"],
+    "answer": "Adenine",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Maxam-Gilbert gels are read:",
+    "options": ["From bottom to top, 5' to 3'", "From top to bottom", "Left to right", "In any order"],
+    "answer": "From bottom to top, 5' to 3'",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Why did Maxam-Gilbert sequencing become obsolete?",
+    "options": ["Toxic reagents, labor intensity and poor automatability", "Low resolution", "It needed PCR", "It read only RNA"],
+    "answer": "Toxic reagents, labor intensity and poor automatability",
+    "shuffleOptions": true
+  },
+  {
+    "question": "In the classical 4-tube Sanger protocol, each tube contains:",
+    "options": ["All four dNTPs plus one trace ddNTP", "One dNTP only", "Only ddNTPs", "No polymerase"],
+    "answer": "All four dNTPs plus one trace ddNTP",
+    "shuffleOptions": true
+  },
+  {
+    "question": "The dNTP:ddNTP ratio in Sanger reactions is heavily biased toward dNTPs so that:",
+    "options": ["Termination occurs stochastically at about 1%, giving a full nested ladder", "Chains never terminate", "Only short fragments form", "Polymerase is inhibited"],
+    "answer": "Termination occurs stochastically at about 1%, giving a full nested ladder",
+    "shuffleOptions": true
+  },
+  {
+    "question": "The polymerase used in classical Sanger sequencing must lack:",
+    "options": ["3' to 5' proofreading exonuclease activity", "5' to 3' activity", "Processivity", "Strand displacement"],
+    "answer": "3' to 5' proofreading exonuclease activity",
+    "shuffleOptions": true
+  },
+  {
+    "question": "The ladder produced in Sanger sequencing reveals:",
+    "options": ["The newly synthesized strand, so the template is its reverse complement", "The template strand directly", "Only the primer", "Both strands equally"],
+    "answer": "The newly synthesized strand, so the template is its reverse complement",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Dye-terminator chemistry enabled single-tube, single-capillary sequencing because:",
+    "options": ["Each terminating base has its own emission wavelength", "All dyes are identical", "Capillaries sort by charge", "Laser separates by size"],
+    "answer": "Each terminating base has its own emission wavelength",
+    "shuffleOptions": true
+  },
+  {
+    "question": "A Phred quality score of Q30 corresponds to:",
+    "options": ["99.9% base-call accuracy", "99% accuracy", "90% accuracy", "99.99% accuracy"],
+    "answer": "99.9% base-call accuracy",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Automated capillary Sanger read length is typically:",
+    "options": ["700-900 nucleotides", "100-200 nucleotides", "5 kb", "50 kb"],
+    "answer": "700-900 nucleotides",
+    "shuffleOptions": true
+  },
+  {
+    "question": "The 'dead zone' of a Sanger read refers to:",
+    "options": ["The first 30-50 bp after the primer where separation is unreliable", "The last 50 bp", "The middle of the read", "The primer itself"],
+    "answer": "The first 30-50 bp after the primer where separation is unreliable",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Primer walking is used to:",
+    "options": ["Sequence beyond the read limit with successive internal primers", "Amplify cDNA", "Label the 5' end", "Remove dead zones"],
+    "answer": "Sequence beyond the read limit with successive internal primers",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Shotgun sequencing assembles a genome by:",
+    "options": ["Random fragmentation, parallel reads and computational overlap assembly", "Primer walking only", "Maxam-Gilbert chemistry", "Nanopore ligation"],
+    "answer": "Random fragmentation, parallel reads and computational overlap assembly",
+    "shuffleOptions": true
+  },
+  {
+    "question": "PacBio SMRT sequencing uses:",
+    "options": ["Zero-Mode Waveguides with phospholinked fluorophores", "ISFET chips", "Bridge amplification", "Nanopore current"],
+    "answer": "Zero-Mode Waveguides with phospholinked fluorophores",
+    "shuffleOptions": true
+  },
+  {
+    "question": "PacBio HiFi reads achieve high accuracy by:",
+    "options": ["Circular consensus sequencing of SMRTbell templates", "Multiple independent libraries", "Urea gels", "Proofreading polymerase only"],
+    "answer": "Circular consensus sequencing of SMRTbell templates",
+    "shuffleOptions": true
+  },
+  {
+    "question": "A major disadvantage of NGS platforms is:",
+    "options": ["Heavy bioinformatic and data-storage load", "Low throughput", "High cost per base", "Inability to multiplex"],
+    "answer": "Heavy bioinformatic and data-storage load",
+    "shuffleOptions": true
+  },
+  {
+    "question": "The single-hit principle in Maxam-Gilbert means:",
+    "options": ["On average one base is modified per molecule, giving a nested fragment ladder", "Each molecule is cut once", "Only one tube is used", "Piperidine cuts once per strand"],
+    "answer": "On average one base is modified per molecule, giving a nested fragment ladder",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Denaturing PAGE with 7-8 M urea is used in first-generation sequencing to:",
+    "options": ["Prevent hairpin folding so migration depends strictly on length", "Increase fluorescence", "Slow the run", "Label the bases"],
+    "answer": "Prevent hairpin folding so migration depends strictly on length",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Why must a labeled duplex be resolved into single strands before Maxam-Gilbert cleavage?",
+    "options": ["Both 5' ends would carry label and give overlapping signals", "Strands would re-anneal", "Piperidine cannot reach dsDNA", "PAGE cannot separate duplexes"],
+    "answer": "Both 5' ends would carry label and give overlapping signals",
+    "shuffleOptions": true
+  },
+  {
+    "question": "If ddNTPs were present at equal concentration with dNTPs, Sanger sequencing would fail because:",
+    "options": ["Termination would occur almost immediately, giving only very short fragments", "Polymerase would stop", "No ladder forms at all", "Dyes quench"],
+    "answer": "Termination would occur almost immediately, giving only very short fragments",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Ion Torrent struggles most with:",
+    "options": ["Long homopolymers over 6-8 identical bases", "GC-rich regions", "Circular DNA", "Protein contaminants"],
+    "answer": "Long homopolymers over 6-8 identical bases",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Oxford Nanopore's MinION is notable because it is:",
+    "options": ["Pocket-sized and portable, with ultra-long reads", "The fastest short-read platform", "Optical like Illumina", "Limited to plasmids"],
+    "answer": "Pocket-sized and portable, with ultra-long reads",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Which platform is label-free, using no lenses, lasers or dyes?",
+    "options": ["Ion Torrent", "Illumina", "PacBio", "Sanger CE"],
+    "answer": "Ion Torrent",
+    "shuffleOptions": true
+  },
+  {
+    "question": "The correct order of sequencing generations is:",
+    "options": ["Maxam-Gilbert and Sanger, then automated Sanger, then NGS", "Sanger, then Maxam-Gilbert, then NGS", "NGS, then Sanger, then Maxam-Gilbert", "Automated Sanger, then Maxam-Gilbert, then NGS"],
+    "answer": "Maxam-Gilbert and Sanger, then automated Sanger, then NGS",
+    "shuffleOptions": false
+  },
+  {
+    "question": "In Illumina sequencing, after each imaging cycle the fluorophore and 3' blocking group are:",
+    "options": ["Chemically cleaved so the next base can be added", "Heated off", "Enzymatically digested", "Left in place"],
+    "answer": "Chemically cleaved so the next base can be added",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Automated Sanger sequencing today mainly serves as:",
+    "options": ["The gold-standard validation for clones, point mutations and editing junctions", "Whole-genome sequencing", "Metagenomics", "RNA quantification"],
+    "answer": "The gold-standard validation for clones, point mutations and editing junctions",
+    "shuffleOptions": true
+  }
+]

@@ -1,0 +1,242 @@
+[
+  {
+    "question": "The five cloning steps in order are:",
+    "options": ["Select host and vector, prepare vector and insert, create recombinant vector, transfer to host, screening", "Prepare insert, select host, ligate, screen, transfer", "Transfer, cut, ligate, select, screen", "Screen, transfer, ligate, cut, select"],
+    "answer": "Select host and vector, prepare vector and insert, create recombinant vector, transfer to host, screening",
+    "shuffleOptions": false
+  },
+  {
+    "question": "The three key structural features of a plasmid vector are:",
+    "options": ["Origin of replication, MCS and selectable markers", "Promoter, terminator and operator", "Telomere, centromere and ARS", "AmpR, lacZ and f1"],
+    "answer": "Origin of replication, MCS and selectable markers",
+    "shuffleOptions": true
+  },
+  {
+    "question": "On the pUC19 map, the MCS enzyme order is:",
+    "options": ["EcoRI, SmaI, BamHI, SalI, PstI, HindIII", "HindIII, PstI, SalI, BamHI, SmaI, EcoRI", "BamHI, EcoRI, HindIII, SalI, PstI, SmaI", "SalI, PstI, EcoRI, SmaI, BamHI, HindIII"],
+    "answer": "EcoRI, SmaI, BamHI, SalI, PstI, HindIII",
+    "shuffleOptions": false
+  },
+  {
+    "question": "Competency is defined as:",
+    "options": ["CFU per 1 µg of transferred DNA", "Cells per mL culture", "Plasmid copies per cell", "Transformation frequency per hour"],
+    "answer": "CFU per 1 µg of transferred DNA",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Standard heat-shock competent cells reach about:",
+    "options": ["10^5 to 10^8 CFU/µg", "10^12 CFU/µg", "10^2 CFU/µg", "10^1 CFU/µg"],
+    "answer": "10^5 to 10^8 CFU/µg",
+    "shuffleOptions": true
+  },
+  {
+    "question": "The heat-shock pulse for CaCl2 competent cells is:",
+    "options": ["42°C for 30-45 seconds", "95°C for 5 min", "37°C overnight", "56°C for 30 min"],
+    "answer": "42°C for 30-45 seconds",
+    "shuffleOptions": true
+  },
+  {
+    "question": "The endA mutation in cloning strains knocks out:",
+    "options": ["Endonuclease I, the main intracellular DNase", "EcoKI restriction enzyme", "RecA recombinase", "Beta-galactosidase"],
+    "answer": "Endonuclease I, the main intracellular DNase",
+    "shuffleOptions": true
+  },
+  {
+    "question": "The hsdR mutation prevents:",
+    "options": ["Host EcoKI from cutting incoming foreign DNA", "Plasmid replication", "Transcription", "Ligation"],
+    "answer": "Host EcoKI from cutting incoming foreign DNA",
+    "shuffleOptions": true
+  },
+  {
+    "question": "recA and recBCD mutations reduce:",
+    "options": ["Untargeted homologous recombination, keeping the clone stable", "Plasmid copy number", "Competency", "Antibiotic resistance"],
+    "answer": "Untargeted homologous recombination, keeping the clone stable",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Electroporation-grade E. coli cells must be:",
+    "options": ["Washed salt-free in sterile water and used immediately", "Stored at -80°C for months", "Treated with CaCl2", "Heat-shocked twice"],
+    "answer": "Washed salt-free in sterile water and used immediately",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Electroporation yields about:",
+    "options": ["10^8 to 10^10 CFU/µg", "10^4 CFU/µg", "10^6 CFU/µg", "10^12 CFU/µg"],
+    "answer": "10^8 to 10^10 CFU/µg",
+    "shuffleOptions": true
+  },
+  {
+    "question": "White colonies on Amp + X-gal plates indicate:",
+    "options": ["Insert present in the MCS disrupting LacZ prime", "Empty vector", "No plasmid", "Dead cells"],
+    "answer": "Insert present in the MCS disrupting LacZ prime",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Blue colonies arise because:",
+    "options": ["Intact LacZ prime alpha-complements the host enzyme, hydrolyzing X-gal to blue product", "The insert is blue", "Ampicillin colors colonies", "Cells lyse"],
+    "answer": "Intact LacZ prime alpha-complements the host enzyme, hydrolyzing X-gal to blue product",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Insert self-ligation products give no colonies because they:",
+    "options": ["Lack ori and ampR", "Are linear and toxic", "Contain X-gal", "Lack lacZ"],
+    "answer": "Lack ori and ampR",
+    "shuffleOptions": true
+  },
+  {
+    "question": "The definitive confirmation of a recombinant clone's sequence is:",
+    "options": ["Sanger sequencing from a vector primer", "Colony color", "RE digest alone", "OD measurement"],
+    "answer": "Sanger sequencing from a vector primer",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Why are antibiotic markers not used for selection in S. cerevisiae?",
+    "options": ["Many yeast strains carry insensitive mutations against antibiotics", "Yeast are resistant to all antibiotics", "Antibiotics kill yeast", "Markers are too large"],
+    "answer": "Many yeast strains carry insensitive mutations against antibiotics",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Yeast selection uses auxotrophy complementation with markers such as:",
+    "options": ["His3, Leu2, Trp1, Ura3", "AmpR, KanR", "GFP, lacZ", "TetR, CmR"],
+    "answer": "His3, Leu2, Trp1, Ura3",
+    "shuffleOptions": true
+  },
+  {
+    "question": "In a shuttle vector, replication in yeast is driven by:",
+    "options": ["ARS1", "E. coli ori", "CEN4", "ampR"],
+    "answer": "ARS1",
+    "shuffleOptions": true
+  },
+  {
+    "question": "CEN4 in a yeast shuttle vector provides:",
+    "options": ["Centromere function for stable chromosome-like segregation", "Yeast replication origin", "Uracil selection", "Bacterial replication"],
+    "answer": "Centromere function for stable chromosome-like segregation",
+    "shuffleOptions": true
+  },
+  {
+    "question": "A leu2- strain transformed with a LEU2 vector is selected on:",
+    "options": ["Minimal medium without leucine", "Medium with leucine", "Ampicillin plates", "X-gal plates"],
+    "answer": "Minimal medium without leucine",
+    "shuffleOptions": true
+  },
+  {
+    "question": "The spheroplast method for yeast transformation uses:",
+    "options": ["Zymolyase to remove the wall, then PEG with DNA", "CaCl2 and heat shock", "900 V pulse", "LiAc only"],
+    "answer": "Zymolyase to remove the wall, then PEG with DNA",
+    "shuffleOptions": true
+  },
+  {
+    "question": "The lithium (LiAc) yeast transformation protocol includes:",
+    "options": ["LiAc, PEG and a 42°C for 5 min heat pulse", "42°C for 45 s with CaCl2", "900 V electroporation", "Zymolyase digestion"],
+    "answer": "LiAc, PEG and a 42°C for 5 min heat pulse",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Yeast electroporation is performed at:",
+    "options": ["900 V with cells at OD600 0.3-1.0", "2.5 kV at OD 1.6", "42°C", "900 V at OD 4.0"],
+    "answer": "900 V with cells at OD600 0.3-1.0",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Spheroplast and lithium yeast methods give yields of about:",
+    "options": ["10^7 transformants/µg", "10^10 transformants/µg", "10^3 transformants/µg", "10^5 transformants/µg"],
+    "answer": "10^7 transformants/µg",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Spheroplast colonies on plates appear after about:",
+    "options": ["4 days", "12 hours", "1 hour", "3 weeks"],
+    "answer": "4 days",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Why are PCR primers given extra nucleotides (a clamp) before the appended RE site?",
+    "options": ["Restriction enzymes need flanking bases to bind and cut efficiently", "To raise Tm", "To add a promoter", "To prevent hairpins"],
+    "answer": "Restriction enzymes need flanking bases to bind and cut efficiently",
+    "shuffleOptions": true
+  },
+  {
+    "question": "The practical cleavage rule from the table is to add at least how many extra bases before the RE site?",
+    "options": ["4", "1", "8", "12"],
+    "answer": "4",
+    "shuffleOptions": true
+  },
+  {
+    "question": "A 20-hour digestion compared with 2 hours mainly rescues:",
+    "options": ["Cleavage of marginal, short-clamp sites", "Yield of high-copy plasmids", "Ligation efficiency", "Competency"],
+    "answer": "Cleavage of marginal, short-clamp sites",
+    "shuffleOptions": true
+  },
+  {
+    "question": "High-fidelity polymerases differ from Taq by reducing error rate to about:",
+    "options": ["10^-6 to 10^-7", "10^-3", "10^-10", "10^-2"],
+    "answer": "10^-6 to 10^-7",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Double digestion with two different enzymes gives:",
+    "options": ["Directional cloning and no vector re-circularization", "Random orientation", "Higher background", "Blunt ends"],
+    "answer": "Directional cloning and no vector re-circularization",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Single-enzyme digestion disadvantages include:",
+    "options": ["No orientation control and vector self-religation", "Two buffers needed", "Insert always directional", "No sticky ends"],
+    "answer": "No orientation control and vector self-religation",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Four variables affecting restriction digestion are:",
+    "options": ["Buffer, reaction time, DNA purity and host methylation", "Temperature, light, pH, salt", "Enzyme, gel, UV, film", "Ratio, ligase, ATP, X-gal"],
+    "answer": "Buffer, reaction time, DNA purity and host methylation",
+    "shuffleOptions": true
+  },
+  {
+    "question": "The recommended vector:insert ratio in ligation is about:",
+    "options": ["1:3 with insert in excess", "3:1", "1:1 always", "1:10 with vector excess"],
+    "answer": "1:3 with insert in excess",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Ligation is often run at 16°C overnight because:",
+    "options": ["Sticky-end annealing is stable at low temperature and long time compensates slow ligase", "Ligase is fastest at 16°C", "DNA denatures", "Prevents ligation"],
+    "answer": "Sticky-end annealing is stable at low temperature and long time compensates slow ligase",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Blunt-end ligation is inefficient because:",
+    "options": ["No overhang annealing, so high enzyme and DNA concentrations are needed", "It needs ATP only", "Ligase cannot cut", "Sticky ends repel"],
+    "answer": "No overhang annealing, so high enzyme and DNA concentrations are needed",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Plasmid incompatibility means:",
+    "options": ["Two plasmids sharing one replication-control system cannot be stably co-maintained", "Two plasmids cannot ligate", "Two antibiotics clash", "Two hosts reject one plasmid"],
+    "answer": "Two plasmids sharing one replication-control system cannot be stably co-maintained",
+    "shuffleOptions": true
+  },
+  {
+    "question": "High-copy plasmids are chosen when you want:",
+    "options": ["More template DNA or expression product per cell", "Low metabolic burden", "Toxic inserts", "Stable single copy"],
+    "answer": "More template DNA or expression product per cell",
+    "shuffleOptions": true
+  },
+  {
+    "question": "In the two-host yeast pipeline, the plasmid is first amplified in:",
+    "options": ["E. coli on ampicillin", "Yeast on minimal medium", "Insect cells", "Mammalian cells"],
+    "answer": "E. coli on ampicillin",
+    "shuffleOptions": true
+  },
+  {
+    "question": "Salts must be removed before electroporation because:",
+    "options": ["Conductivity raises the field effect and kills cells in the cuvette", "Salts inhibit ligase", "Salts block ARS1", "Salts fluoresce"],
+    "answer": "Conductivity raises the field effect and kills cells in the cuvette",
+    "shuffleOptions": true
+  },
+  {
+    "question": "The main barrier to DNA entry in yeast that bacteria do not have is:",
+    "options": ["The cell wall", "The nuclear envelope only", "Peptidoglycan", "The capsule"],
+    "answer": "The cell wall",
+    "shuffleOptions": true
+  }
+]
