@@ -41,6 +41,12 @@ flowchart LR
    * Exchange into mobile phase buffer matching downstream chromatography (ion-exchange, affinity, hydrophobic interaction) or storage/cryopreservation formulation.
    * Clarifying microfiltration ($0.22\ \mu\text{m}$ or $0.45\ \mu\text{m}$) to protect chromatography resin beds from clogging.
 
+### Know-your-target checklist (before designing the strategy)
+
+* **Location in the source material:** intracellular or extracellular; if intracellular, exactly where — cytoplasm, inner membrane, outer membrane, periplasm, mitochondria, mitochondrial membranes.
+* **Physicochemical & structural properties:** solubility; molecular mass (kDa); 3D structure; oligomeric state; isoelectric point ($\text{pI}$); affinity interactions with specific ligands.
+* **Chemical & biological properties:** biological/catalytic activity and a reliable assay; inhibitors; susceptibility to oxidation and protease cleavage; cofactors, metal ions, pH and temperature stability.
+
 ---
 
 ## 2. Cell Disruption & Tissue Pretreatment
@@ -275,6 +281,12 @@ Step 1: Load Sample       Step 2: Centrifuge         Step 3: Discard Filtrate   
 $$\text{MWCO}_{\text{optimal}} \le \frac{\text{MW}_{\text{target}}}{3}$$
 
 * **Application in Dialysis Alternative:** Centrifugal diafiltration accomplishes buffer exchange in 2–3 wash cycles without the prolonged diffusion delays of dialysis tubing.
+* **Industrial clarification flow:** fermenter → centrifugation → precoat filters → microfiltration (pore size 0.22–0.45 µm) or ultrafiltration (pore size rated in kDa) → finishing & formulation.
+* **Why not evaporate:** most proteins are heat-sensitive, so ultrafiltration is far gentler than removing water by vacuum evaporation.
+* **Advantages:** fast; large volumes concentrated quickly; the most economical way to concentrate and partially purify at the same time with little loss of product or activity.
+* **Membrane orientation hydrodynamics:** angled membranes shear along the membrane surface, thinning the boundary layer ($\delta_C < \delta_F$) and reducing concentration polarization and fouling, so filtration is faster; flat (perpendicular) membranes run as stirred cells — gas pressure drives liquid through the membrane while magnetic stirring limits concentration polarization at the surface.
+* **Device trade-off:** faster-filtering alternative supplier devices offer no advantage if protein leaks into the filtrate (a colored filtrate means protein loss).
+* **TFF vs dead-end filtration:** tangential flow filtration runs feed parallel to the membrane and sweeps retained molecules away, keeping flux high; dead-end (perpendicular) filtration lets a filter cake build up and flux drops.
 
 ---
 
@@ -295,6 +307,13 @@ $$\text{MWCO}_{\text{optimal}} \le \frac{\text{MW}_{\text{target}}}{3}$$
 * **Three operations:** equilibrate by centrifugation → load the protein-in-salt sample on top of the gel bed → centrifuge again and collect the protein in the tube below.
 * **Contrast with §4.5:** ultrafiltration keeps the protein by membrane retention and passes salt into the filtrate; G-25 desalting separates protein and salt into **different fractions** by path length through the porous gel.
 * **Resin choice:** see [[lab/PROTOCOL_Sweet_Potato_Amylase_Detailed|Sephadex resin table]] — for the sweet-potato amylase project G-25 is fully excluded (native mass 209–239 kDa), so the lab runs G-75/G-100 for fractionation and G-25 only for desalting-scale work.
+
+### 4.7 Dialysis (2.1.4.9)
+
+* **Principle:** the dialysis bag sits in buffer; small molecules (salts, precipitants) diffuse out of the bag down the concentration gradient until equilibrium. The membrane cutoff is set by pore size (MWCO).
+* **Uses:** removing salts and other small molecules; exchanging the buffer.
+* **Practical tips:** buffer volume ≥ 100× the sample volume; change the buffer 2–3 times (e.g. after 2–4 h, then overnight); dialyze at 4 °C with gentle stirring.
+* **Headspace tip:** leave headspace in the tubing — water flows in as the sample is concentrated.
 
 ---
 
@@ -319,7 +338,8 @@ Ethanol or acetone, always cold.
 | **Ethanol** | 3 volumes ice-cold ethanol : 1 volume sample | ≤ 4 °C, ideally ≤ −5 °C |
 | **Acetone** | 4 volumes acetone : 1 volume sample | Pre-chill to −20 °C |
 
-* **Risk:** organic solvents readily denature proteins.
+* **Mechanism:** solvents lower the dielectric constant of water, strengthening attractions between protein molecules and reducing their hydration.
+* **Risk:** organic solvents readily denature proteins, especially when warm.
 
 ### 5.2 Precipitant 2 — Ammonium Sulfate (AS)
 
@@ -346,6 +366,7 @@ Ethanol or acetone, always cold.
 * Precipitation is **slow and incomplete**.
 * **Least denaturing** of all the methods.
 * Solubility (mg/mL) against pH shows a sharp minimum at pI.
+* **Worked example:** β-lactoglobulin (pI ≈ 5.2) precipitates when the sample is adjusted to pH = pI.
 
 ### 5.4 Other Precipitants
 
@@ -353,10 +374,10 @@ Mechanisms are read from the slide's diagram, not the table text — check the w
 
 | Precipitant | Mechanism | Effect |
 | :--- | :--- | :--- |
-| **Polyethylene glycol (PEG)** | Neutral polymer excludes water | Often retains activity |
-| **Protamine sulfate** | Basic peptide binding | Mild |
+| **Polyethylene glycol (PEG)** | Neutral polymer; binds/excludes water (volume exclusion), little heat released | Non-denaturing; often retains activity |
+| **Protamine sulfate** | Small highly basic peptide (Arg/Lys-rich); precipitates nucleic acids and nucleoprotein complexes (ribosomes) | Mild |
 | **Heavy metal salts** (e.g. Hg²⁺) | Cross-linking | Denaturing |
-| **Trichloroacetic acid (TCA)** | Strong-acid precipitation | Denatured |
+| **Trichloroacetic acid (TCA)** | Strong-acid precipitation at ~6 % (w/v); irreversible denaturation | Denatured |
 
 **Choose by the need to keep activity:** TCA is for **analysis only**, never for active protein.
 

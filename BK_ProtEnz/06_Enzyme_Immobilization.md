@@ -1,7 +1,7 @@
 # 06 — Enzyme Immobilization
 
 **Module:** 06
-**Parent:** [[00_MOC_Prot_and_Enzyme|Index / MOC]] | **Previous:** [[05_Protein_Purification_and_Preservation|05 — Protein Purification & Preservation]]
+**Parent:** [[00_MOC_Prot_and_Enzyme|Index / MOC]] | **Previous:** [[05_Protein_Purification_and_Preservation|05 — Protein Purification & Preservation]] | **Next:** [[07_Protein_and_Enzyme_Analysis|07 — Protein & Enzyme Analysis]]
 **Topics:** Why Immobilize (5 benefits), Multi-Enzyme Cascades, Enzyme Applications in Food/Industry and Biotechnology, Classification of Immobilization Methods (Entrapment vs Binding), Enzyme Entrapment (formats, materials, limitations), Calcium–Alginate Gel Entrapment, Continuous Reactors (fluidized bed, packed bed/recycle), Physical Adsorption Case Study
 **Lecture:** 25 Nov 2026
 

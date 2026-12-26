@@ -324,7 +324,7 @@ Apparent parameters: $V_{\max}^{\text{app}} = \dfrac{V_{\max}}{\alpha'}$, $\quad
 
 | Type | Binding target | Complexes formed | $V_{\max}$ | $K_m$ | $k_{\text{cat}}/K_m$ | Reversible by $[\text{S}]$? |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Competitive** | Free E, active site | EI only (ESI dead-end) | **unchanged** | **up** ($\alpha K_m$) | down | **Yes** (high $[\text{S}]$ outcompetes) |
+| **Competitive** | Free E, active site | EI only (EI dead-end; ESI not formed) | **unchanged** | **up** ($\alpha K_m$) | down | **Yes** (high $[\text{S}]$ outcompetes) |
 | **Pure noncompetitive** | E and ES, equal affinity | EI + ESI | **down** ($V_{\max}/\alpha$) | **unchanged** | down | **No** |
 | **Uncompetitive** | ES only | ESI only | **down** ($V_{\max}/\alpha'$) | **down** ($K_m/\alpha'$) | unchanged | **No** |
 | **Mixed** ($\alpha > \alpha'$) | E and ES, E favoured | EI + ESI | **down** | **up** | down | **No** |
@@ -341,7 +341,7 @@ Apparent parameters: $V_{\max}^{\text{app}} = \dfrac{V_{\max}}{\alpha'}$, $\quad
 ```text
 Competitive:      E + I ⇌ EI                S cannot bind when I is bound
                   ES → E + P                high [S] displaces I
-                  ESI = dead-end (not formed)
+                  EI = dead-end complex; ESI is not formed
 
 Pure noncompetitive:  E + I ⇌ EI
                       ES + I ⇌ ESI          dead-end, no product
